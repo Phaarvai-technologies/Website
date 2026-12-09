@@ -15,6 +15,7 @@ const PHAARVAI_FIRST_SEGMENTS = new Set([
   "login",
   "operational-domains",
   "partner",
+  "products",
   "project",
   "projects",
   "resilience-resource-optimizer",

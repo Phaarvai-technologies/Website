@@ -110,7 +110,7 @@ export const siteContent = {
     email: "partnerships@phaarvai.com",
     links: {
       explore: [
-        { label: "XFactory", href: "/#xfactory" },
+        { label: "XFactory", href: "/products/xfactory" },
         { label: "Viveka", href: "/#viveka" },
         { label: "Projects", href: "/projects" },
         { label: "Services", href: "/services" },
