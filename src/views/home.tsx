@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { CapabilityGraph } from "@/components/CapabilityGraph";
 import { homeContent } from "@/content/home";
 import { portfolio } from "@/content/portfolio";
 import { credibility } from "@/content/credibility";
@@ -19,16 +18,16 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, problem, aims, work, howWeWork, finalCta } = homeContent;
+  const { hero, trackRecord, capabilities, problem, work, howWeWork, finalCta } = homeContent;
   const [leadProject, ...supportingProjects] = portfolio;
-  const { experience, partners, registrations } = credibility;
+  const { partners, registrations } = credibility;
 
   return (
     <>
-      {/* Hero: the mission first, human-led; the capability graph sits below as a motif */}
+      {/* Hero: the company first, vibrant light wash, capability chips as the visual */}
       <section
-        className="relative overflow-hidden bg-background pt-[calc(var(--site-nav-height)+2.5rem)] pb-20 md:pb-28"
-        aria-label="Our mission"
+        className="hero-vivid relative overflow-hidden pt-[calc(var(--site-nav-height)+2.5rem)] pb-20 md:pb-24"
+        aria-label="Phaarvai: AI for good"
       >
         <div className="container mx-auto px-6 md:px-12">
           <div className="max-w-3xl">
@@ -56,66 +55,65 @@ export default function Home() {
             </p>
           </div>
 
-          <figure className="w-full mt-14 md:mt-20">
-            <div className="bg-card border border-border rounded-xl p-4 sm:p-6 overflow-x-auto">
-              <CapabilityGraph className="w-full min-w-[420px] h-auto" />
-            </div>
-            <figcaption className="text-[13px] text-muted-foreground mt-3 max-w-2xl">
-              {hero.graphCaption}
-            </figcaption>
-          </figure>
+          <ul className="flex flex-wrap gap-2.5 mt-12" aria-label="Our capability areas">
+            {capabilities.items.map((item) => (
+              <li
+                key={item.title}
+                className="inline-flex items-center gap-2 bg-white/80 border border-border rounded-full pl-3 pr-4 py-2 text-sm font-semibold text-foreground shadow-sm"
+              >
+                <span
+                  className="w-2.5 h-2.5 rounded-full shrink-0"
+                  style={{ backgroundColor: item.accent }}
+                  aria-hidden
+                />
+                {item.title}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* The problem, at human level: editorial rows, not cards */}
-      <section className="section-y section-alt border-y border-border" aria-label="Why we exist">
+      {/* Track record: the founder's numbers, framed as founder experience */}
+      <section className="section-y border-b border-border" aria-label="The experience behind Phaarvai">
         <div className="container mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-10 lg:gap-20">
-            <div>
-              <SectionLabel>{problem.label}</SectionLabel>
-              <h2 className="heading-section mb-4">{problem.title}</h2>
-              <p className="text-lead">{problem.intro}</p>
-            </div>
-            <div>
-              {problem.points.map((point, idx) => (
-                <article
-                  key={point.title}
-                  className={`py-7 ${idx === 0 ? "pt-0 lg:pt-7" : "border-t border-border"}`}
-                >
-                  <div className="flex gap-5">
-                    <span className="text-3xl font-extrabold tracking-tight text-primary/70 stat-number" aria-hidden>
-                      {String(idx + 1).padStart(2, "0")}
-                    </span>
-                    <div>
-                      <h3 className="text-lg font-bold text-foreground mb-1.5">{point.title}</h3>
-                      <p className="text-muted-foreground max-w-xl">{point.description}</p>
-                    </div>
-                  </div>
-                </article>
-              ))}
-            </div>
+          <div className="max-w-2xl mb-10">
+            <SectionLabel>{trackRecord.label}</SectionLabel>
+            <h2 className="heading-section mb-4">{trackRecord.title}</h2>
+            <p className="text-lead">{trackRecord.intro}</p>
           </div>
+          <div className="grid grid-cols-2 lg:grid-cols-5 gap-x-8 gap-y-9 mb-9">
+            {trackRecord.stats.map((stat) => (
+              <div key={stat.label}>
+                <p className="text-4xl md:text-[2.6rem] font-extrabold tracking-tight text-primary stat-number mb-1.5">
+                  {stat.value}
+                </p>
+                <p className="text-sm text-muted-foreground leading-snug">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-[15px] text-muted-foreground max-w-3xl">{trackRecord.note}</p>
         </div>
       </section>
 
-      {/* What we are working toward: aims framed as commitments, with how progress will be measured */}
-      <section className="section-y" aria-label="What we are working toward">
+      {/* What we do: six capability areas, each with its stated basis */}
+      <section id="capabilities" className="section-y section-alt border-b border-border scroll-mt-20" aria-label="What we do">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
-            <SectionLabel>{aims.label}</SectionLabel>
-            <h2 className="heading-section mb-4">{aims.title}</h2>
-            <p className="text-lead">{aims.intro}</p>
+            <SectionLabel>{capabilities.label}</SectionLabel>
+            <h2 className="heading-section mb-4">{capabilities.title}</h2>
+            <p className="text-lead">{capabilities.intro}</p>
           </div>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
-            {aims.items.map((aim, idx) => (
-              <article key={aim.title} className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col">
-                <span className="label-mono mb-3 block" aria-hidden>
-                  Aim {String(idx + 1).padStart(2, "0")}
-                </span>
-                <h3 className="text-lg font-bold text-foreground mb-2">{aim.title}</h3>
-                <p className="text-[15px] text-muted-foreground mb-5">{aim.statement}</p>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {capabilities.items.map((item) => (
+              <article
+                key={item.title}
+                className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col"
+                style={{ borderTop: `4px solid ${item.accent}` }}
+              >
+                <h3 className="text-lg font-bold text-foreground mb-2">{item.title}</h3>
+                <p className="text-[15px] text-muted-foreground mb-5">{item.line}</p>
                 <p className="text-[13px] text-muted-foreground border-t border-border pt-4 mt-auto">
-                  {aim.measure}
+                  {item.basis}
                 </p>
               </article>
             ))}
@@ -123,8 +121,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Our work: lead product wide, supporting projects grouped, honest stage labels */}
-      <section className="section-y section-alt border-y border-border" aria-label="Our work">
+      {/* Our products: one section of the company, not the whole story */}
+      <section className="section-y border-b border-border" aria-label="Our products">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{work.label}</SectionLabel>
@@ -176,8 +174,39 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Why we exist: the people, at human level */}
+      <section className="section-y section-alt border-b border-border" aria-label="Why we exist">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-10 lg:gap-20">
+            <div>
+              <SectionLabel>{problem.label}</SectionLabel>
+              <h2 className="heading-section mb-4">{problem.title}</h2>
+              <p className="text-lead">{problem.intro}</p>
+            </div>
+            <div>
+              {problem.points.map((point, idx) => (
+                <article
+                  key={point.title}
+                  className={`py-7 ${idx === 0 ? "pt-0 lg:pt-7" : "border-t border-border"}`}
+                >
+                  <div className="flex gap-5">
+                    <span className="text-3xl font-extrabold tracking-tight text-primary/70 stat-number" aria-hidden>
+                      {String(idx + 1).padStart(2, "0")}
+                    </span>
+                    <div>
+                      <h3 className="text-lg font-bold text-foreground mb-1.5">{point.title}</h3>
+                      <p className="text-muted-foreground max-w-xl">{point.description}</p>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* How we work: three principles */}
-      <section className="section-y" aria-label="How we work">
+      <section className="section-y border-b border-border" aria-label="How we work">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{howWeWork.label}</SectionLabel>
@@ -195,27 +224,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Built on experience: founder credibility */}
-      <section className="section-y section-alt border-y border-border" aria-label="Built on experience">
-        <div className="container mx-auto px-6 md:px-12">
-          <div className="max-w-2xl mb-10">
-            <SectionLabel>{experience.label}</SectionLabel>
-            <h2 className="heading-section mb-4">{experience.title}</h2>
-            <p className="text-lead">{experience.intro}</p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-9 mb-9">
-            {experience.areas.map((area) => (
-              <article key={area.title} className="border-t-2 border-primary/60 pt-5">
-                <h3 className="text-base font-bold text-foreground mb-1.5">{area.title}</h3>
-                <p className="text-[15px] text-muted-foreground">{area.description}</p>
-              </article>
-            ))}
-          </div>
-          <p className="text-[15px] text-muted-foreground max-w-3xl">{experience.note}</p>
-        </div>
-      </section>
-
-      {/* Partners and supporters: low on the page, same honest content as About */}
+      {/* Partners and supporters: low on the page, honest claims only */}
       <section className="section-y" aria-label="Partners and supporters">
         <div className="container mx-auto px-6 md:px-12">
           <SectionLabel>{partners.label}</SectionLabel>
