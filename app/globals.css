@@ -23,6 +23,7 @@
   --color-primary: hsl(var(--primary));
   --color-primary-foreground: hsl(var(--primary-foreground));
   --color-primary-border: var(--primary-border);
+  --color-primary-bright: hsl(var(--primary-bright));
 
   --color-secondary: hsl(var(--secondary));
   --color-secondary-foreground: hsl(var(--secondary-foreground));
@@ -54,7 +55,7 @@
   --app-font-sans: 'Inter', sans-serif;
   --app-font-serif: Georgia, serif;
   --app-font-mono: Menlo, monospace;
-  --radius: 0.625rem;
+  --radius: 0.5rem;
   --site-nav-height: 5.25rem;
 
   /* Typography scale */
@@ -64,37 +65,41 @@
   --leading-prose: 1.75;
   --leading-tight-display: 1.08;
 
-  --background: 210 25% 99%;
-  --foreground: 220 30% 12%;
+  /* Near-monochrome neutrals. See DESIGN.md. */
+  --background: 0 0% 99%;
+  --foreground: 0 0% 11%;
 
   --card: 0 0% 100%;
-  --card-foreground: 220 30% 12%;
-  --card-border: 214 20% 92%;
+  --card-foreground: 0 0% 11%;
+  --card-border: 0 0% 89%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 220 30% 12%;
-  --popover-border: 214 20% 92%;
+  --popover-foreground: 0 0% 11%;
+  --popover-border: 0 0% 89%;
 
-  /* Primary: calm teal — institutional, trustworthy */
-  --primary: 172 45% 38%;
+  /* The one accent: machinery orange, drawn from factory tones (safety
+     orange, rust, painted machine enamel). Dark enough for white text at AA.
+     --primary-bright is decorative only (graph edges, marks), never text. */
+  --primary: 21 90% 35%;
   --primary-foreground: 0 0% 100%;
+  --primary-bright: 26 96% 54%;
 
-  /* Secondary: soft slate */
-  --secondary: 220 20% 22%;
+  /* Secondary: dark neutral */
+  --secondary: 0 0% 16%;
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 210 20% 96%;
-  --muted-foreground: 220 10% 46%;
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 40%;
 
-  --accent: 210 22% 94%;
-  --accent-foreground: 220 30% 12%;
+  --accent: 0 0% 94%;
+  --accent-foreground: 0 0% 11%;
 
-  --destructive: 0 72% 51%;
+  --destructive: 0 72% 45%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 214 20% 90%;
-  --input: 214 20% 90%;
-  --ring: 172 45% 38%;
+  --border: 0 0% 89%;
+  --input: 0 0% 89%;
+  --ring: 21 90% 35%;
 
   --primary-border: hsl(var(--primary));
   --secondary-border: hsl(var(--secondary));
@@ -148,6 +153,13 @@
   :target {
     scroll-margin-top: 96px;
   }
+
+  /* Visible focus everywhere (WCAG 2.2 AA). Components may add their own
+     ring, but the outline is never removed without a replacement. */
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
 }
 
 @layer utilities {
@@ -156,9 +168,9 @@
     transition: box-shadow 0.22s ease, transform 0.22s ease, border-color 0.22s ease;
   }
   .card-hover:hover {
-    box-shadow: 0 8px 32px -10px rgba(30, 80, 90, 0.12);
+    box-shadow: 0 8px 32px -10px rgba(0, 0, 0, 0.1);
     transform: translateY(-2px);
-    border-color: hsl(214 20% 82%);
+    border-color: hsl(0 0% 82%);
   }
 
   /* Button elevate */
@@ -166,18 +178,25 @@
     transition: box-shadow 0.18s ease, transform 0.18s ease;
   }
   .hover-elevate:hover {
-    box-shadow: 0 6px 20px -4px rgba(45, 120, 110, 0.28);
+    box-shadow: 0 6px 20px -4px rgba(0, 0, 0, 0.18);
     transform: translateY(-1px);
   }
 
   /* Alternating section background */
   .section-alt {
-    background-color: hsl(210 22% 97%);
+    background-color: hsl(0 0% 96%);
   }
 
-  /* Soft CTA section */
+  /* Soft CTA section: warm wash in the accent family, kept light */
   .section-cta {
-    background: linear-gradient(180deg, hsl(210 25% 98%) 0%, hsl(172 30% 96%) 100%);
+    background: linear-gradient(180deg, hsl(36 65% 98%) 0%, hsl(30 60% 95%) 100%);
+  }
+
+  /* Living capability graph: matched edges carry a slow dash flow.
+     The global reduced-motion rule collapses this animation. */
+  .capgraph-flow {
+    stroke-dasharray: 5 9;
+    animation: capgraph-flow 1.4s linear infinite;
   }
 
   /* Monospace label */
@@ -199,14 +218,14 @@
 
   .heading-hero-accent {
     @apply block mt-1 sm:mt-1.5;
-    background: linear-gradient(135deg, hsl(172 45% 38%) 0%, hsl(200 50% 45%) 100%);
+    background: linear-gradient(135deg, hsl(21 90% 38%) 0%, hsl(32 95% 45%) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .hero-cta-primary {
-    @apply h-14 px-8 text-base font-semibold rounded-xl shadow-[0_8px_28px_-6px_rgba(45,120,110,0.45)] border-primary;
+    @apply h-14 px-8 text-base font-semibold rounded-xl shadow-[0_8px_28px_-6px_rgba(169,65,9,0.38)] border-primary;
   }
 
   .hero-cta-secondary {
@@ -295,8 +314,8 @@
   /* AI / infrastructure visual language */
   .bg-tech-grid {
     background-image:
-      linear-gradient(hsl(214 20% 90% / 0.6) 1px, transparent 1px),
-      linear-gradient(90deg, hsl(214 20% 90% / 0.6) 1px, transparent 1px);
+      linear-gradient(hsl(0 0% 89% / 0.6) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(0 0% 89% / 0.6) 1px, transparent 1px);
     background-size: 40px 40px;
   }
 
@@ -358,13 +377,13 @@
 
   /* Subtle inset card */
   .card-inset {
-    background-color: hsl(330 18% 97%);
-    border: 1px solid hsl(310 15% 90%);
+    background-color: hsl(0 0% 97%);
+    border: 1px solid hsl(0 0% 90%);
   }
 
   /* Gradient text */
   .text-gradient {
-    background: linear-gradient(135deg, hsl(172 45% 38%) 0%, hsl(200 50% 45%) 100%);
+    background: linear-gradient(135deg, hsl(21 90% 38%) 0%, hsl(32 95% 45%) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -372,7 +391,7 @@
 
   /* Dot grid pattern */
   .bg-dot-grid {
-    background-image: radial-gradient(circle, hsl(214 18% 86%) 1px, transparent 1px);
+    background-image: radial-gradient(circle, hsl(0 0% 86%) 1px, transparent 1px);
     background-size: 22px 22px;
   }
 
@@ -506,4 +525,26 @@
 
 @keyframes hero-flow-dash {
   to { stroke-dashoffset: -16; }
+}
+
+/* Reduced motion: collapse every animation and transition site-wide,
+   including the keyframe utilities above and Framer Motion inline styles
+   cannot be reached from CSS, so components must also keep durations short. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes capgraph-flow {
+  to {
+    stroke-dashoffset: -28;
+  }
 }

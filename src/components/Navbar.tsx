@@ -9,13 +9,12 @@ import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
-  { href: "/", label: "Home" },
-  { href: "/operational-domains", label: "Operational Domains" },
+  { href: "/#xfactory", label: "XFactory" },
+  { href: "/#viveka", label: "Viveka" },
   { href: "/projects", label: "Projects" },
-  { href: "/capabilities", label: "Capabilities" },
+  { href: "/services", label: "Services" },
+  { href: "/funders", label: "Funders" },
   { href: "/about", label: "About" },
-  { href: "/team", label: "Team" },
-  { href: "/partner", label: "Partner" },
 ];
 
 export function Navbar() {
@@ -36,15 +35,6 @@ export function Navbar() {
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
     return pathname === href || pathname.startsWith(`${href}/`);
-  };
-
-  const scrollToPartnershipForm = (event: React.MouseEvent<HTMLAnchorElement>) => {
-    setMobileMenuOpen(false);
-    if (pathname !== "/partner") return;
-
-    event.preventDefault();
-    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth", block: "start" });
-    window.history.pushState(null, "", "/partner#contact");
   };
 
   return (
@@ -94,9 +84,9 @@ export function Navbar() {
         </div>
 
         <div className="hidden xl:block">
-          <Link href="/partner#contact" onClick={scrollToPartnershipForm}>
+          <Link href="/contact">
             <Button variant="default" className="font-semibold px-6 text-base hover-elevate">
-              Partner With Us
+              Start a pilot
             </Button>
           </Link>
         </div>
@@ -135,9 +125,9 @@ export function Navbar() {
                 </Link>
               ))}
               <div className="pt-4 mt-2 border-t border-border">
-                <Link href="/partner#contact" onClick={scrollToPartnershipForm}>
+                <Link href="/contact">
                   <Button variant="default" className="w-full justify-center">
-                    Partner With Us
+                    Start a pilot
                   </Button>
                 </Link>
               </div>
