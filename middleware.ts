@@ -10,7 +10,6 @@ const PHAARVAI_FIRST_SEGMENTS = new Set([
   "capabilities",
   "contact",
   "dashboard",
-  "funders",
   "funding-partnerships",
   "insights",
   "login",

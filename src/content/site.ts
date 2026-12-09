@@ -114,7 +114,6 @@ export const siteContent = {
         { label: "Viveka", href: "/#viveka" },
         { label: "Projects", href: "/projects" },
         { label: "Services", href: "/services" },
-        { label: "Funders & Partners", href: "/funders" },
         { label: "About", href: "/about" },
       ],
       connect: [
@@ -123,6 +122,8 @@ export const siteContent = {
       ],
     },
     copyright: `© ${new Date().getFullYear()} Phaarvai. All rights reserved.`,
+    legal:
+      "Phaarvai Technologies Private Limited, Chennai, Tamil Nadu, India. DPIIT recognised startup (Startup India), recognition DIPP288684.",
   },
 };
 

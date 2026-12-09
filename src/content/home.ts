@@ -170,6 +170,6 @@ export const homeContent = {
     description:
       "If you run a factory with machines standing idle, or you place work with factories and cannot see who can take it, we should talk.",
     primary: { label: "Start a pilot conversation", href: "/contact" },
-    secondary: { label: "For funders and partners", href: "/funders" },
+    secondary: { label: "About Phaarvai", href: "/about" },
   },
 };

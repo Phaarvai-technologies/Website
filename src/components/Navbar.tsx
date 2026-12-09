@@ -13,7 +13,6 @@ const links = [
   { href: "/#viveka", label: "Viveka" },
   { href: "/projects", label: "Projects" },
   { href: "/services", label: "Services" },
-  { href: "/funders", label: "Funders" },
   { href: "/about", label: "About" },
 ];
 
