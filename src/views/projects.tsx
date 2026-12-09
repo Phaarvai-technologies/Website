@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Search } from "lucide-react";
 import { projects } from "@/content/projects";
+import { portfolio } from "@/content/portfolio";
 import { ProjectCard } from "@/components/ProjectCard";
 import { CTASection } from "@/components/CTASection";
 import { PageSEO } from "@/components/PageSEO";
@@ -28,6 +29,34 @@ export default function Projects() {
 
       <article className="page-shell bg-background">
         <div className="container mx-auto px-6 md:px-12">
+          {/* The portfolio, in hierarchy order, with honest maturity labels.
+              The searchable catalogue below is the wider project record. */}
+          <section aria-label="The Phaarvai portfolio" className="mb-16">
+            <span className="label-mono mb-4 block">Portfolio</span>
+            <h1 className="heading-page mb-4">One lead product, a small portfolio behind it</h1>
+            <p className="text-lead max-w-2xl mb-9">
+              XFactory leads. The supporting projects carry their honest stage:
+              live build, in validation, or concept.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+              {portfolio.map((entry) => (
+                <article
+                  key={entry.id}
+                  className={`bg-card border rounded-xl card-pad-sm ${
+                    entry.id === "xfactory" ? "border-2 border-primary/50" : "border-border"
+                  }`}
+                >
+                  <span className="inline-block text-[11px] font-mono font-medium tracking-[0.12em] uppercase text-primary bg-primary/[0.08] border border-primary/20 px-2.5 py-1 rounded-full">
+                    {entry.maturity}
+                  </span>
+                  <h2 className="text-lg font-bold text-foreground mt-3.5 mb-1.5">{entry.name}</h2>
+                  <p className="font-medium text-foreground mb-2">{entry.summary}</p>
+                  <p className="text-[15px] text-muted-foreground">{entry.description}</p>
+                </article>
+              ))}
+            </div>
+          </section>
+
           <motion.div
             className="mb-12"
             initial={{ opacity: 0, y: 10 }}

@@ -80,7 +80,10 @@ export function Footer() {
         </motion.div>
 
         <div className="border-t border-white/10 pt-10 flex flex-col md:flex-row justify-between items-center gap-4 text-[15px] text-white/45">
-          <p>{footer.copyright}</p>
+          <div className="text-center md:text-left">
+            <p>{footer.copyright}</p>
+            <p className="text-[13px] text-white/35 mt-1.5">{footer.legal}</p>
+          </div>
           <motion.div className="flex gap-6">
             {footer.links.connect.map((link) => (
               <Link key={link.href} href={link.href} className="hover:text-white transition-colors">

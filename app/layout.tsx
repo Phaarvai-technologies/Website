@@ -6,11 +6,11 @@ import { SiteChrome } from "@/components/SiteChrome";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.phaarvai.com"),
   title: {
-    default: "Phaarvai — Applied AI & Intelligent Infrastructure",
+    default: "Phaarvai — Factory capacity, verified and matched",
     template: "%s | Phaarvai",
   },
   description:
-    "Phaarvai designs, deploys, and operates AI-powered systems and intelligent infrastructure for enterprise, government, and institutional environments.",
+    "Phaarvai builds XFactory, the verified capability record for factories, matching new work to spare machine capacity, and Viveka, a voice-first document explainer in English, Tamil and Hindi.",
   openGraph: {
     type: "website",
     siteName: "Phaarvai",

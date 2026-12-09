@@ -104,23 +104,26 @@ export const siteContent = {
     secondary: { label: "Contact Phaarvai", href: "/partner#contact" },
   },
   footer: {
-    tagline: "Building Applied AI Systems for Real-World Impact",
-    statement: "AI-powered infrastructure and intelligent systems for enterprise and government.",
+    tagline: "Factory capacity, verified and matched",
+    statement:
+      "Phaarvai builds XFactory, the verified capability record for factories, and Viveka, a voice-first document explainer in English, Tamil and Hindi.",
     email: "partnerships@phaarvai.com",
     links: {
       explore: [
-        { label: "Operational Domains", href: "/operational-domains" },
+        { label: "XFactory", href: "/#xfactory" },
+        { label: "Viveka", href: "/#viveka" },
         { label: "Projects", href: "/projects" },
-        { label: "Capabilities", href: "/capabilities" },
+        { label: "Services", href: "/services" },
         { label: "About", href: "/about" },
-        { label: "Team", href: "/team" },
       ],
       connect: [
+        { label: "Start a pilot", href: "/contact" },
         { label: "Partner With Us", href: "/partner#contact" },
-        { label: "Contact", href: "/partner#contact" },
       ],
     },
     copyright: `© ${new Date().getFullYear()} Phaarvai. All rights reserved.`,
+    legal:
+      "Phaarvai Technologies Private Limited, Chennai, Tamil Nadu, India. DPIIT recognised startup (Startup India), recognition DIPP288684.",
   },
 };
 
