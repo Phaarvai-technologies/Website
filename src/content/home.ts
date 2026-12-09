@@ -1,175 +1,113 @@
+/**
+ * Homepage: mission-led, in the order Praveen set on 9 Dec 2026.
+ * Mission and the people served first, then the problem at human level,
+ * what we are working toward (aims, honestly framed, never results),
+ * our work, how we work, founder experience, partners low on the page,
+ * and a closing invitation.
+ *
+ * Honesty rules: Phaarvai is pre-revenue, with no users and no signed
+ * pilots yet. Impact is stated as aims and commitments only, with how
+ * progress will be measured. No invented metrics, testimonials, clients
+ * or impact numbers anywhere on this page.
+ */
 export const homeContent = {
   hero: {
-    label: "XFactory by Phaarvai",
-    headline: "Factory capacity, verified and matched",
+    label: "Phaarvai",
+    headline: "AI that serves the people large systems overlook",
     subheadline:
-      "XFactory maps what factories can actually make, checks it on the ground, and matches new work to spare machine capacity that is invisible today.",
-    ctaPrimary: { label: "Start a pilot conversation", href: "/contact" },
-    ctaSecondary: { label: "See how verification works", href: "#verification" },
-    note: "Every capability we publish is checked by our team first. Nothing is self-declared.",
+      "Phaarvai builds technology with small factories and the people who run them, and for anyone shut out by documents and systems that were never written in their language. Two efforts carry that mission today: XFactory, which makes what factories can do visible and verified, and Viveka, which explains documents out loud in English, Tamil and Hindi.",
+    ctaPrimary: { label: "See what we are building", href: "/projects" },
+    ctaSecondary: { label: "About Phaarvai", href: "/about" },
+    note: "A young, bootstrapped product company in Chennai. We are at pilot stage, and we say so plainly.",
+    graphCaption:
+      "At the heart of XFactory is a verified capability graph: what each machine can do, checked on the ground, matched to the work that needs it.",
   },
   problem: {
-    label: "The problem",
-    title: "Spare capacity exists. Nobody can see it.",
+    label: "Why we exist",
+    title: "The people we build for are easy to overlook",
     intro:
-      "Most factories are set up for one product cycle. Between orders, their machines sit idle, and the work those machines could take goes elsewhere or is never placed at all.",
+      "Large systems are designed for large organisations: big factories with IT teams, and citizens who read official English with ease. The people below are neither, and the systems pass them by.",
     points: [
       {
-        title: "Capacity is invisible",
+        title: "Machines idle while work goes elsewhere",
         description:
-          "A factory's real capabilities are known inside its own gate and almost nowhere else. Smaller companies that need machining, fabrication or finishing cannot find who can do the work nearby.",
+          "A small factory is set up for one product cycle. Between orders its machines stand still, even when they could take other work. The owner watches capacity sit idle while buyers place that work far away, or do not place it at all.",
       },
       {
-        title: "Listings cannot be trusted",
+        title: "What a factory can do is locked inside its gate",
         description:
-          "Directory listings are self-declared. A buyer cannot tell from a listing whether a machine exists, what it can hold, or whether it is free this month.",
+          "A factory's real know-how lives in the owner's head and on the shop floor: which machine can hold what, what the unit has made before, what it could make next. Almost none of it exists as a record anyone outside the gate can trust.",
       },
       {
-        title: "Idle machines earn nothing",
+        title: "Documents and systems speak the wrong language",
         description:
-          "While that capacity stays invisible, machines stand idle between orders and factories miss work they are already equipped to do.",
+          "Official letters, application portals and business software assume fluent English and digital confidence. For people who work in Tamil or Hindi, a document they cannot fully read can decide whether they get an order, a scheme benefit, or a fair hearing.",
       },
     ],
   },
-  xfactory: {
-    label: "Product",
-    title: "XFactory: the verified capability record",
+  aims: {
+    label: "What we are working toward",
+    title: "Three aims, stated as aims",
     intro:
-      "XFactory builds a verified record of every machine in a factory: what it is, what it can make, and when it has spare capacity. Buyers search the record, not a directory of claims.",
-    points: [
-      {
-        title: "Mapped",
-        description:
-          "Every machine in a participating factory is recorded, with the work it can actually do, gathered on a guided walkthrough of the shop floor.",
-      },
-      {
-        title: "Verified",
-        description:
-          "Computer vision reads machines and nameplates from the walkthrough, and our team checks the record in person before anything is published.",
-      },
-      {
-        title: "Matched",
-        description:
-          "A new requirement is matched against verified capability and availability, including work split across nearby units in the same estate or cluster.",
-      },
-      {
-        title: "Kept current",
-        description:
-          "Records are revisited and re-checked, so what a buyer sees reflects what the factory can do now, not what it could do a year ago.",
-      },
-    ],
-    cta: { label: "Open XFactory", href: "/projects/xfactory" },
-  },
-  viveka: {
-    label: "Also from Phaarvai",
-    title: "Viveka: documents explained in your language",
-    description:
-      "Viveka is a voice-first document explainer in English, Tamil and Hindi. A person photographs a document, asks about it out loud, and hears a plain explanation of what it says and what it asks of them. It is the shared voice and language layer under Phaarvai's products, and it is how factory teams update their XFactory records by phone, in the language they work in.",
-    points: ["English, Tamil and Hindi", "Voice first, built for phones", "Plain explanations, not summaries full of jargon"],
-  },
-  verification: {
-    label: "How verification works",
-    title: "Verified on the ground, not self-declared",
-    intro:
-      "A capability appears on XFactory only after it has been through all four steps. This is the difference between XFactory and a listing site.",
-    steps: [
-      {
-        title: "Guided walkthrough",
-        description:
-          "A factory team member walks the shop floor with a phone, following guided prompts in their own language through Viveka. Machines and nameplates are filmed as they go.",
-      },
-      {
-        title: "Computer vision",
-        description:
-          "The walkthrough footage is analysed to identify machines and read nameplates, and each machine is matched against a curated knowledge base of what that machine can do.",
-      },
-      {
-        title: "Human verification",
-        description:
-          "A Phaarvai team member checks the record against the footage and the factory, and corrects it with the factory before it goes live. Unverified machines stay marked as in check.",
-      },
-      {
-        title: "Privacy layer",
-        description:
-          "Only verified capability and availability are published. No personal data, no production data, no proprietary designs. Each factory agrees what is recorded and what is shared.",
-      },
-    ],
-  },
-  pilot: {
-    label: "Work with us",
-    title: "Pilots: one estate, one cluster, done properly",
-    intro:
-      "Phaarvai is a young company and XFactory is at pilot stage. We would rather show you exactly what a pilot involves than make claims we cannot back up yet.",
-    points: [
-      {
-        title: "What a pilot covers",
-        description:
-          "One industrial estate or cluster. We map and verify the machines of participating factories, publish their agreed capability records, and run live matching for requirements that come in during the pilot.",
-      },
-      {
-        title: "What we need from you",
-        description:
-          "Factories willing to do one guided walkthrough each and to check their own records. Buyers or anchor organisations bring real requirements for us to match against.",
-      },
-      {
-        title: "What you get",
-        description:
-          "A verified capability record for every participating factory, a view of the estate's combined capacity, and matched introductions where verified capability fits a requirement.",
-      },
-      {
-        title: "What we will not claim",
-        description:
-          "We do not promise orders, volumes or savings. Matching depends on real requirements arriving, and we will report honestly on what the pilot finds.",
-      },
-    ],
-    cta: { label: "Talk to us about a pilot", href: "/contact" },
-  },
-  faq: {
-    label: "Questions",
-    title: "Frequently asked questions",
+      "These are commitments, not results. Our first pilots are still being sought, so there are no outcome numbers to show yet. What we can do now is say plainly what we are trying to change, and how we will measure it once the work starts. We will publish what the pilots find, including where we fall short.",
     items: [
       {
-        question: "How is XFactory different from a directory like IndiaMART?",
-        answer:
-          "Directories publish what a factory says about itself. XFactory publishes only what our team has checked on the ground: the machine, what it can do, and whether it has capacity. If we have not verified it, it is marked as in check or not shown.",
+        title: "Idle capacity, put to work",
+        statement:
+          "Small factories in the clusters we work with can offer their verified spare capacity to the buyers who need it, instead of that capacity sitting invisible behind the factory gate.",
+        measure:
+          "How we will measure it: verified capability records published with each factory's agreement, and the requirements matched against them, reported after every pilot.",
       },
       {
-        question: "What does a factory have to do to join?",
-        answer:
-          "One guided walkthrough with a phone, then a short check of the draft record with our team. The factory agrees what is published before anything goes live, and can ask for changes or removal.",
+        title: "Know-how that outlives the order book",
+        statement:
+          "What a factory's machines can do is recorded properly, in the factory's own words, checked on the ground, and kept current, so the knowledge does not live only in one person's memory.",
+        measure:
+          "How we will measure it: records created, records re-checked on schedule, and the share of records each factory has reviewed and approved itself.",
       },
       {
-        question: "What information about a factory becomes public?",
-        answer:
-          "Verified capability and availability only: machine types, the work they can take, and spare capacity. Personal data, production data, customer details and proprietary designs are never published.",
+        title: "Documents people can act on",
+        statement:
+          "A person holding an official letter, a form or a notice can hear what it says and what it asks of them, in English, Tamil or Hindi, in plain words, and decide what to do next.",
+        measure:
+          "How we will measure it: documents explained through Viveka and the languages people choose, published as the service reaches people.",
+      },
+    ],
+  },
+  work: {
+    label: "Our work",
+    title: "What we are building",
+    intro:
+      "One lead product, a small portfolio behind it, each piece labelled with its honest stage: what is a live build, what is being validated, and what is still a concept.",
+  },
+  howWeWork: {
+    label: "How we work",
+    title: "Principles before products",
+    intro:
+      "The same three rules govern everything we build, whichever product it ships in.",
+    principles: [
+      {
+        title: "Verified, not self-declared",
+        description:
+          "Nothing we publish rests on anyone's say-so. Capability is checked on the ground, by people, before it is shown to the world. If we have not verified it, we mark it as in check or we do not show it.",
       },
       {
-        question: "How does matching work?",
-        answer:
-          "A requirement is compared with the verified capability graph for an estate or cluster. Where one factory cannot cover the whole job, the match can be split across nearby units. Every match is against verified records, not listings.",
+        title: "Privacy by design",
+        description:
+          "Each factory agrees what is recorded and what is shared. We publish verified capability and availability only: no personal data, no production data, no proprietary designs, ever.",
       },
       {
-        question: "What is Viveka?",
-        answer:
-          "Viveka explains documents out loud in English, Tamil and Hindi. It is a Phaarvai product in its own right, and it is also the voice layer factory teams use to capture and update XFactory records by phone.",
-      },
-      {
-        question: "What does a pilot cost?",
-        answer:
-          "Pilot scope is agreed individually, depending on the size of the estate and the number of factories. Talk to us about what you have in mind and we will put a clear scope and price in writing before anything starts.",
-      },
-      {
-        question: "Who is Phaarvai?",
-        answer:
-          "Phaarvai Technologies Private Limited is a product company building XFactory and Viveka. Our services work for institutions is described separately on the Services page, so this site stays clear about what is a product and what is a service.",
+        title: "Built with the people who will use it",
+        description:
+          "Factory owners and their teams, in their own language, on the phones they already carry. If something does not work standing on a shop floor, it does not ship.",
       },
     ],
   },
   finalCta: {
-    title: "Have capacity to offer, or work to place?",
+    title: "Build this with us",
     description:
-      "If you run a factory with machines standing idle, or you place work with factories and cannot see who can take it, we should talk.",
-    primary: { label: "Start a pilot conversation", href: "/contact" },
-    secondary: { label: "About Phaarvai", href: "/about" },
+      "If you run a small factory, place work with factories, work with manufacturing clusters, or fund work like this, we would like to hear from you.",
+    primary: { label: "Start a conversation", href: "/contact" },
+    secondary: { label: "Explore XFactory", href: "/products/xfactory" },
   },
 };

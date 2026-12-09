@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CapabilityGraph } from "@/components/CapabilityGraph";
-import { FaqAccordion } from "@/components/home/FaqAccordion";
 import { homeContent } from "@/content/home";
 import { portfolio } from "@/content/portfolio";
 import { credibility } from "@/content/credibility";
@@ -20,60 +19,56 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, problem, xfactory, viveka, verification, pilot, faq, finalCta } =
-    homeContent;
+  const { hero, problem, aims, work, howWeWork, finalCta } = homeContent;
   const [leadProject, ...supportingProjects] = portfolio;
   const { experience, partners, registrations } = credibility;
 
   return (
     <>
-      {/* Hero: XFactory first, light, the living capability graph */}
+      {/* Hero: the mission first, human-led; the capability graph sits below as a motif */}
       <section
         className="relative overflow-hidden bg-background pt-[calc(var(--site-nav-height)+2.5rem)] pb-20 md:pb-28"
-        aria-label="XFactory"
+        aria-label="Our mission"
       >
         <div className="container mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.05fr] gap-12 lg:gap-16 items-center">
-            <div className="max-w-xl">
-              <SectionLabel>{hero.label}</SectionLabel>
-              <h1 className="heading-hero mb-6">{hero.headline}</h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-9">
-                {hero.subheadline}
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 mb-7">
-                <Link href={hero.ctaPrimary.href} className="sm:shrink-0">
-                  <Button size="lg" className="hero-cta-primary w-full sm:w-auto gap-2">
-                    {hero.ctaPrimary.label}
-                    <ArrowRight size={18} aria-hidden />
-                  </Button>
-                </Link>
-                <Link href={hero.ctaSecondary.href} className="sm:shrink-0">
-                  <Button size="lg" variant="outline" className="hero-cta-secondary w-full sm:w-auto">
-                    {hero.ctaSecondary.label}
-                  </Button>
-                </Link>
-              </div>
-              <p className="flex items-start gap-2 text-[15px] text-muted-foreground">
-                <CheckCircle2 size={18} className="text-primary shrink-0 mt-0.5" aria-hidden />
-                <span>{hero.note}</span>
-              </p>
+          <div className="max-w-3xl">
+            <SectionLabel>{hero.label}</SectionLabel>
+            <h1 className="heading-hero mb-6">{hero.headline}</h1>
+            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-9">
+              {hero.subheadline}
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 mb-7">
+              <Link href={hero.ctaPrimary.href} className="sm:shrink-0">
+                <Button size="lg" className="hero-cta-primary w-full sm:w-auto gap-2">
+                  {hero.ctaPrimary.label}
+                  <ArrowRight size={18} aria-hidden />
+                </Button>
+              </Link>
+              <Link href={hero.ctaSecondary.href} className="sm:shrink-0">
+                <Button size="lg" variant="outline" className="hero-cta-secondary w-full sm:w-auto">
+                  {hero.ctaSecondary.label}
+                </Button>
+              </Link>
             </div>
-
-            <figure className="w-full">
-              <div className="bg-card border border-border rounded-xl p-4 sm:p-6 overflow-x-auto">
-                <CapabilityGraph className="w-full min-w-[420px] h-auto" />
-              </div>
-              <figcaption className="text-[13px] text-muted-foreground mt-3">
-                A capability graph: machines on the left, a new requirement on
-                the right, matched only where capability is verified.
-              </figcaption>
-            </figure>
+            <p className="flex items-start gap-2 text-[15px] text-muted-foreground">
+              <CheckCircle2 size={18} className="text-primary shrink-0 mt-0.5" aria-hidden />
+              <span>{hero.note}</span>
+            </p>
           </div>
+
+          <figure className="w-full mt-14 md:mt-20">
+            <div className="bg-card border border-border rounded-xl p-4 sm:p-6 overflow-x-auto">
+              <CapabilityGraph className="w-full min-w-[420px] h-auto" />
+            </div>
+            <figcaption className="text-[13px] text-muted-foreground mt-3 max-w-2xl">
+              {hero.graphCaption}
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      {/* Problem: editorial rows, not cards */}
-      <section className="section-y section-alt border-y border-border" aria-label="The problem">
+      {/* The problem, at human level: editorial rows, not cards */}
+      <section className="section-y section-alt border-y border-border" aria-label="Why we exist">
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-10 lg:gap-20">
             <div>
@@ -103,98 +98,38 @@ export default function Home() {
         </div>
       </section>
 
-      {/* XFactory: points beside a sample capability record */}
-      <section id="xfactory" className="section-y scroll-mt-24" aria-label="XFactory">
+      {/* What we are working toward: aims framed as commitments, with how progress will be measured */}
+      <section className="section-y" aria-label="What we are working toward">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
-            <SectionLabel>{xfactory.label}</SectionLabel>
-            <h2 className="heading-section mb-4">{xfactory.title}</h2>
-            <p className="text-lead">{xfactory.intro}</p>
+            <SectionLabel>{aims.label}</SectionLabel>
+            <h2 className="heading-section mb-4">{aims.title}</h2>
+            <p className="text-lead">{aims.intro}</p>
           </div>
-          <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_1fr] gap-10 lg:gap-16 items-start">
-            <div>
-              {xfactory.points.map((point, idx) => (
-                <article key={point.title} className={`py-6 ${idx > 0 ? "border-t border-border" : "pt-0"}`}>
-                  <h3 className="text-lg font-bold text-foreground mb-1.5">{point.title}</h3>
-                  <p className="text-muted-foreground max-w-xl">{point.description}</p>
-                </article>
-              ))}
-              <Link
-                href={xfactory.cta.href}
-                className="inline-flex items-center gap-1.5 min-h-11 mt-2 text-base font-semibold text-primary hover:underline underline-offset-4"
-              >
-                {xfactory.cta.label}
-                <ArrowRight size={17} aria-hidden />
-              </Link>
-            </div>
-
-            {/* Sample capability record: illustrative product UI */}
-            <figure className="bg-card border border-border rounded-xl overflow-hidden lg:sticky lg:top-28">
-              <div className="flex items-center justify-between px-6 py-4 border-b border-border bg-muted/60">
-                <span className="text-sm font-semibold text-foreground">Capability record</span>
-                <span className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-primary">
-                  <BadgeCheck size={15} aria-hidden />
-                  Verified
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+            {aims.items.map((aim, idx) => (
+              <article key={aim.title} className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col">
+                <span className="label-mono mb-3 block" aria-hidden>
+                  Aim {String(idx + 1).padStart(2, "0")}
                 </span>
-              </div>
-              <dl className="px-6 py-5 flex flex-col gap-4 text-[15px]">
-                <div>
-                  <dt className="text-muted-foreground text-[13px] uppercase tracking-wide mb-0.5">Machine</dt>
-                  <dd className="font-semibold text-foreground">CNC Lathe</dd>
-                </div>
-                <div>
-                  <dt className="text-muted-foreground text-[13px] uppercase tracking-wide mb-0.5">Verified to do</dt>
-                  <dd className="text-foreground">Turning, facing and threading, small and medium batches</dd>
-                </div>
-                <div>
-                  <dt className="text-muted-foreground text-[13px] uppercase tracking-wide mb-0.5">Spare capacity</dt>
-                  <dd className="text-foreground">Shown only with the factory's agreement, and kept current</dd>
-                </div>
-                <div>
-                  <dt className="text-muted-foreground text-[13px] uppercase tracking-wide mb-0.5">How it was checked</dt>
-                  <dd className="text-foreground">Guided walkthrough, nameplate read by computer vision, checked in person by our team</dd>
-                </div>
-              </dl>
-              <figcaption className="px-6 py-3.5 border-t border-border text-[13px] text-muted-foreground">
-                Illustrative record. A real one names the factory, with its agreement, and carries the check date.
-              </figcaption>
-            </figure>
+                <h3 className="text-lg font-bold text-foreground mb-2">{aim.title}</h3>
+                <p className="text-[15px] text-muted-foreground mb-5">{aim.statement}</p>
+                <p className="text-[13px] text-muted-foreground border-t border-border pt-4 mt-auto">
+                  {aim.measure}
+                </p>
+              </article>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Viveka */}
-      <section id="viveka" className="section-y section-alt border-y border-border scroll-mt-24" aria-label="Viveka">
-        <div className="container mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1fr] gap-10 lg:gap-16">
-            <div>
-              <SectionLabel>{viveka.label}</SectionLabel>
-              <h2 className="heading-section mb-4">{viveka.title}</h2>
-              <p className="text-lead">{viveka.description}</p>
-            </div>
-            <ul className="flex flex-col justify-center gap-4">
-              {viveka.points.map((point) => (
-                <li key={point} className="flex items-start gap-3 bg-card border border-border rounded-xl card-pad-sm">
-                  <CheckCircle2 size={20} className="text-primary shrink-0 mt-0.5" aria-hidden />
-                  <span className="text-base font-medium text-foreground">{point}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* Portfolio: lead product wide, supporting projects grouped */}
-      <section className="section-y" aria-label="The Phaarvai portfolio">
+      {/* Our work: lead product wide, supporting projects grouped, honest stage labels */}
+      <section className="section-y section-alt border-y border-border" aria-label="Our work">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
-            <SectionLabel>Portfolio</SectionLabel>
-            <h2 className="heading-section mb-4">One lead product, a small portfolio behind it</h2>
-            <p className="text-lead">
-              Everything we build hangs off the verified capability record. Each
-              project carries its honest stage: what is live, what is being
-              validated, and what is still a concept.
-            </p>
+            <SectionLabel>{work.label}</SectionLabel>
+            <h2 className="heading-section mb-4">{work.title}</h2>
+            <p className="text-lead">{work.intro}</p>
           </div>
 
           <article className="bg-card border-2 border-primary/50 rounded-xl card-pad mb-6">
@@ -219,7 +154,11 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {supportingProjects.map((project) => (
-              <article key={project.id} className="bg-card border border-border rounded-xl card-pad-sm card-hover">
+              <article
+                key={project.id}
+                id={project.id === "viveka" ? "viveka" : undefined}
+                className="bg-card border border-border rounded-xl card-pad-sm card-hover scroll-mt-28"
+              >
                 <MaturityBadge label={project.maturity} />
                 <h3 className="text-lg font-bold text-foreground mt-3.5 mb-1.5">{project.name}</h3>
                 <p className="font-medium text-foreground mb-2">{project.summary}</p>
@@ -237,60 +176,27 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Verification: numbered timeline rows */}
-      <section id="verification" className="section-y section-alt border-y border-border scroll-mt-24" aria-label="How verification works">
+      {/* How we work: three principles */}
+      <section className="section-y" aria-label="How we work">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
-            <SectionLabel>{verification.label}</SectionLabel>
-            <h2 className="heading-section mb-4">{verification.title}</h2>
-            <p className="text-lead">{verification.intro}</p>
+            <SectionLabel>{howWeWork.label}</SectionLabel>
+            <h2 className="heading-section mb-4">{howWeWork.title}</h2>
+            <p className="text-lead">{howWeWork.intro}</p>
           </div>
-          <ol className="list-none max-w-4xl">
-            {verification.steps.map((step, idx) => (
-              <li key={step.title} className={`relative pl-16 sm:pl-20 py-7 ${idx > 0 ? "border-t border-border" : "pt-0"}`}>
-                <span
-                  className="absolute left-0 top-7 sm:top-7 flex h-11 w-11 items-center justify-center rounded-full bg-primary text-primary-foreground text-base font-bold stat-number"
-                  aria-hidden
-                >
-                  {idx + 1}
-                </span>
-                <h3 className="text-lg font-bold text-foreground mb-1.5">{step.title}</h3>
-                <p className="text-muted-foreground max-w-2xl">{step.description}</p>
-              </li>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-9">
+            {howWeWork.principles.map((principle) => (
+              <article key={principle.title} className="border-t-2 border-primary/60 pt-5">
+                <h3 className="text-base font-bold text-foreground mb-1.5">{principle.title}</h3>
+                <p className="text-[15px] text-muted-foreground">{principle.description}</p>
+              </article>
             ))}
-          </ol>
-        </div>
-      </section>
-
-      {/* Pilot: intro and CTA beside checklist rows */}
-      <section className="section-y" aria-label="Pilots">
-        <div className="container mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.3fr] gap-10 lg:gap-16">
-            <div>
-              <SectionLabel>{pilot.label}</SectionLabel>
-              <h2 className="heading-section mb-4">{pilot.title}</h2>
-              <p className="text-lead mb-9">{pilot.intro}</p>
-              <Link href={pilot.cta.href}>
-                <Button size="lg" className="h-12 px-8 font-semibold gap-2">
-                  {pilot.cta.label}
-                  <ArrowRight size={16} aria-hidden />
-                </Button>
-              </Link>
-            </div>
-            <div>
-              {pilot.points.map((point, idx) => (
-                <article key={point.title} className={`py-6 ${idx > 0 ? "border-t border-border" : "pt-0 lg:pt-6"}`}>
-                  <h3 className="text-base font-bold text-foreground mb-1.5">{point.title}</h3>
-                  <p className="text-[15px] text-muted-foreground max-w-xl">{point.description}</p>
-                </article>
-              ))}
-            </div>
           </div>
         </div>
       </section>
 
-      {/* Credibility: founder experience, partners, registrations */}
-      <section className="section-y section-alt border-y border-border" aria-label="Credibility">
+      {/* Built on experience: founder credibility */}
+      <section className="section-y section-alt border-y border-border" aria-label="Built on experience">
         <div className="container mx-auto px-6 md:px-12">
           <div className="max-w-2xl mb-10">
             <SectionLabel>{experience.label}</SectionLabel>
@@ -305,44 +211,34 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="text-[15px] text-muted-foreground max-w-3xl mb-16">{experience.note}</p>
-
-          <div className="border-t border-border pt-10">
-            <SectionLabel>{partners.label}</SectionLabel>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
-              {partners.items.map((partner) => (
-                <article key={partner.name} className="bg-card border border-border rounded-xl card-pad-sm">
-                  <h3 className="text-base font-bold text-foreground mb-1.5">{partner.name}</h3>
-                  <p className="text-[15px] text-muted-foreground">{partner.detail}</p>
-                </article>
-              ))}
-            </div>
-            <p className="text-[15px] text-muted-foreground max-w-3xl mb-8">{partners.platformsLine}</p>
-            <ul className="flex flex-col gap-1.5" aria-label="Registrations">
-              {registrations.items.map((item) => (
-                <li key={item} className="text-[13px] font-medium text-muted-foreground">
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
+          <p className="text-[15px] text-muted-foreground max-w-3xl">{experience.note}</p>
         </div>
       </section>
 
-      {/* FAQ */}
-      <section className="section-y" aria-label="Frequently asked questions">
+      {/* Partners and supporters: low on the page, same honest content as About */}
+      <section className="section-y" aria-label="Partners and supporters">
         <div className="container mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.6fr] gap-10">
-            <div>
-              <SectionLabel>{faq.label}</SectionLabel>
-              <h2 className="heading-section">{faq.title}</h2>
-            </div>
-            <FaqAccordion items={faq.items} />
+          <SectionLabel>{partners.label}</SectionLabel>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6 max-w-4xl">
+            {partners.items.map((partner) => (
+              <article key={partner.name} className="bg-card border border-border rounded-xl card-pad-sm">
+                <h3 className="text-base font-bold text-foreground mb-1.5">{partner.name}</h3>
+                <p className="text-[15px] text-muted-foreground">{partner.detail}</p>
+              </article>
+            ))}
           </div>
+          <p className="text-[15px] text-muted-foreground max-w-3xl mb-8">{partners.platformsLine}</p>
+          <ul className="flex flex-col gap-1.5" aria-label="Registrations">
+            {registrations.items.map((item) => (
+              <li key={item} className="text-[13px] font-medium text-muted-foreground">
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* Final CTA */}
+      {/* Closing invitation */}
       <section className="section-y section-cta border-t border-border" aria-label="Contact">
         <div className="container mx-auto px-6 md:px-12">
           <div className="max-w-3xl mx-auto text-center">

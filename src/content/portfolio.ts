@@ -23,8 +23,8 @@ export const portfolio: PortfolioEntry[] = [
     summary: "Verified factory capability mapping and spare capacity matching.",
     description:
       "Our lead product. XFactory maps every machine in a factory, verifies what it can do on the ground, and matches new requirements to verified spare capacity across an estate or cluster.",
-    href: "/projects/xfactory",
-    linkLabel: "Open XFactory",
+    href: "/products/xfactory",
+    linkLabel: "Explore XFactory",
   },
   {
     id: "viveka",
@@ -43,7 +43,7 @@ export const portfolio: PortfolioEntry[] = [
     summary: "Computer vision walkthrough and machine identification tooling.",
     description:
       "The tooling under XFactory's capture pipeline: guided phone video walkthroughs, machine identification and nameplate reading, building the draft capability record that our team then verifies.",
-    href: "/#verification",
+    href: "/products/xfactory#verification",
     linkLabel: "How verification works",
   },
   {

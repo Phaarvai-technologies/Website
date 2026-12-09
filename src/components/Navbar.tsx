@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
-  { href: "/#xfactory", label: "XFactory" },
+  { href: "/products/xfactory", label: "XFactory" },
   { href: "/#viveka", label: "Viveka" },
   { href: "/projects", label: "Projects" },
   { href: "/services", label: "Services" },

@@ -2,17 +2,17 @@ import type { Metadata } from "next";
 import HomePage from "@/views/home";
 
 export const metadata: Metadata = {
-  title: "Phaarvai — XFactory: verified factory capability and spare capacity matching",
+  title: "Phaarvai — AI that serves the people large systems overlook",
   description:
-    "XFactory maps what factories can actually make, verifies it on the ground, and matches new work to spare machine capacity. From Phaarvai, also the makers of Viveka.",
+    "Phaarvai builds technology with small factories and the people who run them, and for anyone shut out by documents and systems not written in their language. Makers of XFactory and Viveka.",
   alternates: {
     canonical: "https://www.phaarvai.com/",
   },
   openGraph: {
     url: "https://www.phaarvai.com/",
-    title: "Phaarvai — Factory capacity, verified and matched",
+    title: "Phaarvai — AI that serves the people large systems overlook",
     description:
-      "Verified factory capability mapping and spare capacity matching, checked on the ground and never self-declared.",
+      "Verified factory capability with XFactory, and documents explained in English, Tamil and Hindi with Viveka.",
   },
 };
 
