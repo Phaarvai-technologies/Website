@@ -80,7 +80,7 @@
   /* The one accent: machinery orange, drawn from factory tones (safety
      orange, rust, painted machine enamel). Dark enough for white text at AA.
      --primary-bright is decorative only (graph edges, marks), never text. */
-  --primary: 21 90% 35%;
+  --primary: 23 90% 42%;
   --primary-foreground: 0 0% 100%;
   --primary-bright: 26 96% 54%;
 
@@ -99,7 +99,7 @@
 
   --border: 0 0% 89%;
   --input: 0 0% 89%;
-  --ring: 21 90% 35%;
+  --ring: 23 90% 42%;
 
   --primary-border: hsl(var(--primary));
   --secondary-border: hsl(var(--secondary));
@@ -548,3 +548,191 @@
     stroke-dashoffset: -28;
   }
 }
+
+/* Ported from the former src/index.css: this app loads app/globals.css only.
+   Hero wash, FX layer (marquee, beams, reveal, twin scene), blueprint grid,
+   and the page-level horizontal overflow guard live here. */
+@layer utilities {
+  /* Card hover — refined shadow lift */
+  .card-hover {
+    transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+  }
+  .card-hover:hover {
+    box-shadow: 0 6px 24px -6px rgba(11, 31, 58, 0.10);
+    transform: translateY(-1px);
+    border-color: hsl(214 20% 82%);
+  }
+
+  /* Button elevate */
+  .hover-elevate {
+    transition: box-shadow 0.18s ease, transform 0.18s ease;
+  }
+  .hover-elevate:hover {
+    box-shadow: 0 4px 16px -4px rgba(37, 99, 235, 0.30);
+    transform: translateY(-1px);
+  }
+
+  /* Vibrant light hero wash: warm and alive, never dark (Praveen, 9 Dec 2026) */
+  .hero-vivid {
+    background:
+      radial-gradient(52rem 30rem at 88% -10%, hsla(174, 72%, 45%, 0.20), transparent 62%),
+      radial-gradient(46rem 28rem at -8% 0%, hsla(23, 95%, 55%, 0.22), transparent 60%),
+      radial-gradient(38rem 24rem at 55% 115%, hsla(262, 70%, 62%, 0.13), transparent 62%),
+      radial-gradient(30rem 20rem at 100% 90%, hsla(152, 65%, 45%, 0.12), transparent 60%),
+      linear-gradient(180deg, hsl(36, 100%, 98.5%) 0%, hsl(0, 0%, 100%) 78%);
+  }
+
+  /* Stellar redesign effects (patterns from the MIT component registries,
+     hand-built): animated beams, scroll reveal, spotlight cards, marquee.
+     Every effect has a no-JS and reduced-motion fallback that keeps all
+     content fully visible. */
+  .fx-beam {
+    stroke-dasharray: 10 240;
+    animation: fx-beam-flow 3.2s linear infinite;
+  }
+  @keyframes fx-beam-flow {
+    to { stroke-dashoffset: -250; }
+  }
+  .fx-node {
+    animation: fx-node-pulse 2.6s ease-in-out infinite;
+    transform-origin: center;
+    transform-box: fill-box;
+  }
+  @keyframes fx-node-pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.45); opacity: 0.75; }
+  }
+  .fx-reveal-init {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  .fx-reveal-in {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fx-marquee {
+    position: relative;
+    overflow: hidden;
+    overflow-x: clip;
+    contain: paint;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .fx-marquee-track {
+    display: flex;
+    gap: 0;
+    width: max-content;
+    animation: fx-marquee-scroll 36s linear infinite;
+  }
+  .fx-marquee:hover .fx-marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes fx-marquee-scroll {
+    to { transform: translateX(-50%); }
+  }
+  .fx-spot {
+    position: relative;
+  }
+  .fx-spot::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(
+      320px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      color-mix(in srgb, var(--spot-color) 13%, transparent),
+      transparent 70%
+    );
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    pointer-events: none;
+  }
+  .fx-spot:hover::before {
+    opacity: 1;
+  }
+  .fx-beam-y {
+    stroke-dasharray: 10 130;
+    animation: fx-beam-flow-y 2.6s linear infinite;
+  }
+  @keyframes fx-beam-flow-y {
+    to { stroke-dashoffset: -140; }
+  }
+  .fx-beam-wide {
+    stroke-dasharray: 14 420;
+    animation: fx-beam-flow-wide 5s linear infinite;
+  }
+  @keyframes fx-beam-flow-wide {
+    to { stroke-dashoffset: -434; }
+  }
+  .fx-scan {
+    animation: fx-scan-sweep 5.5s ease-in-out infinite;
+  }
+  @keyframes fx-scan-sweep {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(140px); }
+  }
+  .fx-float {
+    animation: fx-float-drift 7s ease-in-out infinite;
+  }
+  .fx-float-late {
+    animation: fx-float-drift 8.5s ease-in-out -3s infinite;
+  }
+  @keyframes fx-float-drift {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+  }
+  .fx-spin-slow {
+    animation: fx-spin 14s linear infinite;
+    transform-origin: 892px 238px;
+  }
+  @keyframes fx-spin {
+    to { transform: rotate(360deg); }
+  }
+  html, body {
+    overflow-x: clip;
+  }
+  .bg-blueprint {
+    background-image:
+      linear-gradient(hsl(214 30% 90% / 0.55) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(214 30% 90% / 0.55) 1px, transparent 1px);
+    background-size: 34px 34px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fx-beam, .fx-beam-y, .fx-beam-wide, .fx-node, .fx-marquee-track,
+    .fx-scan, .fx-float, .fx-float-late, .fx-spin-slow {
+      animation: none;
+    }
+    .fx-reveal-init {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* Dark gradient sections */
+  .hero-gradient {
+    background: linear-gradient(140deg, #0B1F3A 0%, #152E52 60%, #1a3660 100%);
+  }
+
+  /* Alternating section background */
+  .section-alt {
+    background-color: hsl(210 25% 97%);
+  }
+
+  /* Monospace label */
+  .label-mono {
+    @apply text-[10px] font-mono tracking-[0.12em] uppercase text-primary;
+  }
+
+  /* Divider accent */
+  .rule-accent {
+    @apply border-t border-border;
+  }
+
+  /* Subtle inset card (for nested cards) */
+  .card-inset {
+    background-color: hsl(210 25% 97%);
+    border: 1px solid hsl(214 20% 90%);
+  }
+}
+

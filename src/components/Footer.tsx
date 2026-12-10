@@ -3,8 +3,15 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { siteContent } from "@/content/site";
-import { themes } from "@/content/themes";
 import { ArrowUpRight, Mail } from "lucide-react";
+
+const productLinks = [
+  { label: "XFactory", href: "/products/xfactory" },
+  { label: "Viveka", href: "/#viveka" },
+  { label: "Our work", href: "/projects" },
+  { label: "Services", href: "/services" },
+  { label: "Partner with us", href: "/partner" },
+];
 
 export function Footer() {
   const { footer } = siteContent;
@@ -62,16 +69,16 @@ export function Footer() {
 
           <div>
             <h4 className="font-semibold text-white mb-6 text-sm uppercase tracking-wider">
-              Operational Domains
+              Products
             </h4>
             <ul className="flex flex-col gap-3">
-              {themes.map((theme) => (
-                <li key={theme.id}>
+              {productLinks.map((link) => (
+                <li key={link.href}>
                   <Link
-                    href={theme.href}
+                    href={link.href}
                     className="text-white/55 hover:text-white transition-colors text-[15px]"
                   >
-                    {theme.title}
+                    {link.label}
                   </Link>
                 </li>
               ))}
