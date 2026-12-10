@@ -15,13 +15,24 @@
  */
 export const homeContent = {
   hero: {
-    label: "Phaarvai · AI for good",
+    label: "Phaarvai · Chennai · AI for good",
     headline: "AI for good, built for the real world",
     subheadline:
-      "Phaarvai is an AI company building products for the infrastructure, industry and communities that large systems overlook: the small factory whose capacity nobody can see, the building wasting energy nobody measures, the citizen holding a document they cannot read. We work across smart infrastructure, energy intelligence, industrial AI, cities and language access, and we build products that work in the field, not just in a deck.",
+      "We build AI products for the infrastructure, industry and communities large systems overlook: idle factory capacity, wasted energy, documents people cannot read.",
     ctaPrimary: { label: "See what we do", href: "/capabilities" },
     ctaSecondary: { label: "About Phaarvai", href: "/about" },
-    note: "A product company in Chennai, building AI for infrastructure, industry and communities.",
+    note: "Products that work in the field, not just in a deck.",
+  },
+  visionMission: {
+    vision: {
+      title: "Our vision",
+      body: "Small factories, public systems and everyday citizens as visible and well served by technology as the largest organisations.",
+    },
+    mission: {
+      title: "Our mission",
+      body: "Applied AI that works in the field: verified factory capacity, documents in people's own language, intelligent infrastructure designed with its operators.",
+    },
+    link: { label: "Vision, mission and team", href: "/about" },
   },
   trackRecord: {
     label: "The experience behind Phaarvai",

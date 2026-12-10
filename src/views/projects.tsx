@@ -9,7 +9,7 @@ export default function Projects() {
     <>
       <PageSEO
         title="Our Work"
-        description="Phaarvai's portfolio: XFactory leads, with Viveka, XPloreit, XEnergy and VYUHA at their honest stages."
+        description="Phaarvai's portfolio: XFactory leads, with Viveka, XPloreit, VYUHA, AIMan Knowledge Commons and earlier prototypes at their honest stages, each with a sample-data sandbox."
         path="/projects"
       />
 
@@ -20,8 +20,10 @@ export default function Projects() {
             <span className="label-mono mb-4 block">Portfolio</span>
             <h1 className="heading-page mb-4">One lead product, a small portfolio behind it</h1>
             <p className="text-lead max-w-2xl mb-9">
-              XFactory leads. The supporting projects carry their honest stage:
-              live build, in validation, or concept.
+              XFactory leads. The supporting products and earlier projects carry
+              their honest stage: live build, prototype, in validation, or
+              concept. Each one opens to its own page, and most have a
+              sample-data sandbox you can try.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
               {portfolio.map((entry) => (
@@ -37,15 +39,26 @@ export default function Projects() {
                   <h2 className="text-lg font-bold text-foreground mt-3.5 mb-1.5">{entry.name}</h2>
                   <p className="font-medium text-foreground mb-2">{entry.summary}</p>
                   <p className="text-[15px] text-muted-foreground">{entry.description}</p>
-                  {entry.id === "xfactory" && (
+                  <div className="flex flex-wrap gap-x-5 gap-y-1 mt-3">
+                    {entry.href !== "/projects" && (
                     <Link
-                      href="/products/xfactory"
-                      className="inline-flex items-center gap-1.5 mt-4 text-[15px] font-semibold text-primary hover:underline"
+                      href={entry.href}
+                      className="inline-flex items-center gap-1.5 min-h-11 text-[15px] font-semibold text-primary hover:underline underline-offset-4"
                     >
-                      Explore XFactory
+                      {entry.linkLabel}
                       <ArrowRight size={15} aria-hidden />
                     </Link>
-                  )}
+                    )}
+                    {entry.sandboxHref && (
+                      <Link
+                        href={entry.sandboxHref}
+                        className="inline-flex items-center gap-1.5 min-h-11 text-[15px] font-semibold text-muted-foreground hover:text-primary hover:underline underline-offset-4"
+                      >
+                        Demo sandbox
+                        <ArrowRight size={15} aria-hidden />
+                      </Link>
+                    )}
+                  </div>
                 </article>
               ))}
             </div>

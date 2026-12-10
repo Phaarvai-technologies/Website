@@ -9,6 +9,8 @@ const productLinks = [
   { label: "XFactory", href: "/products/xfactory" },
   { label: "Viveka", href: "/products/viveka" },
   { label: "XPloreit", href: "/products/xploreit" },
+  { label: "VYUHA", href: "/products/vyuha" },
+  { label: "AIMan Knowledge Commons", href: "/products/aiman-knowledge-commons" },
   { label: "Our work", href: "/projects" },
   { label: "Services", href: "/services" },
   { label: "Partner with us", href: "/partner" },

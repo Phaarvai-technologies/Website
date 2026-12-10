@@ -13,13 +13,16 @@ const links = [
   { href: "/projects", label: "Projects" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
+  { href: "/team", label: "Team" },
 ];
 
 const productLinks = [
   { href: "/products/xfactory", label: "XFactory", note: "Verified factory capability and spare capacity matching" },
   { href: "/products/viveka", label: "Viveka", note: "Voice-first document explainer, in your language" },
   { href: "/products/xploreit", label: "XPloreit", note: "Walkthrough capture and machine identification" },
-  { href: "/projects", label: "All products and projects", note: "XFactory, Viveka, XPloreit, XEnergy and VYUHA" },
+  { href: "/products/vyuha", label: "VYUHA", note: "Tactical private 5G operations layer, concept stage" },
+  { href: "/products/aiman-knowledge-commons", label: "AIMan Knowledge Commons", note: "Shared knowledge, answered with its sources" },
+  { href: "/projects", label: "All products and projects", note: "Every product and earlier project, with demo sandboxes" },
 ];
 
 export function Navbar() {

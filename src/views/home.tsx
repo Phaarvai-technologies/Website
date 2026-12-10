@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { homeContent } from "@/content/home";
 import { portfolio } from "@/content/portfolio";
 import { credibility } from "@/content/credibility";
+import { teamContent } from "@/content/team";
 import Reveal from "@/components/fx/Reveal";
 import TwinScene from "@/components/fx/TwinScene";
 import CountUp from "@/components/fx/CountUp";
@@ -23,33 +24,34 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, trackRecord, capabilities, marquee, gallery, problem, work, howWeWork, techBand, finalCta } = homeContent;
-  const [leadProject, ...supportingProjects] = portfolio;
+  const { hero, visionMission, trackRecord, capabilities, marquee, gallery, problem, work, howWeWork, techBand, finalCta } = homeContent;
+  const [leadProject, ...restProjects] = portfolio;
+  const supportingProjects = restProjects.slice(0, 5);
   const { partners } = credibility;
 
   return (
     <>
       {/* Hero: the company first, vibrant light wash, capability chips as the visual */}
       <section
-        className="hero-vivid relative overflow-hidden pt-[calc(var(--site-nav-height)+2.5rem)] pb-20 md:pb-24"
+        className="hero-vivid relative overflow-hidden pt-[calc(var(--site-nav-height)+1.5rem)] pb-12 md:pb-16"
         aria-label="Phaarvai: AI for good"
       >
         <div className="container mx-auto px-6 md:px-12">
           <div className="max-w-3xl">
-            <SectionLabel>{hero.label}</SectionLabel>
-            <h1 className="heading-hero mb-6">{hero.headline}</h1>
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-9">
+            <span className="label-mono mb-3 block">{hero.label}</span>
+            <h1 className="heading-hero text-4xl sm:text-5xl lg:text-6xl mb-4">{hero.headline}</h1>
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-6 max-w-2xl">
               {hero.subheadline}
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 mb-7">
+            <div className="flex flex-col sm:flex-row gap-3 mb-5">
               <Link href={hero.ctaPrimary.href} className="sm:shrink-0">
-                <Button size="lg" className="hero-cta-primary w-full sm:w-auto gap-2">
+                <Button size="lg" className="hero-cta-primary h-12 w-full sm:w-auto gap-2">
                   {hero.ctaPrimary.label}
                   <ArrowRight size={18} aria-hidden />
                 </Button>
               </Link>
               <Link href={hero.ctaSecondary.href} className="sm:shrink-0">
-                <Button size="lg" variant="outline" className="hero-cta-secondary w-full sm:w-auto">
+                <Button size="lg" variant="outline" className="hero-cta-secondary h-12 w-full sm:w-auto">
                   {hero.ctaSecondary.label}
                 </Button>
               </Link>
@@ -60,11 +62,11 @@ export default function Home() {
             </p>
           </div>
 
-          <ul className="flex flex-wrap gap-2.5 mt-12 mb-14" aria-label="Our capability areas">
+          <ul className="flex flex-wrap gap-2 mt-8 mb-8" aria-label="Our capability areas">
             {capabilities.items.map((item) => (
               <li
                 key={item.title}
-                className="inline-flex items-center gap-2 bg-white/80 border border-border rounded-full pl-3 pr-4 py-2 text-sm font-semibold text-foreground shadow-sm"
+                className="inline-flex items-center gap-2 bg-white/80 border border-border rounded-full pl-3 pr-3.5 py-1.5 text-[13px] font-semibold text-foreground shadow-sm"
               >
                 <span
                   className="w-2.5 h-2.5 rounded-full shrink-0"
@@ -77,7 +79,9 @@ export default function Home() {
           </ul>
 
           <Reveal>
-            <TwinScene />
+            <div className="max-w-4xl">
+              <TwinScene />
+            </div>
           </Reveal>
         </div>
       </section>
@@ -101,8 +105,28 @@ export default function Home() {
         </div>
       </div>
 
+      {/* Vision and mission, compact */}
+      <section className="border-b border-border py-10 md:py-12" aria-label="Vision and mission">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-5xl">
+            {[visionMission.vision, visionMission.mission].map((item) => (
+              <article key={item.title} className="border-l-4 border-primary bg-card border-y border-r border-border rounded-r-xl px-5 py-4">
+                <h2 className="text-[13px] font-bold uppercase tracking-wider text-primary mb-1.5">{item.title}</h2>
+                <p className="text-[15px] text-foreground leading-relaxed">{item.body}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-5">
+            <Link href={visionMission.link.href} className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4">
+              {visionMission.link.label}
+              <ArrowRight size={15} aria-hidden />
+            </Link>
+          </p>
+        </div>
+      </section>
+
       {/* Track record: the founder's numbers, framed as founder experience */}
-      <section className="section-y border-b border-border" aria-label="The experience behind Phaarvai">
+      <section className="py-16 md:py-20 border-b border-border" aria-label="The experience behind Phaarvai">
         <div className="container mx-auto px-6 md:px-12">
           <div className="max-w-2xl mb-10">
             <SectionLabel>{trackRecord.label}</SectionLabel>
@@ -119,12 +143,30 @@ export default function Home() {
               </div>
             ))}
           </div>
-
+          <div className="flex flex-wrap items-center gap-4">
+            <span className="flex -space-x-3" aria-hidden>
+              {teamContent.members.map((member) =>
+                member.photo ? (
+                  <img
+                    key={member.id}
+                    src={member.photo}
+                    alt=""
+                    loading="lazy"
+                    className="h-11 w-11 rounded-full border-2 border-white object-cover object-top bg-muted"
+                  />
+                ) : null
+              )}
+            </span>
+            <Link href="/team" className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4">
+              Meet the team behind the work
+              <ArrowRight size={15} aria-hidden />
+            </Link>
+          </div>
         </div>
       </section>
 
       {/* What we do: a compact summary; the full capability story lives on its own page */}
-      <section className="section-y section-alt border-b border-border" aria-label="What we do">
+      <section className="py-16 md:py-20 section-alt border-b border-border" aria-label="What we do">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{capabilities.label}</SectionLabel>
@@ -152,7 +194,7 @@ export default function Home() {
       </section>
 
       {/* From the field: real photography, credited, in a mosaic */}
-      <section className="section-y border-b border-border" aria-label="From the field">
+      <section className="py-16 md:py-20 border-b border-border" aria-label="From the field">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{gallery.label}</SectionLabel>
@@ -162,7 +204,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
             {gallery.items.map((item, idx) => (
               <Reveal key={item.src} delay={idx * 70} className={item.span}>
-                <figure className="group relative overflow-hidden rounded-xl border border-border h-64 lg:h-80">
+                <figure className="group relative overflow-hidden rounded-xl border border-border h-56 lg:h-64">
                   <img
                     src={item.src}
                     alt={item.alt}
@@ -224,21 +266,38 @@ export default function Home() {
                 <h3 className="text-lg font-bold text-foreground mt-3.5 mb-1.5">{project.name}</h3>
                 <p className="font-medium text-foreground mb-2">{project.summary}</p>
                 <p className="text-[15px] text-muted-foreground mb-4">{project.description}</p>
-                <Link
-                  href={project.href}
-                  className="inline-flex items-center gap-1.5 min-h-11 text-[15px] font-semibold text-primary hover:underline underline-offset-4"
-                >
-                  {project.linkLabel}
-                  <ArrowRight size={15} aria-hidden />
-                </Link>
+                <div className="flex flex-wrap gap-x-5">
+                  <Link
+                    href={project.href}
+                    className="inline-flex items-center gap-1.5 min-h-11 text-[15px] font-semibold text-primary hover:underline underline-offset-4"
+                  >
+                    {project.linkLabel}
+                    <ArrowRight size={15} aria-hidden />
+                  </Link>
+                  {project.sandboxHref && (
+                    <Link
+                      href={project.sandboxHref}
+                      className="inline-flex items-center gap-1.5 min-h-11 text-[15px] font-semibold text-muted-foreground hover:text-primary hover:underline underline-offset-4"
+                    >
+                      Demo sandbox
+                      <ArrowRight size={15} aria-hidden />
+                    </Link>
+                  )}
+                </div>
               </article>
             ))}
           </div>
+          <p className="mt-8">
+            <Link href="/projects" className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4">
+              All products and projects, with demo sandboxes
+              <ArrowRight size={15} aria-hidden />
+            </Link>
+          </p>
         </div>
       </section>
 
       {/* Why we exist: the people, at human level */}
-      <section className="section-y section-alt border-b border-border bg-blueprint" aria-label="Why we exist">
+      <section className="py-16 md:py-20 section-alt border-b border-border bg-blueprint" aria-label="Why we exist">
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-10 lg:gap-20">
             <div>
@@ -269,7 +328,7 @@ export default function Home() {
       </section>
 
       {/* How we work: three principles */}
-      <section className="section-y border-b border-border" aria-label="How we work">
+      <section className="py-16 md:py-20 border-b border-border" aria-label="How we work">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{howWeWork.label}</SectionLabel>
@@ -288,7 +347,7 @@ export default function Home() {
       </section>
 
       {/* Programmes and recognition: a bold badge band, each badge labelled precisely */}
-      <section className="section-y" aria-label="Programmes and recognition">
+      <section className="py-16 md:py-20" aria-label="Programmes and recognition">
         <div className="container mx-auto px-6 md:px-12">
           <SectionLabel>Programmes and recognition</SectionLabel>
           <div className="flex flex-wrap items-stretch gap-4 mb-5">
@@ -347,7 +406,7 @@ export default function Home() {
       <FlowDivider color="#1F9D66" />
 
       {/* Closing invitation */}
-      <section className="section-y section-cta border-t border-border" aria-label="Contact">
+      <section className="py-16 md:py-20 section-cta border-t border-border" aria-label="Contact">
         <div className="container mx-auto px-6 md:px-12">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="heading-section mb-5">{finalCta.title}</h2>
