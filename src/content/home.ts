@@ -32,7 +32,7 @@ export const homeContent = {
       { value: "14+", label: "Years leading technology programmes" },
       { value: "$40M+", label: "Programme portfolio led by our founder" },
       { value: "~100", label: "Facilities running building analytics he led" },
-      { value: "91", label: "Buildings in his published, peer-reviewed energy research" },
+      { value: "~800K", label: "Energy records analysed in his published, peer-reviewed research" },
       { value: "5+", label: "Years of smart infrastructure work, validated on live installations" },
     ],
     highlight:
@@ -54,7 +54,7 @@ export const homeContent = {
       {
         title: "Energy intelligence",
         accent: "#D95D0B",
-        line: "Energy waste savings and building fault detection: find where energy is being wasted, rank the saving opportunities, and flag faults by facility as they happen.",
+        line: "Find where energy is being wasted, rank the saving opportunities, and flag building faults by facility as they happen.",
         basis: "From programmes our founder led: building analytics across roughly 100 facilities, and peer-reviewed research on energy prediction and fault detection published in IEEE Access.",
       },
       {
@@ -108,8 +108,8 @@ export const homeContent = {
   },
   marquee: [
     "Digital twins",
-    "Energy waste savings",
-    "Building fault detection",
+    "Energy savings, found and ranked",
+    "Building fault alerts",
     "Verified factory capability",
     "Traffic and weather AI",
     "Voice in Tamil, Hindi and English",
@@ -118,6 +118,42 @@ export const homeContent = {
     "Computer vision",
     "Programme delivery",
   ],
+  gallery: {
+    label: "From the field",
+    title: "The world we build for",
+    intro:
+      "Real places, real systems: the factory floor, the solar field, the control room and the city at rush hour. This is where our work has to hold up.",
+    items: [
+      {
+        src: "/images/factory-cnc.jpg",
+        alt: "Rows of CNC machining centres on a bright factory floor",
+        caption: "Inside the factory: machines mapped, verified and matched",
+        credit: "Photo: Marcin Wichary, CC BY 2.0, via Wikimedia Commons",
+        span: "lg:col-span-7",
+      },
+      {
+        src: "/images/solar-aerial.jpg",
+        alt: "Aerial view of a solar farm beside a reservoir in Andhra Pradesh",
+        caption: "Energy at scale: solar over Andhra Pradesh",
+        credit: "Photo: Saiphani02, CC BY-SA 4.0, via Wikimedia Commons",
+        span: "lg:col-span-5",
+      },
+      {
+        src: "/images/control-room.jpg",
+        alt: "A control room wall of monitors showing live system data",
+        caption: "The operating picture: every system, one view",
+        credit: "Photo: Siarhei Besarab, CC BY-SA 4.0, via Wikimedia Commons",
+        span: "lg:col-span-5",
+      },
+      {
+        src: "/images/chennai-interchange.jpg",
+        alt: "Aerial view of the Madhavaram interchange in Chennai with traffic flowing through it",
+        caption: "Our home ground: Chennai, moving",
+        credit: "Photo: Saiphani02, CC BY-SA 4.0, via Wikimedia Commons",
+        span: "lg:col-span-7",
+      },
+    ],
+  },
   skills: {
     label: "The skillset",
     title: "Depth behind the breadth",
@@ -132,7 +168,7 @@ export const homeContent = {
       {
         title: "Energy and infrastructure",
         accent: "#D95D0B",
-        items: ["Building analytics and fault detection", "Digital twins", "Microgrids and distributed energy", "SCADA, BMS and metering", "IoT and sensor systems", "5G and secure networking"],
+        items: ["Building analytics and fault alerts", "Digital twins", "Microgrids and distributed energy", "SCADA, BMS and metering", "IoT and sensor systems", "5G and secure networking"],
       },
       {
         title: "Platforms and engineering",
