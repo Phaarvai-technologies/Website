@@ -56,7 +56,7 @@ export const xfactoryContent = {
       {
         title: "Verified",
         description:
-          "Computer vision reads machines and nameplates from the walkthrough, and our team checks the record in person before anything is published.",
+          "Computer vision reads machines and nameplates from the walkthrough, and our team checks the record against the footage and with the factory before anything is published.",
       },
       {
         title: "Matched",
@@ -64,9 +64,9 @@ export const xfactoryContent = {
           "A new requirement is matched against verified capability and availability, including work split across nearby units in the same estate or cluster.",
       },
       {
-        title: "Kept current",
+        title: "Dated and reconfirmed",
         description:
-          "Records are revisited and re-checked, so what a buyer sees reflects what the factory can do now, not what it could do a year ago.",
+          "Availability carries the date it was last confirmed, and is reconfirmed with the factory before any introduction is made.",
       },
     ],
   },
@@ -97,6 +97,21 @@ export const xfactoryContent = {
           "Only verified capability and availability are published. No personal data, no production data, no proprietary designs. Each factory agrees what is recorded and what is shared.",
       },
     ],
+  },
+  verificationScope: {
+    label: "The standard",
+    title: "What verified means, exactly",
+    intro:
+      "We check machine identity and recorded specifications against the available evidence, confirm stated capabilities with the factory, and display the check method and date. We reconfirm availability with the factory before making an introduction.",
+    rows: [
+      { field: "Machine identity", status: "Checked, with the method and date shown" },
+      { field: "Recorded specifications", status: "Checked against the manufacturer's published source" },
+      { field: "Manufacturing capability", status: "Confirmed with the factory" },
+      { field: "Availability", status: "Last confirmed date shown, reconfirmed before an introduction" },
+      { field: "Anything uncertain", status: "Marked unconfirmed, never presented as checked" },
+    ],
+    limits:
+      "A checked record does not certify tolerances, production quality or delivery reliability for a specific order. Those are agreed between the factory and the buyer for each job.",
   },
   whoItIsFor: {
     label: "Who it is for",
@@ -162,7 +177,7 @@ export const xfactoryContent = {
       {
         question: "How is XFactory different from a directory like IndiaMART?",
         answer:
-          "Directories publish what a factory says about itself. XFactory publishes only what our team has checked on the ground: the machine, what it can do, and whether it has capacity. If we have not verified it, it is marked as in check or not shown.",
+          "Directories publish what a factory says about itself. XFactory records the evidence, the checking method and the confirmation date behind each capability field, so a buyer can see what was checked and when. If we have not checked it, it is marked as in check or not shown.",
       },
       {
         question: "What does a factory have to do to join?",

@@ -149,9 +149,8 @@ export default function TwinScene() {
         </svg>
       </div>
       <figcaption className="text-[13px] text-muted-foreground mt-3 max-w-2xl">
-        Critical infrastructure, twinned live: the factory, the buildings and the energy systems
-        Phaarvai works with, mirrored in a digital twin that watches, flags and ranks, all day.
-        Illustrative view.
+        A concept view of the operating picture Phaarvai is building: a factory, buildings and
+        energy systems mirrored in a digital twin that watches, flags and ranks. Illustrative view.
       </figcaption>
     </figure>
   );

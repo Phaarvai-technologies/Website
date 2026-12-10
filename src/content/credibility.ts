@@ -14,30 +14,30 @@ export const credibility = {
     label: "Credibility",
     title: "Built on experience",
     intro:
-      "Phaarvai is a young company. The judgement behind it is not new. Before founding Phaarvai, our founder personally led work in:",
+      "Phaarvai is a young company. The judgement behind it is not new. Our founder, Praveen Ashok Kumar, brings 14+ years in technology and programme delivery, a master's degree from New York University, PMP certification, and co-authored peer-reviewed research. The experience that carries into Phaarvai is a way of working:",
     areas: [
       {
-        title: "Large-scale wireless testbeds",
+        title: "Requirements and delivery planning",
         description:
-          "Shared research infrastructure for wireless experimentation: getting external researchers onto live testbeds, measuring usage, and feeding results back into the programme.",
+          "Defining what a system must do, in what order, with acceptance criteria set before the building starts, and a plan the whole team can see.",
       },
       {
-        title: "Smart city and community platforms",
+        title: "Partner and stakeholder coordination",
         description:
-          "City service and performance dashboards, and the evaluation and reporting of smart community pilots, so the next city could learn from the last one.",
+          "Aligning multiple organisations, funders and delivery teams around one plan, one set of measures, and one line of truth.",
       },
       {
-        title: "Public safety technology",
+        title: "Data quality and evaluation",
         description:
-          "Data and analytics support for public safety agencies, including common operating picture and coordination dashboards for emergency operations.",
+          "Defining the measures before the build, checking the quality of the data underneath them, and evaluating honestly whether a system works in operation.",
       },
       {
-        title: "Applied AI and digital infrastructure",
+        title: "Readiness for operational use",
         description:
-          "Data fusion for infrastructure condition monitoring, programme monitoring dashboards for funders, and digital infrastructure programmes that had to work in the field, not just in a deck.",
+          "Taking systems from prototype to something operators can rely on, and knowing what that transition demands of the technology and the team.",
       },
     ],
-    note: "That work was done in earlier roles. Its code, intellectual property and results belong to those programmes, not to Phaarvai. What carries into Phaarvai is the experience of designing, building and running systems like these, and knowing what it takes for them to survive contact with the real world.",
+    note: "That experience comes from earlier roles. Those projects are not Phaarvai projects, and none of their code, data or results are used here. What carries into Phaarvai is the discipline: how to scope, build, evaluate and run systems that have to work in the real world.",
   },
   partners: {
     label: "Partners & supporters",
@@ -48,7 +48,7 @@ export const credibility = {
       },
       {
         name: "AWS Activate",
-        detail: "US$10,000 in credits approved. Phaarvai builds and runs on AWS.",
+        detail: "Programme support, including cloud credits. Phaarvai builds and runs on AWS.",
       },
     ],
     platformsLine:

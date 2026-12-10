@@ -3,17 +3,22 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
-  { href: "/products/xfactory", label: "XFactory" },
-  { href: "/#viveka", label: "Viveka" },
+  { href: "/#capabilities", label: "What we do" },
   { href: "/projects", label: "Projects" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
+];
+
+const productLinks = [
+  { href: "/products/xfactory", label: "XFactory", note: "Verified factory capability and spare capacity matching" },
+  { href: "/#viveka", label: "Viveka", note: "Voice-first document explainer, in your language" },
+  { href: "/#products", label: "All products and projects", note: "XFactory, Viveka, XPloreit, XEnergy and VYUHA" },
 ];
 
 export function Navbar() {
@@ -61,6 +66,34 @@ export function Navbar() {
         </Link>
 
         <div className="hidden xl:flex items-center gap-0.5">
+          <div className="relative group">
+            <button
+              type="button"
+              aria-haspopup="true"
+              className={`relative px-4 py-2.5 text-[15px] md:text-base font-medium rounded-lg transition-colors inline-flex items-center gap-1.5 ${
+                pathname.startsWith("/products")
+                  ? "text-primary bg-primary/8"
+                  : "text-foreground/70 hover:text-foreground hover:bg-muted"
+              }`}
+            >
+              Products
+              <ChevronDown size={16} aria-hidden className="transition-transform group-hover:rotate-180" />
+            </button>
+            <div className="absolute left-0 top-full pt-2 opacity-0 invisible translate-y-1 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 transition-all duration-150">
+              <div className="w-80 bg-white border border-border rounded-xl shadow-lg p-2">
+                {productLinks.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="block px-3.5 py-3 rounded-lg hover:bg-muted transition-colors"
+                  >
+                    <span className="block font-semibold text-[15px] text-foreground">{link.label}</span>
+                    <span className="block text-[13px] text-muted-foreground mt-0.5 leading-snug">{link.note}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
           {links.map((link) => (
             <Link
               key={link.href}
@@ -110,6 +143,19 @@ export function Navbar() {
             className="xl:hidden bg-white border-b border-border overflow-hidden"
           >
             <div className="flex flex-col py-4 px-6 gap-1">
+              <p className="px-3 pt-2 pb-1 text-[13px] font-bold uppercase tracking-wider text-muted-foreground">
+                Products
+              </p>
+              {productLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="px-3 py-3 rounded-lg text-lg font-medium text-foreground/80 hover:bg-muted transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ))}
+              <div className="my-2 border-t border-border" />
               {links.map((link) => (
                 <Link
                   key={link.href}
