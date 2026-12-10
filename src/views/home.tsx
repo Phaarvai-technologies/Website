@@ -4,6 +4,14 @@ import { Button } from "@/components/ui/button";
 import { homeContent } from "@/content/home";
 import { portfolio } from "@/content/portfolio";
 import { credibility } from "@/content/credibility";
+import Reveal from "@/components/fx/Reveal";
+import CountUp from "@/components/fx/CountUp";
+import SystemDiagram from "@/components/fx/SystemDiagram";
+import SpotCard from "@/components/fx/SpotCard";
+import { Sparkline, TwinBox, MiniGraph, CityDots, Waveform, BarsMini } from "@/components/fx/mini";
+
+const tileVisuals = [TwinBox, Sparkline, MiniGraph, CityDots, Waveform, BarsMini];
+const tileSpans = ["lg:col-span-2", "", "", "lg:col-span-2", "", "lg:col-span-2"];
 
 function SectionLabel({ children }: { children: string }) {
   return <span className="label-mono mb-4 block">{children}</span>;
@@ -18,9 +26,9 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, trackRecord, capabilities, problem, work, howWeWork, finalCta } = homeContent;
+  const { hero, trackRecord, capabilities, marquee, skills, problem, work, howWeWork, finalCta } = homeContent;
   const [leadProject, ...supportingProjects] = portfolio;
-  const { partners, registrations } = credibility;
+  const { partners } = credibility;
 
   return (
     <>
@@ -55,7 +63,7 @@ export default function Home() {
             </p>
           </div>
 
-          <ul className="flex flex-wrap gap-2.5 mt-12" aria-label="Our capability areas">
+          <ul className="flex flex-wrap gap-2.5 mt-12 mb-14" aria-label="Our capability areas">
             {capabilities.items.map((item) => (
               <li
                 key={item.title}
@@ -70,8 +78,31 @@ export default function Home() {
               </li>
             ))}
           </ul>
+
+          <Reveal>
+            <SystemDiagram />
+          </Reveal>
         </div>
       </section>
+
+      {/* Marquee proof strip: what the work covers, pauseable on hover */}
+      <div className="fx-marquee border-b border-border py-4 bg-white/60" aria-hidden>
+        <div className="fx-marquee-track">
+          {[0, 1].map((copy) => (
+            <div key={copy} className="flex shrink-0">
+              {marquee.map((item) => (
+                <span
+                  key={`${copy}-${item}`}
+                  className="inline-flex items-center gap-3 px-6 text-sm font-semibold tracking-wide text-muted-foreground whitespace-nowrap"
+                >
+                  <span className="w-1.5 h-1.5 rounded-full bg-primary" />
+                  {item}
+                </span>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
 
       {/* Track record: the founder's numbers, framed as founder experience */}
       <section className="section-y border-b border-border" aria-label="The experience behind Phaarvai">
@@ -85,7 +116,7 @@ export default function Home() {
             {trackRecord.stats.map((stat) => (
               <div key={stat.label}>
                 <p className="text-4xl md:text-[2.6rem] font-extrabold tracking-tight text-primary stat-number mb-1.5">
-                  {stat.value}
+                  <CountUp value={stat.value} />
                 </p>
                 <p className="text-sm text-muted-foreground leading-snug">{stat.label}</p>
               </div>
@@ -104,25 +135,72 @@ export default function Home() {
             <p className="text-lead">{capabilities.intro}</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {capabilities.items.map((item) => (
-              <article
-                key={item.title}
-                className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col"
-                style={{ borderTop: `4px solid ${item.accent}` }}
-              >
-                <h3 className="text-lg font-bold text-foreground mb-2">{item.title}</h3>
-                <p className="text-[15px] text-muted-foreground mb-5">{item.line}</p>
-                <p className="text-[13px] text-muted-foreground border-t border-border pt-4 mt-auto">
-                  {item.basis}
-                </p>
-              </article>
+            {capabilities.items.map((item, idx) => {
+              const Visual = tileVisuals[idx];
+              return (
+                <Reveal key={item.title} delay={idx * 70} className={tileSpans[idx]}>
+                  <article
+                    className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col h-full"
+                    style={{ borderTop: `4px solid ${item.accent}` }}
+                  >
+                    <div className="mb-4 opacity-90">
+                      <Visual color={item.accent} />
+                    </div>
+                    <h3 className="text-lg font-bold text-foreground mb-2">{item.title}</h3>
+                    <p className="text-[15px] text-muted-foreground mb-5">{item.line}</p>
+                    <p className="text-[13px] text-muted-foreground border-t border-border pt-4 mt-auto">
+                      {item.basis}
+                    </p>
+                  </article>
+                </Reveal>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* The skillset: spotlight cards, content visible without hover */}
+      <section className="section-y border-b border-border" aria-label="The skillset behind the work">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="section-header max-w-2xl">
+            <SectionLabel>{skills.label}</SectionLabel>
+            <h2 className="heading-section mb-4">{skills.title}</h2>
+            <p className="text-lead">{skills.intro}</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {skills.groups.map((group, idx) => (
+              <Reveal key={group.title} delay={idx * 70}>
+                <SpotCard
+                  accent={group.accent}
+                  className="bg-card border border-border rounded-xl card-pad-sm h-full overflow-hidden"
+                >
+                  <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2.5">
+                    <span
+                      className="w-2.5 h-2.5 rounded-full shrink-0"
+                      style={{ backgroundColor: group.accent }}
+                      aria-hidden
+                    />
+                    {group.title}
+                  </h3>
+                  <ul className="flex flex-wrap gap-2">
+                    {group.items.map((skill) => (
+                      <li
+                        key={skill}
+                        className="text-[13px] font-medium text-foreground bg-muted/70 border border-border rounded-full px-3 py-1.5"
+                      >
+                        {skill}
+                      </li>
+                    ))}
+                  </ul>
+                </SpotCard>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       {/* Our products: one section of the company, not the whole story */}
-      <section className="section-y border-b border-border" aria-label="Our products">
+      <section className="section-y section-alt border-b border-border" aria-label="Our products">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{work.label}</SectionLabel>
@@ -224,26 +302,35 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Partners and supporters: low on the page, honest claims only */}
-      <section className="section-y" aria-label="Partners and supporters">
+      {/* Backed by: a clean badge band, names only, no programme detail */}
+      <section className="section-y" aria-label="Backed by">
         <div className="container mx-auto px-6 md:px-12">
-          <SectionLabel>{partners.label}</SectionLabel>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6 max-w-4xl">
+          <SectionLabel>Backed by</SectionLabel>
+          <div className="flex flex-wrap items-stretch gap-4 mb-5">
             {partners.items.map((partner) => (
-              <article key={partner.name} className="bg-card border border-border rounded-xl card-pad-sm">
-                <h3 className="text-base font-bold text-foreground mb-1.5">{partner.name}</h3>
-                <p className="text-[15px] text-muted-foreground">{partner.detail}</p>
-              </article>
+              <div
+                key={partner.name}
+                className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm"
+              >
+                <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
+                  {partner.name}
+                </span>
+              </div>
             ))}
+            <div className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
+              <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
+                DPIIT · Startup India
+              </span>
+            </div>
+            <div className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
+              <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
+                StartupTN
+              </span>
+            </div>
           </div>
-          <p className="text-[15px] text-muted-foreground max-w-3xl mb-8">{partners.platformsLine}</p>
-          <ul className="flex flex-col gap-1.5" aria-label="Registrations">
-            {registrations.items.map((item) => (
-              <li key={item} className="text-[13px] font-medium text-muted-foreground">
-                {item}
-              </li>
-            ))}
-          </ul>
+          <p className="text-[13px] font-medium text-muted-foreground">
+            Phaarvai Technologies Private Limited, Chennai, Tamil Nadu, India · DPIIT recognition DIPP288684
+          </p>
         </div>
       </section>
 
