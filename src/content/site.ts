@@ -111,7 +111,7 @@ export const siteContent = {
     links: {
       explore: [
         { label: "XFactory", href: "/products/xfactory" },
-        { label: "Viveka", href: "/#viveka" },
+        { label: "Viveka", href: "/products/viveka" },
         { label: "Projects", href: "/projects" },
         { label: "Services", href: "/services" },
         { label: "About", href: "/about" },

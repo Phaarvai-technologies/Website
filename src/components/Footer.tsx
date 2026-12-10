@@ -7,7 +7,8 @@ import { ArrowUpRight, Mail } from "lucide-react";
 
 const productLinks = [
   { label: "XFactory", href: "/products/xfactory" },
-  { label: "Viveka", href: "/#viveka" },
+  { label: "Viveka", href: "/products/viveka" },
+  { label: "XPloreit", href: "/products/xploreit" },
   { label: "Our work", href: "/projects" },
   { label: "Services", href: "/services" },
   { label: "Partner with us", href: "/partner" },

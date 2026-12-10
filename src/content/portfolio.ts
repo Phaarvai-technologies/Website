@@ -33,8 +33,8 @@ export const portfolio: PortfolioEntry[] = [
     summary: "Voice-first document explainer in English, Tamil and Hindi.",
     description:
       "The shared voice and language layer under Phaarvai's products. Viveka explains documents out loud in plain language, and it is how factory teams capture and update XFactory records by phone.",
-    href: "/#viveka",
-    linkLabel: "Viveka on the homepage",
+    href: "/products/viveka",
+    linkLabel: "Explore Viveka",
   },
   {
     id: "xploreit",
@@ -43,8 +43,8 @@ export const portfolio: PortfolioEntry[] = [
     summary: "Computer vision walkthrough and machine identification tooling.",
     description:
       "The tooling under XFactory's capture pipeline: guided phone video walkthroughs, machine identification and nameplate reading, building the draft capability record that our team then verifies.",
-    href: "/products/xfactory#verification",
-    linkLabel: "How verification works",
+    href: "/products/xploreit",
+    linkLabel: "Explore XPloreit",
   },
   {
     id: "xenergy",

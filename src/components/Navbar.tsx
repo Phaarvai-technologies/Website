@@ -17,8 +17,9 @@ const links = [
 
 const productLinks = [
   { href: "/products/xfactory", label: "XFactory", note: "Verified factory capability and spare capacity matching" },
-  { href: "/#viveka", label: "Viveka", note: "Voice-first document explainer, in your language" },
-  { href: "/#products", label: "All products and projects", note: "XFactory, Viveka, XPloreit, XEnergy and VYUHA" },
+  { href: "/products/viveka", label: "Viveka", note: "Voice-first document explainer, in your language" },
+  { href: "/products/xploreit", label: "XPloreit", note: "Walkthrough capture and machine identification" },
+  { href: "/projects", label: "All products and projects", note: "XFactory, Viveka, XPloreit, XEnergy and VYUHA" },
 ];
 
 export function Navbar() {
