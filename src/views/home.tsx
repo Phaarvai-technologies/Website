@@ -28,7 +28,7 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, trackRecord, capabilities, marquee, skills, problem, work, howWeWork, finalCta } = homeContent;
+  const { hero, trackRecord, capabilities, marquee, gallery, skills, problem, work, howWeWork, finalCta } = homeContent;
   const [leadProject, ...supportingProjects] = portfolio;
   const { partners } = credibility;
 
@@ -124,6 +124,10 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <p className="inline-flex items-center gap-2.5 bg-primary/[0.07] border border-primary/25 rounded-full px-5 py-2.5 text-[15px] font-semibold text-foreground mb-7">
+            <span className="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden />
+            {trackRecord.highlight}
+          </p>
           <p className="text-[15px] text-muted-foreground max-w-3xl">{trackRecord.note}</p>
         </div>
       </section>
@@ -178,8 +182,39 @@ export default function Home() {
         </div>
       </section>
 
+      {/* From the field: real photography, credited, in a mosaic */}
+      <section className="section-y border-b border-border" aria-label="From the field">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="section-header max-w-2xl">
+            <SectionLabel>{gallery.label}</SectionLabel>
+            <h2 className="heading-section mb-4">{gallery.title}</h2>
+            <p className="text-lead">{gallery.intro}</p>
+          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            {gallery.items.map((item, idx) => (
+              <Reveal key={item.src} delay={idx * 70} className={item.span}>
+                <figure className="group relative overflow-hidden rounded-xl border border-border h-64 lg:h-80">
+                  <img
+                    src={item.src}
+                    alt={item.alt}
+                    loading="lazy"
+                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent p-5 pt-14">
+                    <figcaption className="text-white font-semibold text-[15px] leading-snug">
+                      {item.caption}
+                    </figcaption>
+                    <p className="text-white/70 text-xs mt-1">{item.credit}</p>
+                  </div>
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* The skillset: spotlight cards, content visible without hover */}
-      <section className="section-y border-b border-border" aria-label="The skillset behind the work">
+      <section className="section-y section-alt border-b border-border" aria-label="The skillset behind the work">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{skills.label}</SectionLabel>
@@ -221,7 +256,7 @@ export default function Home() {
       <FlowDivider color="#0E7C86" />
 
       {/* Our products: one section of the company, not the whole story */}
-      <section className="section-y section-alt border-b border-border" aria-label="Our products">
+      <section className="section-y border-b border-border" aria-label="Our products">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{work.label}</SectionLabel>
