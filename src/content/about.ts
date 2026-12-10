@@ -16,7 +16,7 @@ export const aboutContent = {
     mission:
       "AI for good, built for the real world: products for the infrastructure, industry and communities that large systems overlook.",
     intro:
-      "Phaarvai Technologies Private Limited is a product company based in Chennai, India. This page is who we are, what we believe, what we build, and where we honestly are.",
+      "Phaarvai Technologies Private Limited is a product company building from India, with leadership in the United States. This page is who we are, what we believe, what we build, and where we honestly are.",
   },
 
   visionMission: {
@@ -37,7 +37,7 @@ export const aboutContent = {
     paragraphs: [
       "Phaarvai is an applied AI and intelligent infrastructure company. We design, build and operate AI systems, data platforms and operational technology for industry, institutions and communities, with a bias for places where the work is physical and the users are close to it: the factory floor, the building plant room, the citizen service counter.",
       "Our roots are in systems engineering and programme delivery: defining requirements before building, coordinating partners around one plan, checking data quality underneath every claim, and taking systems from prototype to operational use. That discipline, learned over 50+ years of combined team experience, is now pointed at products of our own.",
-      "We are founder-funded and building for the long term from Chennai, for Tamil Nadu's industrial clusters first and for similar overlooked systems everywhere after that.",
+      "We are founder-funded and building for the long term from India and the United States, for Tamil Nadu's industrial clusters first and for similar overlooked systems everywhere after that.",
     ],
   },
 
@@ -183,15 +183,15 @@ export const aboutContent = {
     label: "Our team",
     title: "Small team, senior judgement",
     intro:
-      "Eight people across leadership, architecture, security, design and build, based in Chennai. Meet them properly on the team page.",
+      "Eight people across leadership, architecture, security, design and build, in India and the United States. Meet them properly on the team page.",
     link: { label: "Meet the team", href: "/team" },
   },
 
   whereWeAre: {
     label: "Where we are",
-    title: "Building from Chennai",
+    title: "India and the United States",
     paragraphs: [
-      "Phaarvai is a founder-funded product company based in Chennai, building for the long term. XFactory is our lead product, in active development and pilot preparation.",
+      "Phaarvai is a founder-funded product company, engineering in Chennai and leadership in the United States, building for the long term. XFactory is our lead product, in active development and pilot preparation.",
       "Our pilot ground is the foundry cluster in Coimbatore and the knitting and jobwork units around Tiruppur, in Tamil Nadu, approached through their industry associations first. That is where our first pilots will run.",
     ],
   },

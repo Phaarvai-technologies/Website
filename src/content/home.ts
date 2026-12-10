@@ -15,7 +15,7 @@
  */
 export const homeContent = {
   hero: {
-    label: "Phaarvai · Chennai · AI for good",
+    label: "Phaarvai · India · United States · AI for good",
     headline: "AI for good, built for the real world",
     subheadline:
       "We build AI products for the infrastructure, industry and communities large systems overlook: idle factory capacity, wasted energy, documents people cannot read.",
@@ -154,7 +154,7 @@ export const homeContent = {
       {
         src: "/images/chennai-interchange.jpg",
         alt: "Aerial view of the Madhavaram interchange in Chennai with traffic flowing through it",
-        caption: "Our home ground: Chennai, moving",
+        caption: "Chennai, moving",
         credit: "Photo: Saiphani02, CC BY-SA 4.0, via Wikimedia Commons",
         span: "lg:col-span-7",
       },
