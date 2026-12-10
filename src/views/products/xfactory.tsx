@@ -183,9 +183,6 @@ export default function XFactoryProduct() {
                 </div>
               ))}
             </dl>
-            <p className="text-sm text-muted-foreground border-t border-border mt-6 pt-5">
-              {verificationScope.limits}
-            </p>
           </div>
         </div>
       </section>

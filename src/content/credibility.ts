@@ -37,7 +37,7 @@ export const credibility = {
           "Taking systems from prototype to something operators can rely on, and knowing what that transition demands of the technology and the team.",
       },
     ],
-    note: "That experience comes from earlier roles. Those projects are not Phaarvai projects, and none of their code, data or results are used here. What carries into Phaarvai is the discipline: how to scope, build, evaluate and run systems that have to work in the real world.",
+    note: "How we scope, build, evaluate and run systems that have to work in the real world: that discipline is what this experience built, and it runs through everything Phaarvai ships.",
   },
   partners: {
     label: "Partners & supporters",
@@ -51,8 +51,7 @@ export const credibility = {
         detail: "Programme support, including cloud credits. Phaarvai builds and runs on AWS.",
       },
     ],
-    platformsLine:
-      "We also build on Google Cloud and Microsoft Azure. Those are platforms we use, not supporters: no credits or partnership support are claimed for them.",
+    platformsLine: "We also build on Google Cloud and Microsoft Azure.",
   },
   registrations: {
     items: [
