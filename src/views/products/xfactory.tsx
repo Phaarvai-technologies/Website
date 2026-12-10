@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, BadgeCheck, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CapabilityGraph } from "@/components/CapabilityGraph";
+import FlowDivider from "@/components/fx/FlowDivider";
 import { FaqAccordion } from "@/components/home/FaqAccordion";
 import { xfactoryContent } from "@/content/xfactory";
 
@@ -17,7 +18,7 @@ export default function XFactoryProduct() {
     <>
       {/* Hero: the product, with the capability graph */}
       <section
-        className="relative overflow-hidden bg-background pt-[calc(var(--site-nav-height)+2.5rem)] pb-20 md:pb-28"
+        className="hero-vivid relative overflow-hidden pt-[calc(var(--site-nav-height)+2.5rem)] pb-20 md:pb-28"
         aria-label="XFactory"
       >
         <div className="container mx-auto px-6 md:px-12">
@@ -58,6 +59,8 @@ export default function XFactoryProduct() {
           </div>
         </div>
       </section>
+
+      <FlowDivider color="#2563EB" />
 
       {/* Problem: editorial rows, not cards */}
       <section className="section-y section-alt border-y border-border" aria-label="The problem">
