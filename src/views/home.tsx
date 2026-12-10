@@ -119,8 +119,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <p className="text-[15px] font-semibold text-foreground mb-2">{trackRecord.ledBy}</p>
-          <p className="text-[15px] text-muted-foreground max-w-3xl">{trackRecord.note}</p>
+
         </div>
       </section>
 

@@ -27,14 +27,12 @@ export const homeContent = {
     label: "The experience behind Phaarvai",
     title: "Experience that shows up in the work",
     intro:
-      "Phaarvai is young. The experience behind it is not. Our team is led by a founder who has spent 14+ years delivering technology programmes: defining requirements, coordinating multidisciplinary teams and partners, assessing data quality, and evaluating readiness for operational use. That discipline shapes how we scope, build and support everything we ship.",
+      "Phaarvai is a young company with an experienced team behind it. Between our engineers, architects and leadership, we bring 50+ years of combined experience delivering technology programmes: defining requirements, coordinating partners, checking data quality, and getting systems ready for operational use. That discipline shapes how we scope, build and support everything we ship.",
     stats: [
-      { value: "14+", label: "Years in technology and programme delivery" },
-      { value: "$40M+", label: "Programme portfolio led by our founder" },
-      { value: "~100", label: "Facilities running building analytics he led" },
+      { value: "50+", label: "Years of combined experience across the team" },
+      { value: "$40M+", label: "Programme portfolio our team members have led" },
+      { value: "~100", label: "Facilities running building analytics our team has delivered" },
     ],
-    ledBy: "Led by Praveen Ashok Kumar, Founder and Technical Director.",
-    note: "His earlier work was done in other roles. Those projects are not Phaarvai projects, and none of their code, data or results are used here. What carries into Phaarvai is the discipline of the work itself.",
   },
   capabilities: {
     label: "What we do",

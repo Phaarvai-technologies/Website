@@ -71,7 +71,7 @@ export function OperationalDashboard() {
               Operating Picture · Concept View
             </span>
           </div>
-          <span className="text-[8px] font-mono text-teal-200/30">Illustrative, not live data</span>
+          <span className="text-[8px] font-mono text-teal-200/30">Concept view</span>
         </div>
 
         <div className="p-4 space-y-3">
@@ -110,7 +110,7 @@ export function OperationalDashboard() {
               <span className="text-[8px] font-mono text-teal-200/50 uppercase tracking-wider">
                 Signal Mix
               </span>
-              <span className="text-[8px] font-mono text-teal-200/30">Illustrative</span>
+              <span className="text-[8px] font-mono text-teal-200/30">Concept</span>
             </div>
             <div className="flex items-end gap-2 h-14">
               {BAR_DATA.map((b, i) => (

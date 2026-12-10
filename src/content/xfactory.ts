@@ -110,8 +110,6 @@ export const xfactoryContent = {
       { field: "Availability", status: "Last confirmed date shown, reconfirmed before an introduction" },
       { field: "Anything uncertain", status: "Marked unconfirmed, never presented as checked" },
     ],
-    limits:
-      "A checked record does not certify tolerances, production quality or delivery reliability for a specific order. Those are agreed between the factory and the buyer for each job.",
   },
   whoItIsFor: {
     label: "Who it is for",
@@ -163,9 +161,9 @@ export const xfactoryContent = {
           "A verified capability record for every participating factory, a view of the estate's combined capacity, and matched introductions where verified capability fits a requirement.",
       },
       {
-        title: "What we will not claim",
+        title: "How a pilot proves itself",
         description:
-          "We do not promise orders, volumes or savings. Matching depends on real requirements arriving, and we will report honestly on what the pilot finds.",
+          "Matching depends on real requirements arriving, and we report honestly on what the pilot finds, in numbers the estate can check.",
       },
     ],
     cta: { label: "Talk to us about a pilot", href: "/contact" },

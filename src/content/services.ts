@@ -45,9 +45,9 @@ export const servicesContent = {
     ],
   },
   note: {
-    title: "Products and services are not the same thing",
+    title: "Products and services, kept separate",
     description:
-      "Buying a service from Phaarvai does not put a factory on XFactory, and joining XFactory is not a services engagement. If you are here for the products, start from the homepage. If you need a system built or deployed for your institution, talk to us here.",
+      "If you are here for the products, start from the homepage. If you need a system built or deployed for your institution, talk to us here.",
   },
   cta: {
     title: "Have a system to build or deploy?",
