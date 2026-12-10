@@ -4,8 +4,6 @@ import { motion } from "framer-motion";
 import { Linkedin, Github, Award, Server, CheckCircle2 } from "lucide-react";
 import { teamContent, type TeamMember } from "@/content/team";
 import { TechTagBadge } from "@/components/StatusBadge";
-import { NetworkMesh } from "@/components/visuals/NetworkMesh";
-import { OperationalDashboard } from "@/components/visuals/OperationalDashboard";
 import { CTASection } from "@/components/CTASection";
 import { PageSEO } from "@/components/PageSEO";
 import { cn } from "@/lib/utils";
@@ -111,7 +109,7 @@ function MemberCard({ member, index }: { member: TeamMember; index: number }) {
         <div className="mb-5 rounded-xl border border-primary/12 bg-primary/4 p-4">
           <p className="text-[10px] font-mono uppercase tracking-wider text-primary mb-3 flex items-center gap-1.5">
             <Award size={12} aria-hidden />
-            Verified achievements
+            Highlights
           </p>
           <ul className="space-y-2">
             {member.achievements.map((achievement) => (
@@ -126,7 +124,7 @@ function MemberCard({ member, index }: { member: TeamMember; index: number }) {
         <div className="mb-5">
           <p className="text-[10px] font-mono uppercase tracking-wider text-muted-foreground mb-2 flex items-center gap-1.5">
             <Server size={12} aria-hidden />
-            Systems delivered
+            Areas of work
           </p>
           <ul className="space-y-1.5">
             {member.systemsDelivered.map((system) => (
@@ -186,47 +184,34 @@ export default function Team() {
   return (
     <>
       <PageSEO
-        title="Engineering Team — Phaarvai"
-        description="Technical leadership with proven experience delivering AI systems, cloud infrastructure, enterprise platforms, cybersecurity, and digital twin deployments at institutional scale."
+        title="Our Team | Phaarvai"
+        description="Meet the Phaarvai team: engineers, architects and programme leads in Chennai building AI for infrastructure, industry and communities."
         path="/team"
       />
 
       <article>
-        <div className="hero-gradient pt-[calc(var(--site-nav-height)+1.25rem)] relative overflow-hidden">
-          <div className="absolute inset-0 opacity-20 pointer-events-none" aria-hidden>
-            <NetworkMesh variant="dark" />
-          </div>
-          <div className="container mx-auto px-6 md:px-12 max-w-6xl pt-12 pb-16 md:pb-20 relative z-10">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
-              >
-                <p className="label-mono text-teal-300/80 mb-4">{hero.label}</p>
-                <h1 className="heading-page text-white mb-5">{hero.title}</h1>
-                <p className="text-lead text-teal-100/80 max-w-xl text-prose">{hero.subtitle}</p>
-              </motion.div>
-              <motion.div
-                initial={{ opacity: 0, scale: 0.98 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.5, delay: 0.1 }}
-                className="hidden lg:block scale-90 origin-top-right"
-                aria-hidden
-              >
-                <OperationalDashboard />
-              </motion.div>
-            </div>
+        <div className="hero-vivid relative overflow-hidden pt-[calc(var(--site-nav-height)+1.5rem)]">
+          <div className="container mx-auto px-6 md:px-12 max-w-6xl pt-8 pb-12 md:pb-14">
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
+              className="max-w-3xl"
+            >
+              <p className="label-mono mb-4">{hero.label}</p>
+              <h1 className="heading-page mb-4">{hero.title}</h1>
+              <p className="text-lead text-prose">{hero.subtitle}</p>
+            </motion.div>
           </div>
         </div>
 
-        <div className="container mx-auto px-6 md:px-12 max-w-6xl pt-12 pb-20 md:pb-24">
+        <div className="container mx-auto px-6 md:px-12 max-w-6xl pt-10 pb-16 md:pb-20">
           <motion.section {...fadeUp} className="mb-14 md:mb-16" aria-label="Collective engineering impact">
             <span className="label-mono mb-4 block">{collectiveImpact.label}</span>
             <h2 className="heading-section mb-3">{collectiveImpact.title}</h2>
             <p className="text-lead text-prose max-w-3xl mb-10">{collectiveImpact.description}</p>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-5">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
               {credibilityMetrics.map((metric, idx) => (
                 <motion.div
                   key={metric.label}
@@ -243,7 +228,7 @@ export default function Team() {
 
           <motion.div {...fadeUp} className="mb-10">
             <span className="label-mono mb-4 block">Team profiles</span>
-            <h2 className="heading-section">Engineering leadership & contributors</h2>
+            <h2 className="heading-section">Leadership and builders</h2>
           </motion.div>
 
           <section aria-label="Team members">
@@ -258,7 +243,7 @@ export default function Team() {
             {...fadeUp}
             transition={{ ...fadeUp.transition, delay: 0.1 }}
             className="mt-16 md:mt-20 bg-card border border-border rounded-2xl card-pad"
-            aria-label="Engineering standard"
+            aria-label="How we work"
           >
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-14 items-start">
               <div className="lg:col-span-2">
@@ -273,9 +258,9 @@ export default function Team() {
         </div>
 
         <CTASection
-          title="Work with our engineering team"
-          description="Partner on AI systems, cloud infrastructure, and institutional technology — from architecture through production deployment."
-          buttonLabel="Partner With Us"
+          title="Work with our team"
+          description="Partner on AI products for infrastructure, industry and communities, from first pilot through operational use."
+          buttonLabel="Partner with us"
           buttonHref="/partner#contact"
         />
       </article>

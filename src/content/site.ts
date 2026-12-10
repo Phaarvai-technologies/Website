@@ -104,17 +104,17 @@ export const siteContent = {
     secondary: { label: "Contact Phaarvai", href: "/partner#contact" },
   },
   footer: {
-    tagline: "Factory capacity, verified and matched",
+    tagline: "AI for good, built for the real world",
     statement:
-      "Phaarvai builds XFactory, the verified capability record for factories, and Viveka, a voice-first document explainer in English, Tamil and Hindi.",
+      "Phaarvai is a product company in Chennai building AI for infrastructure, industry and communities: XFactory, Viveka, XPloreit, VYUHA and a portfolio of earlier prototypes, each labelled with its honest stage.",
     email: "partnerships@phaarvai.com",
     links: {
       explore: [
-        { label: "XFactory", href: "/products/xfactory" },
-        { label: "Viveka", href: "/products/viveka" },
-        { label: "Projects", href: "/projects" },
-        { label: "Services", href: "/services" },
         { label: "About", href: "/about" },
+        { label: "Team", href: "/team" },
+        { label: "Projects", href: "/projects" },
+        { label: "VYUHA sandbox", href: "/projects/vyuha" },
+        { label: "Services", href: "/services" },
       ],
       connect: [
         { label: "Start a pilot", href: "/contact" },

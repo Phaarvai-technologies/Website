@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ProjectsPage from "@/views/projects";
 
 export const metadata: Metadata = {
-  title: "Projects & Deployments — Phaarvai",
+  title: "Products and Projects | Phaarvai",
   description:
-    "Applied AI systems, operational platforms, and deployment environments from Phaarvai's intelligent infrastructure portfolio.",
+    "XFactory leads, with Viveka, XPloreit, VYUHA, AIMan Knowledge Commons and earlier prototypes at their honest stages, each with a sample-data demo sandbox.",
 };
 
 export default function Page() {
