@@ -10,7 +10,7 @@ export const vivekaContent = {
     headline: "Documents explained, in your language",
     subheadline:
       "Viveka reads a document and explains it out loud in plain English, Tamil or Hindi: what it says, what it asks of you, and what happens next. No forms left half-understood, no office visits just to ask what a letter means.",
-    ctaPrimary: { label: "Try the demo sandbox", href: "/products/viveka/demo" },
+    ctaPrimary: { label: "Try the demo sandbox", href: "/projects/viveka" },
     ctaSecondary: { label: "Talk to us", href: "/contact" },
     note: "Voice-first, built for the phones people already carry.",
   },
@@ -70,7 +70,7 @@ export const vivekaContent = {
     title: "See Viveka work on sample documents",
     intro:
       "The sandbox runs on sample documents with sample data: an electricity bill, a land record and a factory notice, each explained in English, Tamil and Hindi. Sign in with the demo account and explore how an explanation is structured.",
-    cta: { label: "Open the Viveka sandbox", href: "/products/viveka/demo" },
+    cta: { label: "Open the Viveka sandbox", href: "/projects/viveka" },
   },
   whoItIsFor: {
     label: "Who it is for",
@@ -126,6 +126,6 @@ export const vivekaContent = {
     description:
       "If your institution, factory or programme sends documents people struggle to act on, we would like to hear from you.",
     primary: { label: "Start a conversation", href: "/contact" },
-    secondary: { label: "Try the demo sandbox", href: "/products/viveka/demo" },
+    secondary: { label: "Try the demo sandbox", href: "/projects/viveka" },
   },
 };

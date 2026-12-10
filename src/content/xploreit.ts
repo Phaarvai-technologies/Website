@@ -11,7 +11,7 @@ export const xploreitContent = {
     headline: "Walk the floor. XPloreit reads the machines.",
     subheadline:
       "XPloreit turns a guided phone video walkthrough into a structured draft of what a factory can do: machines identified, nameplates read, capability drafted for human verification. It is the capture engine under XFactory's verified record.",
-    ctaPrimary: { label: "Try the demo sandbox", href: "/products/xploreit/demo" },
+    ctaPrimary: { label: "Try the demo sandbox", href: "/projects/xploreit" },
     ctaSecondary: { label: "See XFactory", href: "/products/xfactory" },
     note: "Guided capture in the team's own language, through Viveka.",
   },
@@ -71,7 +71,7 @@ export const xploreitContent = {
     title: "See a walkthrough become a record",
     intro:
       "The sandbox walks through sample footage frames with sample data: machines detected, a nameplate read, and the draft capability record assembled step by step, with the verification status of every field shown.",
-    cta: { label: "Open the XPloreit sandbox", href: "/products/xploreit/demo" },
+    cta: { label: "Open the XPloreit sandbox", href: "/projects/xploreit" },
   },
   whoItIsFor: {
     label: "Who it is for",
@@ -127,6 +127,6 @@ export const xploreitContent = {
     description:
       "If you run a factory, an association or a programme that needs machine-level evidence of what a cluster can make, we would like to hear from you.",
     primary: { label: "Start a conversation", href: "/contact" },
-    secondary: { label: "Try the demo sandbox", href: "/products/xploreit/demo" },
+    secondary: { label: "Try the demo sandbox", href: "/projects/xploreit" },
   },
 };
