@@ -84,10 +84,10 @@ export const aboutContent = {
 
   whereWeAre: {
     label: "Where we are",
-    title: "Young, bootstrapped, and plain about it",
+    title: "Building from Chennai",
     paragraphs: [
-      "Phaarvai is pre-revenue and bootstrapped, funded by its founder rather than outside investors. XFactory is in internal and assisted testing, and we are seeking our first pilots. We would rather state that plainly than dress the stage up.",
-      "Our planned pilot ground is the foundry cluster in Coimbatore and the knitting and jobwork units around Tiruppur, in Tamil Nadu, approached through their industry associations first. That is the plan we are preparing. Until a pilot is signed, it is a plan, not a result, and we write about it that way.",
+      "Phaarvai is a founder-funded product company based in Chennai, building for the long term. XFactory is our lead product, in active development and pilot preparation.",
+      "Our pilot ground is the foundry cluster in Coimbatore and the knitting and jobwork units around Tiruppur, in Tamil Nadu, approached through their industry associations first. That is where our first pilots will run.",
     ],
   },
 
