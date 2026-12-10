@@ -11,7 +11,7 @@ function SectionLabel({ children }: { children: string }) {
 }
 
 export default function XFactoryProduct() {
-  const { hero, problem, howItWorks, verification, whoItIsFor, pilot, faq, finalCta } =
+  const { hero, problem, howItWorks, verification, verificationScope, whoItIsFor, pilot, faq, finalCta } =
     xfactoryContent;
 
   return (
@@ -168,6 +168,25 @@ export default function XFactoryProduct() {
               </li>
             ))}
           </ol>
+          <div className="max-w-4xl mt-12 bg-card border border-border rounded-xl p-6 md:p-8">
+            <SectionLabel>{verificationScope.label}</SectionLabel>
+            <h3 className="text-xl font-bold text-foreground mb-3">{verificationScope.title}</h3>
+            <p className="text-muted-foreground mb-6 max-w-2xl">{verificationScope.intro}</p>
+            <dl>
+              {verificationScope.rows.map((row) => (
+                <div
+                  key={row.field}
+                  className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6 py-3 border-t border-border first:border-t-0 first:pt-0 last:pb-0"
+                >
+                  <dt className="font-semibold text-foreground sm:w-56 shrink-0">{row.field}</dt>
+                  <dd className="text-muted-foreground">{row.status}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="text-sm text-muted-foreground border-t border-border mt-6 pt-5">
+              {verificationScope.limits}
+            </p>
+          </div>
         </div>
       </section>
 

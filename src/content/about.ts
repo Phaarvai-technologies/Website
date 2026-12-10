@@ -37,7 +37,7 @@ export const aboutContent = {
         title: "XFactory",
         description:
           "Our lead product. XFactory maps every machine in a factory and what it can actually do, verifies that capability on the ground, keeps the record current, and matches new requirements to the factories that can fulfil them, including work split across nearby units in the same estate or cluster.",
-        href: "/projects/xfactory",
+        href: "/products/xfactory",
         linkLabel: "Open XFactory",
       },
       {

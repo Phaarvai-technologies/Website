@@ -44,7 +44,7 @@ const formSchema = z.object({
 type FormValues = z.infer<typeof formSchema>;
 
 const contactInfo = [
-  { icon: MapPin, label: "Location", value: "Washington, D.C. · Global collaborations" },
+  { icon: MapPin, label: "Location", value: "Chennai, Tamil Nadu, India · International collaboration" },
   { icon: Mail, label: "Email", value: siteContent.footer.email },
   {
     icon: Globe,

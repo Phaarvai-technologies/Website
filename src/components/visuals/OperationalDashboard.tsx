@@ -1,7 +1,3 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
-
 const BAR_DATA = [
   { label: "AI", pct: 78 },
   { label: "Data", pct: 64 },
@@ -11,10 +7,10 @@ const BAR_DATA = [
 ];
 
 const ROWS = [
-  { label: "System Uptime", value: "99.98%", ok: true },
-  { label: "Inference / sec", value: "2.4K", ok: true },
-  { label: "Active Nodes", value: "847", ok: true },
-  { label: "Latency p99", value: "18ms", ok: true },
+  { label: "Machine identity", value: "Checked", ok: true },
+  { label: "Specifications", value: "Sourced", ok: true },
+  { label: "Capability", value: "Confirmed", ok: true },
+  { label: "Availability", value: "Dated", ok: true },
 ];
 
 const WAVE_D =
@@ -57,29 +53,6 @@ function LiveLineChart() {
   );
 }
 
-function AnimatedNumber({ target, suffix = "" }: { target: number; suffix?: string }) {
-  const [val, setVal] = useState(0);
-  const done = useRef(false);
-  useEffect(() => {
-    if (done.current) return;
-    done.current = true;
-    const dur = 1600;
-    const start = performance.now();
-    const tick = (now: number) => {
-      const p = Math.min((now - start) / dur, 1);
-      setVal(Math.floor((1 - Math.pow(1 - p, 3)) * target));
-      if (p < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  }, [target]);
-  return (
-    <>
-      {val.toLocaleString()}
-      {suffix}
-    </>
-  );
-}
-
 export function OperationalDashboard() {
   return (
     <div className="relative w-full rounded-2xl border border-primary/20 shadow-[0_32px_72px_-16px_rgba(11,31,58,0.45)] overflow-hidden tech-panel">
@@ -95,25 +68,25 @@ export function OperationalDashboard() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-400" />
             </span>
             <span className="text-[9px] font-mono text-teal-200/70 tracking-widest uppercase">
-              Operational Intelligence · Live
+              Operating Picture · Concept View
             </span>
           </div>
-          <span className="text-[8px] font-mono text-teal-200/30">Phaarvai OS v5.4</span>
+          <span className="text-[8px] font-mono text-teal-200/30">Illustrative, not live data</span>
         </div>
 
         <div className="p-4 space-y-3">
           <div className="grid grid-cols-3 gap-2">
             {[
-              { label: "Decision Accuracy", value: "94.7%", color: "text-teal-300" },
-              { label: "Events / Day", target: 2400000, color: "text-cyan-300" },
-              { label: "Active Sensors", target: 18432, color: "text-emerald-300" },
+              { label: "Capability Records", value: "Verified", color: "text-teal-300" },
+              { label: "Energy Waste", value: "Ranked", color: "text-cyan-300" },
+              { label: "Answers", value: "Your language", color: "text-emerald-300" },
             ].map((kpi) => (
               <div key={kpi.label} className="rounded-xl p-2.5 glass-card-dark">
                 <p className="text-[7px] font-mono text-teal-200/50 uppercase tracking-wider mb-1 leading-tight">
                   {kpi.label}
                 </p>
-                <p className={`text-sm font-bold ${kpi.color} leading-none tabular-nums`}>
-                  {kpi.value ?? <AnimatedNumber target={kpi.target!} />}
+                <p className={`text-sm font-bold ${kpi.color} leading-none`}>
+                  {kpi.value}
                 </p>
               </div>
             ))}
@@ -122,11 +95,11 @@ export function OperationalDashboard() {
           <div className="rounded-xl px-3 pt-3 pb-2 glass-card-dark">
             <div className="flex items-center justify-between mb-1.5">
               <span className="text-[8px] font-mono text-teal-200/50 uppercase tracking-wider">
-                Real-Time Signal Stream
+                Signal Stream
               </span>
               <span className="text-[8px] font-mono text-teal-400 flex items-center gap-1">
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-teal-400 animate-pulse" />
-                LIVE
+                CONCEPT
               </span>
             </div>
             <LiveLineChart />
@@ -135,9 +108,9 @@ export function OperationalDashboard() {
           <div className="rounded-xl px-3 pt-3 pb-3 glass-card-dark">
             <div className="flex items-center justify-between mb-2.5">
               <span className="text-[8px] font-mono text-teal-200/50 uppercase tracking-wider">
-                Infrastructure Load
+                Signal Mix
               </span>
-              <span className="text-[8px] font-mono text-teal-200/30">Updated 2s ago</span>
+              <span className="text-[8px] font-mono text-teal-200/30">Illustrative</span>
             </div>
             <div className="flex items-end gap-2 h-14">
               {BAR_DATA.map((b, i) => (

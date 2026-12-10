@@ -91,8 +91,8 @@ export default function SystemDiagram() {
         </svg>
       </div>
       <figcaption className="text-[13px] text-muted-foreground mt-3 max-w-2xl">
-        One core, many systems: the same verified, privacy-first AI core runs under every Phaarvai
-        product, from building energy to factory capability to documents in your language.
+        The design: one verified, privacy-first AI core under Phaarvai's products, from building
+        energy to factory capability to documents in your language.
       </figcaption>
     </figure>
   );

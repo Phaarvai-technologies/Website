@@ -25,19 +25,17 @@ export const homeContent = {
   },
   trackRecord: {
     label: "The experience behind Phaarvai",
-    title: "A young company. A long track record.",
-    intro:
-      "Phaarvai was founded in 2026. The people building it have been delivering AI, energy and digital infrastructure programmes for a long time. These figures are our founder's record from the programmes he led before Phaarvai.",
-    stats: [
-      { value: "14+", label: "Years leading technology programmes" },
-      { value: "$40M+", label: "Programme portfolio led by our founder" },
-      { value: "~100", label: "Facilities running building analytics he led" },
-      { value: "~800K", label: "Energy records analysed in his published, peer-reviewed research" },
-      { value: "5+", label: "Years of smart infrastructure work, validated on live installations" },
+    title: "A young company, led by experience",
+    name: "Praveen Ashok Kumar",
+    role: "Founder and Technical Director",
+    bio: "Praveen brings 14+ years in technology and programme delivery: defining requirements, coordinating multidisciplinary teams and partners, assessing data quality, and evaluating readiness for operational use. That delivery discipline is what he now applies to building Phaarvai's products and planning its pilots.",
+    credentials: [
+      "14+ years in technology and programme delivery",
+      "M.S., New York University",
+      "PMP certified",
+      "Co-author of peer-reviewed research",
     ],
-    highlight:
-      "Award-winning work: the traffic and weather AI our founder led was named 2023 Intelligent Infrastructure Application of the Year.",
-    note: "That work was done in earlier roles. Its code, intellectual property and results belong to those programmes, not to Phaarvai. What carries into Phaarvai is the experience: what it takes to design, build and run systems like these, and keep them working in the real world.",
+    note: "His earlier work was done in other roles. Those projects are not Phaarvai projects, and none of their code, data or results are used here. What carries into Phaarvai is the discipline of the work itself.",
   },
   capabilities: {
     label: "What we do",
@@ -49,13 +47,13 @@ export const homeContent = {
         title: "Smart infrastructure and digital twins",
         accent: "#0E7C86",
         line: "A live operating picture of buildings and installations: sensors, building systems and staff inputs in one place, so operators can see, decide and act.",
-        basis: "From programmes our founder led: digital twin and monitoring work on live installations, including a $3.35M twin and predictive maintenance investment case he co-led.",
+        basis: "Phaarvai's design direction: one operating picture per site, built on verified data and made for the people who run it.",
       },
       {
         title: "Energy intelligence",
         accent: "#D95D0B",
         line: "Find where energy is being wasted, rank the saving opportunities, and flag building faults by facility as they happen.",
-        basis: "From programmes our founder led: building analytics across roughly 100 facilities, and peer-reviewed research on energy prediction and fault detection published in IEEE Access.",
+        basis: "Phaarvai's approach: measure first, rank the savings, and show the working behind every number.",
       },
       {
         title: "Industrial AI",
@@ -67,7 +65,7 @@ export const homeContent = {
         title: "AI for cities and communities",
         accent: "#7C3AED",
         line: "Traffic and weather AI, city service dashboards and community platforms that help public systems respond faster and plan better.",
-        basis: "From programmes our founder led: city AI detection running at 75% or higher accuracy across three categories, about 70% of detections ahead of resident reports, 99.8% system uptime, and an award-winning traffic and weather platform.",
+        basis: "Phaarvai's approach: practical AI for public systems, designed with the people who run them.",
       },
       {
         title: "Voice and language access",
@@ -79,7 +77,7 @@ export const homeContent = {
         title: "Data platforms and decision dashboards",
         accent: "#C2255C",
         line: "The data plumbing and dashboards that turn scattered programme data into decisions: KPIs defined before building, one line of truth per programme.",
-        basis: "From programmes our founder led: programme monitoring dashboards and data platforms for large, multi-partner efforts, including a platform whose launch drew 975 registrants from more than 400 organisations.",
+        basis: "How we build: the data plumbing first, the dashboard second, the decision always in view.",
       },
     ],
   },

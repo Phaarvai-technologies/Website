@@ -5,7 +5,6 @@ import { homeContent } from "@/content/home";
 import { portfolio } from "@/content/portfolio";
 import { credibility } from "@/content/credibility";
 import Reveal from "@/components/fx/Reveal";
-import CountUp from "@/components/fx/CountUp";
 import SystemDiagram from "@/components/fx/SystemDiagram";
 import TwinScene from "@/components/fx/TwinScene";
 import FlowDivider from "@/components/fx/FlowDivider";
@@ -112,23 +111,23 @@ export default function Home() {
           <div className="max-w-2xl mb-10">
             <SectionLabel>{trackRecord.label}</SectionLabel>
             <h2 className="heading-section mb-4">{trackRecord.title}</h2>
-            <p className="text-lead">{trackRecord.intro}</p>
           </div>
-          <div className="grid grid-cols-2 lg:grid-cols-5 gap-x-8 gap-y-9 mb-9">
-            {trackRecord.stats.map((stat) => (
-              <div key={stat.label}>
-                <p className="text-4xl md:text-[2.6rem] font-extrabold tracking-tight text-primary stat-number mb-1.5">
-                  <CountUp value={stat.value} />
-                </p>
-                <p className="text-sm text-muted-foreground leading-snug">{stat.label}</p>
-              </div>
-            ))}
+          <div className="max-w-3xl">
+            <p className="text-2xl font-extrabold tracking-tight text-foreground">{trackRecord.name}</p>
+            <p className="text-[15px] font-semibold text-primary mb-5">{trackRecord.role}</p>
+            <p className="text-lead mb-7">{trackRecord.bio}</p>
+            <ul className="flex flex-wrap gap-2.5 mb-8" aria-label="Founder credentials">
+              {trackRecord.credentials.map((credential) => (
+                <li
+                  key={credential}
+                  className="bg-primary/[0.06] border border-primary/20 rounded-full px-4 py-2 text-sm font-semibold text-foreground"
+                >
+                  {credential}
+                </li>
+              ))}
+            </ul>
+            <p className="text-[15px] text-muted-foreground">{trackRecord.note}</p>
           </div>
-          <p className="inline-flex items-center gap-2.5 bg-primary/[0.07] border border-primary/25 rounded-full px-5 py-2.5 text-[15px] font-semibold text-foreground mb-7">
-            <span className="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden />
-            {trackRecord.highlight}
-          </p>
-          <p className="text-[15px] text-muted-foreground max-w-3xl">{trackRecord.note}</p>
         </div>
       </section>
 
@@ -137,10 +136,11 @@ export default function Home() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>How it connects</SectionLabel>
-            <h2 className="heading-section mb-4">One core, every system</h2>
+            <h2 className="heading-section mb-4">Built on one core, by design</h2>
             <p className="text-lead">
-              Sensors, buildings, machines, documents and city data flow into one verified,
-              privacy-first AI core, and come back out as decisions people can act on.
+              We are building Phaarvai's products on one shared design: sensors, buildings,
+              machines, documents and city data flow into a verified, privacy-first AI core,
+              and come back out as decisions people can act on.
             </p>
           </div>
           <Reveal>
@@ -163,10 +163,10 @@ export default function Home() {
               return (
                 <Reveal key={item.title} delay={idx * 70} className={tileSpans[idx]}>
                   <article
-                    className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col h-full"
+                    className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col h-full overflow-hidden min-w-0"
                     style={{ borderTop: `4px solid ${item.accent}` }}
                   >
-                    <div className="mb-4 opacity-90">
+                    <div className="mb-4 opacity-90 w-full overflow-hidden [&>svg]:w-full [&>svg]:h-auto [&>svg]:max-w-[300px]">
                       <Visual color={item.accent} />
                     </div>
                     <h3 className="text-lg font-bold text-foreground mb-2">{item.title}</h3>
@@ -256,7 +256,7 @@ export default function Home() {
       <FlowDivider color="#0E7C86" />
 
       {/* Our products: one section of the company, not the whole story */}
-      <section className="section-y border-b border-border" aria-label="Our products">
+      <section id="products" className="section-y border-b border-border scroll-mt-20" aria-label="Our products">
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{work.label}</SectionLabel>
@@ -358,30 +358,35 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Backed by: a clean badge band, names only, no programme detail */}
-      <section className="section-y" aria-label="Backed by">
+      {/* Programmes and recognition: a bold badge band, each badge labelled precisely */}
+      <section className="section-y" aria-label="Programmes and recognition">
         <div className="container mx-auto px-6 md:px-12">
-          <SectionLabel>Backed by</SectionLabel>
+          <SectionLabel>Programmes and recognition</SectionLabel>
           <div className="flex flex-wrap items-stretch gap-4 mb-5">
             {partners.items.map((partner) => (
               <div
                 key={partner.name}
-                className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm"
+                className="flex flex-col justify-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm"
               >
                 <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
                   {partner.name}
                 </span>
+                <span className="text-[13px] font-medium text-muted-foreground mt-0.5">
+                  {partner.name === "NVIDIA Inception" ? "Programme member" : "Programme support, including cloud credits"}
+                </span>
               </div>
             ))}
-            <div className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
+            <div className="flex flex-col justify-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
               <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
                 DPIIT · Startup India
               </span>
+              <span className="text-[13px] font-medium text-muted-foreground mt-0.5">Recognised startup</span>
             </div>
-            <div className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
+            <div className="flex flex-col justify-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
               <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
                 StartupTN
               </span>
+              <span className="text-[13px] font-medium text-muted-foreground mt-0.5">Registered startup</span>
             </div>
           </div>
           <p className="text-[13px] font-medium text-muted-foreground">
