@@ -44,10 +44,12 @@ export const credibility = {
     items: [
       {
         name: "NVIDIA Inception",
+        logo: "/logos/nvidia.svg",
         detail: "Member, active. Programme support and training credits for AI startups.",
       },
       {
         name: "AWS Activate",
+        logo: "/logos/amazonwebservices.svg",
         detail: "Programme support, including cloud credits. Phaarvai builds and runs on AWS.",
       },
     ],
