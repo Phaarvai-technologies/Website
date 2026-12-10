@@ -104,6 +104,46 @@ export const homeContent = {
       },
     ],
   },
+  marquee: [
+    "Digital twins",
+    "Energy waste savings",
+    "Building fault detection",
+    "Verified factory capability",
+    "Traffic and weather AI",
+    "Voice in Tamil, Hindi and English",
+    "Decision dashboards",
+    "Smart infrastructure",
+    "Computer vision",
+    "Programme delivery",
+  ],
+  skills: {
+    label: "The skillset",
+    title: "Depth behind the breadth",
+    intro:
+      "Six capability areas stand on a real engineering and delivery skillset, built over 14 years of programmes and carried into every Phaarvai product. This is the team depth a partner or funder is actually backing.",
+    groups: [
+      {
+        title: "AI and data",
+        accent: "#7C3AED",
+        items: ["Machine learning and predictive modelling", "Computer vision", "Time-series analytics", "Data engineering and pipelines", "Python, SQL, FastAPI", "Evaluation and KPI design"],
+      },
+      {
+        title: "Energy and infrastructure",
+        accent: "#D95D0B",
+        items: ["Building analytics and fault detection", "Digital twins", "Microgrids and distributed energy", "SCADA, BMS and metering", "IoT and sensor systems", "5G and secure networking"],
+      },
+      {
+        title: "Platforms and engineering",
+        accent: "#0E7C86",
+        items: ["Cloud architecture, AWS and Azure", "APIs and microservices", "Dashboards and data products", "GIS and mapping", "Docker and Databricks", "Security aware delivery, NIST aligned"],
+      },
+      {
+        title: "Programme leadership",
+        accent: "#1F9D66",
+        items: ["Technical programme management, PMP", "Multi-partner delivery", "Requirements and roadmaps", "Vendor and partner management", "Measurement and verification", "Field deployment at scale"],
+      },
+    ],
+  },
   work: {
     label: "Our products",
     title: "What we are building now",

@@ -151,6 +151,82 @@
       linear-gradient(180deg, hsl(36, 100%, 98.5%) 0%, hsl(0, 0%, 100%) 78%);
   }
 
+  /* Stellar redesign effects (patterns from the MIT component registries,
+     hand-built): animated beams, scroll reveal, spotlight cards, marquee.
+     Every effect has a no-JS and reduced-motion fallback that keeps all
+     content fully visible. */
+  .fx-beam {
+    stroke-dasharray: 10 240;
+    animation: fx-beam-flow 3.2s linear infinite;
+  }
+  @keyframes fx-beam-flow {
+    to { stroke-dashoffset: -250; }
+  }
+  .fx-node {
+    animation: fx-node-pulse 2.6s ease-in-out infinite;
+    transform-origin: center;
+    transform-box: fill-box;
+  }
+  @keyframes fx-node-pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.45); opacity: 0.75; }
+  }
+  .fx-reveal-init {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  .fx-reveal-in {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fx-marquee {
+    overflow: hidden;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .fx-marquee-track {
+    display: flex;
+    gap: 0;
+    width: max-content;
+    animation: fx-marquee-scroll 36s linear infinite;
+  }
+  .fx-marquee:hover .fx-marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes fx-marquee-scroll {
+    to { transform: translateX(-50%); }
+  }
+  .fx-spot {
+    position: relative;
+  }
+  .fx-spot::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(
+      320px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      color-mix(in srgb, var(--spot-color) 13%, transparent),
+      transparent 70%
+    );
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    pointer-events: none;
+  }
+  .fx-spot:hover::before {
+    opacity: 1;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fx-beam, .fx-node, .fx-marquee-track {
+      animation: none;
+    }
+    .fx-reveal-init {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
   /* Dark gradient sections */
   .hero-gradient {
     background: linear-gradient(140deg, #0B1F3A 0%, #152E52 60%, #1a3660 100%);
