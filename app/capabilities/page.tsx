@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import CapabilitiesPage from "@/views/capabilities";
 
 export const metadata: Metadata = {
-  title: "Capabilities — Systems Engineering & AI Deployment | Phaarvai",
+  title: "What We Do — Phaarvai",
   description:
-    "AI systems, data infrastructure, cybersecurity, intelligent infrastructure, civic technology, and applied research — engineered for production deployment.",
+    "Phaarvai's capability areas: smart infrastructure and digital twins, energy intelligence, industrial AI, AI for cities, voice and language access, and data platforms.",
 };
 
 export default function Page() {

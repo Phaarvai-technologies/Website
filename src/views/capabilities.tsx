@@ -1,114 +1,128 @@
-"use client";
-
-import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { capabilityProcess } from "@/content/capabilities";
-import { siteContent } from "@/content/site";
-import { PageHeader } from "@/components/PageHeader";
-import { CTASection } from "@/components/CTASection";
+import { homeContent } from "@/content/home";
 import { PageSEO } from "@/components/PageSEO";
-import { CardTechHeader, techVariantForIndex } from "@/components/visuals/CardTechHeader";
+import { CTASection } from "@/components/CTASection";
+import Reveal from "@/components/fx/Reveal";
+import SystemDiagram from "@/components/fx/SystemDiagram";
+import SpotCard from "@/components/fx/SpotCard";
+import { Sparkline, TwinBox, MiniGraph, CityDots, Waveform, BarsMini } from "@/components/fx/mini";
 
-const fadeIn = {
-  initial: { opacity: 0, y: 14 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, margin: "-40px" },
-  transition: { duration: 0.38 },
-};
+const tileVisuals = [TwinBox, Sparkline, MiniGraph, CityDots, Waveform, BarsMini];
+const tileSpans = ["lg:col-span-2", "", "", "lg:col-span-2", "", "lg:col-span-2"];
+
+function SectionLabel({ children }: { children: string }) {
+  return <span className="label-mono mb-4 block">{children}</span>;
+}
 
 export default function Capabilities() {
-  const { partnerCta } = siteContent;
+  const { capabilities, skills } = homeContent;
 
   return (
     <>
       <PageSEO
-        title="Capabilities — Systems Engineering & AI Deployment"
-        description="AI systems, data infrastructure, cybersecurity, intelligent infrastructure, civic technology, and applied research — engineered for production deployment."
+        title="What We Do"
+        description="Phaarvai's capability areas: smart infrastructure and digital twins, energy intelligence, industrial AI, AI for cities, voice and language access, and data platforms."
         path="/capabilities"
       />
 
       <article className="page-shell bg-background">
         <div className="container mx-auto px-6 md:px-12">
-          <PageHeader
-            label="Engineering"
-            title="Systems we build and deploy"
-            description="Six capability domains spanning applied AI, data platforms, secure infrastructure, and institutional technology — delivered as operational systems, not slide decks."
-            visual
-          />
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-7 md:gap-8">
-            {capabilityProcess.map((cap, idx) => {
-              const Icon = cap.icon;
-              return (
-                <motion.article
-                  key={cap.id}
-                  id={cap.id}
-                  {...fadeIn}
-                  transition={{ ...fadeIn.transition, delay: idx * 0.05 }}
-                  className="scroll-mt-28 bg-card border border-border rounded-2xl overflow-hidden card-hover flex flex-col tech-panel"
-                >
-                  <CardTechHeader variant={techVariantForIndex(idx)} />
-
-                  <div className="card-pad-sm pt-0 flex flex-col flex-grow">
-                    <div className="flex items-start gap-4 mb-5">
-                      <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/12 flex items-center justify-center text-primary shrink-0">
-                        <Icon size={22} strokeWidth={1.75} />
-                      </div>
-                      <div>
-                        <span className="label-mono mb-1.5 block">
-                          Domain {String(idx + 1).padStart(2, "0")}
-                        </span>
-                        <h2 className="text-xl font-bold text-foreground leading-snug">{cap.title}</h2>
-                      </div>
-                    </div>
-
-                    <p className="text-[15px] text-muted-foreground text-prose mb-6">{cap.description}</p>
-
-                    <div className="mb-6">
-                      <p className="text-xs font-mono uppercase tracking-wider text-muted-foreground mb-3">
-                        Focus areas
-                      </p>
-                      <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
-                        {cap.items.map((item) => (
-                          <li
-                            key={item}
-                            className="flex items-start gap-2 text-sm text-foreground/85"
-                          >
-                            <span
-                              className="mt-1.5 w-1 h-1 rounded-full bg-primary shrink-0"
-                              aria-hidden
-                            />
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <Link
-                      href={cap.href}
-                      className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:gap-2.5 transition-all group"
+          <section aria-label="What we do" className="mb-20 md:mb-24">
+            <SectionLabel>{capabilities.label}</SectionLabel>
+            <h1 className="heading-page mb-4">{capabilities.title}</h1>
+            <p className="text-lead max-w-2xl mb-10">{capabilities.intro}</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+              {capabilities.items.map((item, idx) => {
+                const Visual = tileVisuals[idx];
+                return (
+                  <Reveal key={item.title} delay={idx * 70} className={tileSpans[idx]}>
+                    <article
+                      className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col h-full overflow-hidden min-w-0"
+                      style={{ borderTop: `4px solid ${item.accent}` }}
                     >
-                      Explore capability
-                      <ArrowRight
-                        size={14}
-                        className="transition-transform group-hover:translate-x-0.5"
+                      <div className="mb-4 opacity-90 w-full overflow-hidden [&>svg]:w-full [&>svg]:h-auto [&>svg]:max-w-[300px]">
+                        <Visual color={item.accent} />
+                      </div>
+                      <h2 className="text-lg font-bold text-foreground mb-2">{item.title}</h2>
+                      <p className="text-[15px] text-muted-foreground mb-5">{item.line}</p>
+                      <p className="text-[13px] text-muted-foreground border-t border-border pt-4 mt-auto">
+                        {item.basis}
+                      </p>
+                    </article>
+                  </Reveal>
+                );
+              })}
+            </div>
+          </section>
+
+          <section aria-label="How it connects" className="mb-20 md:mb-24">
+            <div className="max-w-2xl mb-10">
+              <SectionLabel>How it connects</SectionLabel>
+              <h2 className="heading-section mb-4">Built on one core, by design</h2>
+              <p className="text-lead">
+                We are building Phaarvai's products on one shared design: sensors, buildings,
+                machines, documents and city data flow into a verified, privacy-first AI core,
+                and come back out as decisions people can act on.
+              </p>
+            </div>
+            <Reveal>
+              <SystemDiagram />
+            </Reveal>
+          </section>
+
+          <section aria-label="The skillset behind the work" className="mb-4">
+            <div className="max-w-2xl mb-10">
+              <SectionLabel>{skills.label}</SectionLabel>
+              <h2 className="heading-section mb-4">{skills.title}</h2>
+              <p className="text-lead">{skills.intro}</p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {skills.groups.map((group, idx) => (
+                <Reveal key={group.title} delay={idx * 70}>
+                  <SpotCard
+                    accent={group.accent}
+                    className="bg-card border border-border rounded-xl card-pad-sm h-full overflow-hidden"
+                  >
+                    <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2.5">
+                      <span
+                        className="w-2.5 h-2.5 rounded-full shrink-0"
+                        style={{ backgroundColor: group.accent }}
+                        aria-hidden
                       />
-                    </Link>
-                  </div>
-                </motion.article>
-              );
-            })}
-          </div>
+                      {group.title}
+                    </h3>
+                    <ul className="flex flex-wrap gap-2">
+                      {group.items.map((skill) => (
+                        <li
+                          key={skill}
+                          className="text-[13px] font-medium text-foreground bg-muted/70 border border-border rounded-full px-3 py-1.5"
+                        >
+                          {skill}
+                        </li>
+                      ))}
+                    </ul>
+                  </SpotCard>
+                </Reveal>
+              ))}
+            </div>
+            <p className="mt-10">
+              <Link
+                href="/services"
+                className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline"
+              >
+                See how we work with institutions
+                <ArrowRight size={15} aria-hidden />
+              </Link>
+            </p>
+          </section>
         </div>
 
         <CTASection
-          title={partnerCta.title}
-          description="Applied AI and intelligent infrastructure for mission-critical environments — from architecture through deployment."
-          buttonLabel={partnerCta.primary.label}
-          buttonHref={partnerCta.primary.href}
-          secondaryLabel={partnerCta.secondary.label}
-          secondaryHref={partnerCta.secondary.href}
+          title="Put this to work"
+          description="A pilot, a product conversation, or a scoped services engagement."
+          buttonLabel="Contact Phaarvai"
+          buttonHref="/contact"
         />
       </article>
     </>

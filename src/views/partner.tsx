@@ -245,11 +245,12 @@ export default function Partner() {
             </div>
             <div className="relative z-10">
               <motion.div {...fadeIn} className="mb-10">
-                <span className="label-mono mb-4 block">Institutional partners</span>
-                <h2 className="heading-section mb-4">Organizations we collaborate with</h2>
+                <span className="label-mono mb-4 block">Who we partner with</span>
+                <h2 className="heading-section mb-4">Organizations we would like to work with</h2>
                 <p className="text-lead text-prose max-w-3xl">
                   Governments, research ecosystems, infrastructure operators, enterprises, and
-                  mission-driven organizations building intelligent systems at scale.
+                  mission-driven organizations. If you are building intelligent systems and our
+                  products or experience fit, we would like to hear from you.
                 </p>
               </motion.div>
 
