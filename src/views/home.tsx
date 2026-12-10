@@ -124,6 +124,10 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <p className="inline-flex items-center gap-2.5 bg-primary/[0.07] border border-primary/25 rounded-full px-5 py-2.5 text-[15px] font-semibold text-foreground mb-7">
+            <span className="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden />
+            {trackRecord.highlight}
+          </p>
           <p className="text-[15px] text-muted-foreground max-w-3xl">{trackRecord.note}</p>
         </div>
       </section>

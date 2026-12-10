@@ -35,6 +35,8 @@ export const homeContent = {
       { value: "91", label: "Buildings in his published, peer-reviewed energy research" },
       { value: "5+", label: "Years of smart infrastructure work, validated on live installations" },
     ],
+    highlight:
+      "Award-winning work: the traffic and weather AI our founder led was named 2023 Intelligent Infrastructure Application of the Year.",
     note: "That work was done in earlier roles. Its code, intellectual property and results belong to those programmes, not to Phaarvai. What carries into Phaarvai is the experience: what it takes to design, build and run systems like these, and keep them working in the real world.",
   },
   capabilities: {
@@ -47,13 +49,13 @@ export const homeContent = {
         title: "Smart infrastructure and digital twins",
         accent: "#0E7C86",
         line: "A live operating picture of buildings and installations: sensors, building systems and staff inputs in one place, so operators can see, decide and act.",
-        basis: "From programmes our founder led: digital twin and monitoring work on live installations, including a twin investment case he co-led.",
+        basis: "From programmes our founder led: digital twin and monitoring work on live installations, including a $3.35M twin and predictive maintenance investment case he co-led.",
       },
       {
         title: "Energy intelligence",
         accent: "#D95D0B",
         line: "Energy waste savings and building fault detection: find where energy is being wasted, rank the saving opportunities, and flag faults by facility as they happen.",
-        basis: "From programmes our founder led: building analytics across roughly 100 facilities, and published research on energy prediction and fault detection.",
+        basis: "From programmes our founder led: building analytics across roughly 100 facilities, and peer-reviewed research on energy prediction and fault detection published in IEEE Access.",
       },
       {
         title: "Industrial AI",
@@ -65,7 +67,7 @@ export const homeContent = {
         title: "AI for cities and communities",
         accent: "#7C3AED",
         line: "Traffic and weather AI, city service dashboards and community platforms that help public systems respond faster and plan better.",
-        basis: "From programmes our founder led: an autonomous vehicle and smart city testbed, traffic and weather AI, and city dashboard work.",
+        basis: "From programmes our founder led: city AI detection running at 75% or higher accuracy across three categories, about 70% of detections ahead of resident reports, 99.8% system uptime, and an award-winning traffic and weather platform.",
       },
       {
         title: "Voice and language access",
@@ -77,7 +79,7 @@ export const homeContent = {
         title: "Data platforms and decision dashboards",
         accent: "#C2255C",
         line: "The data plumbing and dashboards that turn scattered programme data into decisions: KPIs defined before building, one line of truth per programme.",
-        basis: "From programmes our founder led: programme monitoring dashboards and data platforms for large, multi-partner efforts.",
+        basis: "From programmes our founder led: programme monitoring dashboards and data platforms for large, multi-partner efforts, including a platform whose launch drew 975 registrants from more than 400 organisations.",
       },
     ],
   },
