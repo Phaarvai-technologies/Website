@@ -213,7 +213,6 @@ export const homeContent = {
       { name: "Google Cloud", logo: "/logos/googlecloud.svg" },
       { name: "Microsoft Azure" },
       { name: "NVIDIA", logo: "/logos/nvidia.svg" },
-      { name: "Sarvam AI" },
       { name: "Vercel", logo: "/logos/vercel.svg" },
     ],
   },
