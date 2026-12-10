@@ -106,7 +106,7 @@ export const siteContent = {
   footer: {
     tagline: "AI for good, built for the real world",
     statement:
-      "Phaarvai is a product company in Chennai building AI for infrastructure, industry and communities: XFactory, Viveka, XPloreit, VYUHA and a portfolio of earlier prototypes, each labelled with its honest stage.",
+      "Phaarvai is a product company building from India and the United States, AI for infrastructure, industry and communities: XFactory, Viveka, XPloreit, VYUHA and a portfolio of earlier prototypes, each labelled with its honest stage.",
     email: "partnerships@phaarvai.com",
     links: {
       explore: [

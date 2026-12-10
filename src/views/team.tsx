@@ -185,7 +185,7 @@ export default function Team() {
     <>
       <PageSEO
         title="Our Team | Phaarvai"
-        description="Meet the Phaarvai team: engineers, architects and programme leads in Chennai building AI for infrastructure, industry and communities."
+        description="Meet the Phaarvai team: engineers, architects and programme leads in India and the United States building AI for infrastructure, industry and communities."
         path="/team"
       />
 

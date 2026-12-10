@@ -4,7 +4,7 @@ import AboutPage from "@/views/about";
 export const metadata: Metadata = {
   title: "About | Phaarvai",
   description:
-    "Phaarvai Technologies Private Limited is a product company in Chennai building AI for infrastructure, industry and communities. Our vision, mission, team, products and where we honestly are.",
+    "Phaarvai Technologies Private Limited is a product company building from India and the United States, AI for infrastructure, industry and communities. Our vision, mission, team, products and where we honestly are.",
   alternates: {
     canonical: "https://www.phaarvai.com/about",
   },

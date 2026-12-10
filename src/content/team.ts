@@ -26,7 +26,7 @@ export const teamContent = {
     label: "Our team",
     title: "The people behind Phaarvai",
     subtitle:
-      "Engineers, architects and programme leads in Chennai, building AI products for infrastructure, industry and communities. Small team, senior judgement, hands on the work.",
+      "Engineers, architects and programme leads in India and the United States, building AI products for infrastructure, industry and communities. Small team, senior judgement, hands on the work.",
   },
 
   collectiveImpact: {
@@ -40,7 +40,7 @@ export const teamContent = {
     { label: "Years of combined experience across the team", value: "50+" },
     { label: "Programme portfolio our team members have led", value: "$40M+" },
     { label: "Facilities running building analytics our team has delivered", value: "~100" },
-    { label: "Home base, building for India and beyond", value: "Chennai" },
+    { label: "Home bases, building for India, the US and beyond", value: "Chennai · United States" },
   ],
 
   members: [
