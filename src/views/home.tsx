@@ -7,6 +7,8 @@ import { credibility } from "@/content/credibility";
 import Reveal from "@/components/fx/Reveal";
 import CountUp from "@/components/fx/CountUp";
 import SystemDiagram from "@/components/fx/SystemDiagram";
+import TwinScene from "@/components/fx/TwinScene";
+import FlowDivider from "@/components/fx/FlowDivider";
 import SpotCard from "@/components/fx/SpotCard";
 import { Sparkline, TwinBox, MiniGraph, CityDots, Waveform, BarsMini } from "@/components/fx/mini";
 
@@ -80,7 +82,7 @@ export default function Home() {
           </ul>
 
           <Reveal>
-            <SystemDiagram />
+            <TwinScene />
           </Reveal>
         </div>
       </section>
@@ -123,6 +125,23 @@ export default function Home() {
             ))}
           </div>
           <p className="text-[15px] text-muted-foreground max-w-3xl">{trackRecord.note}</p>
+        </div>
+      </section>
+
+      {/* One core: the animated system diagram */}
+      <section className="section-y border-b border-border bg-blueprint" aria-label="One core under every product">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="section-header max-w-2xl">
+            <SectionLabel>How it connects</SectionLabel>
+            <h2 className="heading-section mb-4">One core, every system</h2>
+            <p className="text-lead">
+              Sensors, buildings, machines, documents and city data flow into one verified,
+              privacy-first AI core, and come back out as decisions people can act on.
+            </p>
+          </div>
+          <Reveal>
+            <SystemDiagram />
+          </Reveal>
         </div>
       </section>
 
@@ -199,6 +218,8 @@ export default function Home() {
         </div>
       </section>
 
+      <FlowDivider color="#0E7C86" />
+
       {/* Our products: one section of the company, not the whole story */}
       <section className="section-y section-alt border-b border-border" aria-label="Our products">
         <div className="container mx-auto px-6 md:px-12">
@@ -253,7 +274,7 @@ export default function Home() {
       </section>
 
       {/* Why we exist: the people, at human level */}
-      <section className="section-y section-alt border-b border-border" aria-label="Why we exist">
+      <section className="section-y section-alt border-b border-border bg-blueprint" aria-label="Why we exist">
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-10 lg:gap-20">
             <div>
@@ -333,6 +354,8 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <FlowDivider color="#1F9D66" />
 
       {/* Closing invitation */}
       <section className="section-y section-cta border-t border-border" aria-label="Contact">

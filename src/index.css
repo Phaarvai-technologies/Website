@@ -217,8 +217,53 @@
   .fx-spot:hover::before {
     opacity: 1;
   }
+  .fx-beam-y {
+    stroke-dasharray: 10 130;
+    animation: fx-beam-flow-y 2.6s linear infinite;
+  }
+  @keyframes fx-beam-flow-y {
+    to { stroke-dashoffset: -140; }
+  }
+  .fx-beam-wide {
+    stroke-dasharray: 14 420;
+    animation: fx-beam-flow-wide 5s linear infinite;
+  }
+  @keyframes fx-beam-flow-wide {
+    to { stroke-dashoffset: -434; }
+  }
+  .fx-scan {
+    animation: fx-scan-sweep 5.5s ease-in-out infinite;
+  }
+  @keyframes fx-scan-sweep {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(140px); }
+  }
+  .fx-float {
+    animation: fx-float-drift 7s ease-in-out infinite;
+  }
+  .fx-float-late {
+    animation: fx-float-drift 8.5s ease-in-out -3s infinite;
+  }
+  @keyframes fx-float-drift {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+  }
+  .fx-spin-slow {
+    animation: fx-spin 14s linear infinite;
+    transform-origin: 892px 238px;
+  }
+  @keyframes fx-spin {
+    to { transform: rotate(360deg); }
+  }
+  .bg-blueprint {
+    background-image:
+      linear-gradient(hsl(214 30% 90% / 0.55) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(214 30% 90% / 0.55) 1px, transparent 1px);
+    background-size: 34px 34px;
+  }
   @media (prefers-reduced-motion: reduce) {
-    .fx-beam, .fx-node, .fx-marquee-track {
+    .fx-beam, .fx-beam-y, .fx-beam-wide, .fx-node, .fx-marquee-track,
+    .fx-scan, .fx-float, .fx-float-late, .fx-spin-slow {
       animation: none;
     }
     .fx-reveal-init {
