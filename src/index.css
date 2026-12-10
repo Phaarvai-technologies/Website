@@ -67,7 +67,7 @@
   --popover-foreground: 214 68% 14%;
   --popover-border: 214 20% 90%;
 
-  --primary: 221 83% 53%;
+  --primary: 23 90% 42%;
   --primary-foreground: 0 0% 100%;
 
   --secondary: 214 52% 25%;
@@ -84,7 +84,7 @@
 
   --border: 214 20% 90%;
   --input: 214 20% 90%;
-  --ring: 221 83% 53%;
+  --ring: 23 90% 42%;
 
   --primary-border: hsl(var(--primary));
   --secondary-border: hsl(var(--secondary));
@@ -139,6 +139,16 @@
   .hover-elevate:hover {
     box-shadow: 0 4px 16px -4px rgba(37, 99, 235, 0.30);
     transform: translateY(-1px);
+  }
+
+  /* Vibrant light hero wash: warm and alive, never dark (Praveen, 9 Dec 2026) */
+  .hero-vivid {
+    background:
+      radial-gradient(52rem 30rem at 88% -10%, hsla(174, 72%, 45%, 0.20), transparent 62%),
+      radial-gradient(46rem 28rem at -8% 0%, hsla(23, 95%, 55%, 0.22), transparent 60%),
+      radial-gradient(38rem 24rem at 55% 115%, hsla(262, 70%, 62%, 0.13), transparent 62%),
+      radial-gradient(30rem 20rem at 100% 90%, hsla(152, 65%, 45%, 0.12), transparent 60%),
+      linear-gradient(180deg, hsl(36, 100%, 98.5%) 0%, hsl(0, 0%, 100%) 78%);
   }
 
   /* Dark gradient sections */

@@ -1,26 +1,85 @@
 /**
- * Homepage: mission-led, in the order Praveen set on 9 Dec 2026.
- * Mission and the people served first, then the problem at human level,
- * what we are working toward (aims, honestly framed, never results),
- * our work, how we work, founder experience, partners low on the page,
- * and a closing invitation.
+ * Homepage: company-first, per Praveen's direction on 9 Dec 2026 (phase 4).
+ * Phaarvai leads as an AI for good company working across smart
+ * infrastructure, energy, industry, cities and language access.
+ * XFactory and the other products are the current builds inside that
+ * company, not a wrapper the company is built around. Nothing on this
+ * page asks for grants or funding; it shows a company with real work,
+ * real depth and honest stage labels, so a funder, partner or customer
+ * reading it can see there is something here.
  *
- * Honesty rules: Phaarvai is pre-revenue, with no users and no signed
- * pilots yet. Impact is stated as aims and commitments only, with how
- * progress will be measured. No invented metrics, testimonials, clients
- * or impact numbers anywhere on this page.
+ * Honesty rules: Phaarvai is pre-revenue, pilot stage, no signed pilots
+ * yet. Capability areas are grounded in programmes the founder has led
+ * (Tier B: founder experience, no employer or programme names, no claim
+ * on that work's results) and in Phaarvai's own products, each labelled.
  */
 export const homeContent = {
   hero: {
-    label: "Phaarvai",
-    headline: "AI that serves the people large systems overlook",
+    label: "Phaarvai · AI for good",
+    headline: "AI for good, built for the real world",
     subheadline:
-      "Phaarvai builds technology with small factories and the people who run them, and for anyone shut out by documents and systems that were never written in their language. Two efforts carry that mission today: XFactory, which makes what factories can do visible and verified, and Viveka, which explains documents out loud in English, Tamil and Hindi.",
-    ctaPrimary: { label: "See what we are building", href: "/projects" },
+      "Phaarvai is an AI company building products for the infrastructure, industry and communities that large systems overlook: the small factory whose capacity nobody can see, the building wasting energy nobody measures, the citizen holding a document they cannot read. We work across smart infrastructure, energy intelligence, industrial AI, cities and language access, and we build products that work in the field, not just in a deck.",
+    ctaPrimary: { label: "See what we do", href: "#capabilities" },
     ctaSecondary: { label: "About Phaarvai", href: "/about" },
-    note: "A young, bootstrapped product company in Chennai. We are at pilot stage, and we say so plainly.",
-    graphCaption:
-      "At the heart of XFactory is a verified capability graph: what each machine can do, checked on the ground, matched to the work that needs it.",
+    note: "A young, bootstrapped product company in Chennai. Pilot stage, and we say so plainly.",
+  },
+  trackRecord: {
+    label: "The experience behind Phaarvai",
+    title: "A young company. A long track record.",
+    intro:
+      "Phaarvai was founded in 2026. The people building it have been delivering AI, energy and digital infrastructure programmes for a long time. These figures are our founder's record from the programmes he led before Phaarvai.",
+    stats: [
+      { value: "14+", label: "Years leading technology programmes" },
+      { value: "$40M+", label: "Programme portfolio led by our founder" },
+      { value: "~100", label: "Facilities running building analytics he led" },
+      { value: "91", label: "Buildings in his published, peer-reviewed energy research" },
+      { value: "5+", label: "Years of smart infrastructure work, validated on live installations" },
+    ],
+    note: "That work was done in earlier roles. Its code, intellectual property and results belong to those programmes, not to Phaarvai. What carries into Phaarvai is the experience: what it takes to design, build and run systems like these, and keep them working in the real world.",
+  },
+  capabilities: {
+    label: "What we do",
+    title: "Six areas, one thread: AI that serves the overlooked",
+    intro:
+      "Each area below grows out of programmes our founder has led and products Phaarvai is now building. The basis is stated on every card, so nothing here rests on a claim we cannot show.",
+    items: [
+      {
+        title: "Smart infrastructure and digital twins",
+        accent: "#0E7C86",
+        line: "A live operating picture of buildings and installations: sensors, building systems and staff inputs in one place, so operators can see, decide and act.",
+        basis: "From programmes our founder led: digital twin and monitoring work on live installations, including a twin investment case he co-led.",
+      },
+      {
+        title: "Energy intelligence",
+        accent: "#D95D0B",
+        line: "Energy waste savings and building fault detection: find where energy is being wasted, rank the saving opportunities, and flag faults by facility as they happen.",
+        basis: "From programmes our founder led: building analytics across roughly 100 facilities, and published research on energy prediction and fault detection.",
+      },
+      {
+        title: "Industrial AI",
+        accent: "#2563EB",
+        line: "Verified factory capability and spare capacity matching: what each machine can do, checked on the ground, matched to the work that needs it.",
+        basis: "Our lead product: XFactory, with XPloreit computer vision underneath it.",
+      },
+      {
+        title: "AI for cities and communities",
+        accent: "#7C3AED",
+        line: "Traffic and weather AI, city service dashboards and community platforms that help public systems respond faster and plan better.",
+        basis: "From programmes our founder led: an autonomous vehicle and smart city testbed, traffic and weather AI, and city dashboard work.",
+      },
+      {
+        title: "Voice and language access",
+        accent: "#1F9D66",
+        line: "Documents and systems explained out loud, in plain words, in the language a person actually works in.",
+        basis: "Our product: Viveka, a voice-first document explainer in English, Tamil and Hindi.",
+      },
+      {
+        title: "Data platforms and decision dashboards",
+        accent: "#C2255C",
+        line: "The data plumbing and dashboards that turn scattered programme data into decisions: KPIs defined before building, one line of truth per programme.",
+        basis: "From programmes our founder led: programme monitoring dashboards and data platforms for large, multi-partner efforts.",
+      },
+    ],
   },
   problem: {
     label: "Why we exist",
@@ -34,9 +93,9 @@ export const homeContent = {
           "A small factory is set up for one product cycle. Between orders its machines stand still, even when they could take other work. The owner watches capacity sit idle while buyers place that work far away, or do not place it at all.",
       },
       {
-        title: "What a factory can do is locked inside its gate",
+        title: "Buildings waste energy nobody measures",
         description:
-          "A factory's real know-how lives in the owner's head and on the shop floor: which machine can hold what, what the unit has made before, what it could make next. Almost none of it exists as a record anyone outside the gate can trust.",
+          "Faults and waste hide inside building systems for years because nobody is watching the data. The savings are real, ranked and recoverable, but only for organisations that can afford the platforms that find them.",
       },
       {
         title: "Documents and systems speak the wrong language",
@@ -45,46 +104,17 @@ export const homeContent = {
       },
     ],
   },
-  aims: {
-    label: "What we are working toward",
-    title: "Three aims, stated as aims",
-    intro:
-      "These are commitments, not results. Our first pilots are still being sought, so there are no outcome numbers to show yet. What we can do now is say plainly what we are trying to change, and how we will measure it once the work starts. We will publish what the pilots find, including where we fall short.",
-    items: [
-      {
-        title: "Idle capacity, put to work",
-        statement:
-          "Small factories in the clusters we work with can offer their verified spare capacity to the buyers who need it, instead of that capacity sitting invisible behind the factory gate.",
-        measure:
-          "How we will measure it: verified capability records published with each factory's agreement, and the requirements matched against them, reported after every pilot.",
-      },
-      {
-        title: "Know-how that outlives the order book",
-        statement:
-          "What a factory's machines can do is recorded properly, in the factory's own words, checked on the ground, and kept current, so the knowledge does not live only in one person's memory.",
-        measure:
-          "How we will measure it: records created, records re-checked on schedule, and the share of records each factory has reviewed and approved itself.",
-      },
-      {
-        title: "Documents people can act on",
-        statement:
-          "A person holding an official letter, a form or a notice can hear what it says and what it asks of them, in English, Tamil or Hindi, in plain words, and decide what to do next.",
-        measure:
-          "How we will measure it: documents explained through Viveka and the languages people choose, published as the service reaches people.",
-      },
-    ],
-  },
   work: {
-    label: "Our work",
-    title: "What we are building",
+    label: "Our products",
+    title: "What we are building now",
     intro:
-      "One lead product, a small portfolio behind it, each piece labelled with its honest stage: what is a live build, what is being validated, and what is still a concept.",
+      "The products that carry this work today, each labelled with its honest stage: what is a live build, what is being validated, and what is still a concept.",
   },
   howWeWork: {
     label: "How we work",
     title: "Principles before products",
     intro:
-      "The same three rules govern everything we build, whichever product it ships in.",
+      "The same rules govern everything we build, whichever product it ships in.",
     principles: [
       {
         title: "Verified, not self-declared",
@@ -94,19 +124,19 @@ export const homeContent = {
       {
         title: "Privacy by design",
         description:
-          "Each factory agrees what is recorded and what is shared. We publish verified capability and availability only: no personal data, no production data, no proprietary designs, ever.",
+          "The people we work with agree what is recorded and what is shared. We publish verified capability and availability only: no personal data, no production data, no proprietary designs, ever.",
       },
       {
         title: "Built with the people who will use it",
         description:
-          "Factory owners and their teams, in their own language, on the phones they already carry. If something does not work standing on a shop floor, it does not ship.",
+          "Factory owners, facility teams and citizens, in their own language, on the phones they already carry. If something does not work standing on a shop floor, it does not ship.",
       },
     ],
   },
   finalCta: {
     title: "Build this with us",
     description:
-      "If you run a small factory, place work with factories, work with manufacturing clusters, or fund work like this, we would like to hear from you.",
+      "If you run infrastructure, a factory, a city programme or a portfolio that backs work like this, we would like to hear from you.",
     primary: { label: "Start a conversation", href: "/contact" },
     secondary: { label: "Explore XFactory", href: "/products/xfactory" },
   },
