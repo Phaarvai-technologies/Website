@@ -19,9 +19,9 @@ export const homeContent = {
     headline: "AI for good, built for the real world",
     subheadline:
       "Phaarvai is an AI company building products for the infrastructure, industry and communities that large systems overlook: the small factory whose capacity nobody can see, the building wasting energy nobody measures, the citizen holding a document they cannot read. We work across smart infrastructure, energy intelligence, industrial AI, cities and language access, and we build products that work in the field, not just in a deck.",
-    ctaPrimary: { label: "See what we do", href: "#capabilities" },
+    ctaPrimary: { label: "See what we do", href: "/capabilities" },
     ctaSecondary: { label: "About Phaarvai", href: "/about" },
-    note: "A young, bootstrapped product company in Chennai. Pilot stage, and we say so plainly.",
+    note: "A product company in Chennai, building AI for infrastructure, industry and communities.",
   },
   trackRecord: {
     label: "The experience behind Phaarvai",
@@ -204,6 +204,17 @@ export const homeContent = {
         description:
           "Factory owners, facility teams and citizens, in their own language, on the phones they already carry. If something does not work standing on a shop floor, it does not ship.",
       },
+    ],
+  },
+  techBand: {
+    label: "Technology we build on",
+    items: [
+      { name: "Amazon Web Services", logo: "/logos/amazonwebservices.svg" },
+      { name: "Google Cloud", logo: "/logos/googlecloud.svg" },
+      { name: "Microsoft Azure" },
+      { name: "NVIDIA", logo: "/logos/nvidia.svg" },
+      { name: "Sarvam AI" },
+      { name: "Vercel", logo: "/logos/vercel.svg" },
     ],
   },
   finalCta: {
