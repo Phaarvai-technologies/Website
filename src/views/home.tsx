@@ -28,7 +28,7 @@ function MaturityBadge({ label }: { label: string }) {
 export default function Home() {
   const { hero, trackRecord, capabilities, marquee, skills, problem, work, howWeWork, finalCta } = homeContent;
   const [leadProject, ...supportingProjects] = portfolio;
-  const { partners, registrations } = credibility;
+  const { partners } = credibility;
 
   return (
     <>
@@ -302,26 +302,35 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Partners and supporters: low on the page, honest claims only */}
-      <section className="section-y" aria-label="Partners and supporters">
+      {/* Backed by: a clean badge band, names only, no programme detail */}
+      <section className="section-y" aria-label="Backed by">
         <div className="container mx-auto px-6 md:px-12">
-          <SectionLabel>{partners.label}</SectionLabel>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6 max-w-4xl">
+          <SectionLabel>Backed by</SectionLabel>
+          <div className="flex flex-wrap items-stretch gap-4 mb-5">
             {partners.items.map((partner) => (
-              <article key={partner.name} className="bg-card border border-border rounded-xl card-pad-sm">
-                <h3 className="text-base font-bold text-foreground mb-1.5">{partner.name}</h3>
-                <p className="text-[15px] text-muted-foreground">{partner.detail}</p>
-              </article>
+              <div
+                key={partner.name}
+                className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm"
+              >
+                <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
+                  {partner.name}
+                </span>
+              </div>
             ))}
+            <div className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
+              <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
+                DPIIT · Startup India
+              </span>
+            </div>
+            <div className="flex items-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
+              <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
+                StartupTN
+              </span>
+            </div>
           </div>
-          <p className="text-[15px] text-muted-foreground max-w-3xl mb-8">{partners.platformsLine}</p>
-          <ul className="flex flex-col gap-1.5" aria-label="Registrations">
-            {registrations.items.map((item) => (
-              <li key={item} className="text-[13px] font-medium text-muted-foreground">
-                {item}
-              </li>
-            ))}
-          </ul>
+          <p className="text-[13px] font-medium text-muted-foreground">
+            Phaarvai Technologies Private Limited, Chennai, Tamil Nadu, India · DPIIT recognition DIPP288684
+          </p>
         </div>
       </section>
 
