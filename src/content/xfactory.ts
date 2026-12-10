@@ -144,7 +144,7 @@ export const xfactoryContent = {
     label: "Work with us",
     title: "Pilots: one estate, one cluster, done properly",
     intro:
-      "Phaarvai is a young company and XFactory is at pilot stage. We would rather show you exactly what a pilot involves than make claims we cannot back up yet.",
+      "A pilot runs in one industrial estate or cluster, done properly: every participating factory mapped and verified, capability records published, and live matching switched on for the requirements that come in.",
     points: [
       {
         title: "What a pilot covers",
