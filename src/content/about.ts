@@ -44,7 +44,7 @@ export const aboutContent = {
         title: "Viveka",
         description:
           "A voice-first document explainer in English, Tamil and Hindi, and the shared voice and language layer under our products. It is how capability know-how is gathered from the factory floor, by phone and in the language of the floor, and kept current.",
-        href: "/#viveka",
+        href: "/products/viveka",
         linkLabel: "Viveka on the homepage",
       },
     ],

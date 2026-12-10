@@ -15,6 +15,7 @@ export const xfactoryContent = {
       "XFactory maps what factories can actually make, checks it on the ground, and matches new work to spare machine capacity that is invisible today.",
     ctaPrimary: { label: "Start a pilot conversation", href: "/contact" },
     ctaSecondary: { label: "See how verification works", href: "#verification" },
+    appLink: { label: "Open the XFactory app", href: "/projects/xfactory" },
     note: "Every capability we publish is checked by our team first. Nothing is self-declared.",
     graphCaption:
       "A capability graph: machines on the left, a new requirement on the right, matched only where capability is verified.",

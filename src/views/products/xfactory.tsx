@@ -42,9 +42,18 @@ export default function XFactoryProduct() {
                   </Button>
                 </Link>
               </div>
-              <p className="flex items-start gap-2 text-[15px] text-muted-foreground">
+              <p className="flex items-start gap-2 text-[15px] text-muted-foreground mb-5">
                 <CheckCircle2 size={18} className="text-primary shrink-0 mt-0.5" aria-hidden />
                 <span>{hero.note}</span>
+              </p>
+              <p>
+                <Link
+                  href={hero.appLink.href}
+                  className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline"
+                >
+                  {hero.appLink.label}
+                  <ArrowRight size={15} aria-hidden />
+                </Link>
               </p>
             </div>
 
