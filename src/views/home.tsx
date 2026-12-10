@@ -23,7 +23,7 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, trackRecord, capabilities, marquee, gallery, problem, work, howWeWork, finalCta } = homeContent;
+  const { hero, trackRecord, capabilities, marquee, gallery, problem, work, howWeWork, techBand, finalCta } = homeContent;
   const [leadProject, ...supportingProjects] = portfolio;
   const { partners } = credibility;
 
@@ -297,7 +297,10 @@ export default function Home() {
                 key={partner.name}
                 className="flex flex-col justify-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm"
               >
-                <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
+                <span className="flex items-center gap-3 text-lg md:text-xl font-extrabold tracking-tight text-foreground">
+                  {"logo" in partner && partner.logo && (
+                    <img src={partner.logo} alt="" className="h-7 w-7 object-contain" loading="lazy" />
+                  )}
                   {partner.name}
                 </span>
                 <span className="text-[13px] font-medium text-muted-foreground mt-0.5">
@@ -321,6 +324,23 @@ export default function Home() {
           <p className="text-[13px] font-medium text-muted-foreground">
             Phaarvai Technologies Private Limited, Chennai, Tamil Nadu, India · DPIIT recognition DIPP288684
           </p>
+        </div>
+      </section>
+
+      {/* Technology we build on: a quiet logo strip */}
+      <section className="pb-16 md:pb-20" aria-label="Technology we build on">
+        <div className="container mx-auto px-6 md:px-12">
+          <SectionLabel>{techBand.label}</SectionLabel>
+          <div className="flex flex-wrap items-center gap-x-10 gap-y-5">
+            {techBand.items.map((item) => (
+              <span key={item.name} className="flex items-center gap-2.5 text-foreground/70">
+                {"logo" in item && item.logo && (
+                  <img src={item.logo} alt="" className="h-6 w-6 object-contain" loading="lazy" />
+                )}
+                <span className="text-[15px] font-bold tracking-tight">{item.name}</span>
+              </span>
+            ))}
+          </div>
         </div>
       </section>
 
