@@ -33,6 +33,14 @@ export default function Projects() {
                     entry.id === "xfactory" ? "border-2 border-primary/50" : "border-border"
                   }`}
                 >
+                  <img
+                    src={entry.image}
+                    alt={entry.imageAlt}
+                    loading="lazy"
+                    width={1200}
+                    height={760}
+                    className="w-full aspect-[16/10] object-cover rounded-lg border border-border mb-4"
+                  />
                   <span className="inline-block text-[11px] font-mono font-medium tracking-[0.12em] uppercase text-primary bg-primary/[0.08] border border-primary/20 px-2.5 py-1 rounded-full">
                     {entry.maturity}
                   </span>

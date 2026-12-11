@@ -14,6 +14,8 @@ export interface PortfolioEntry {
   href: string;
   linkLabel: string;
   sandboxHref?: string;
+  image: string;
+  imageAlt: string;
 }
 
 /**
@@ -25,6 +27,8 @@ export interface PortfolioEntry {
 export const portfolio: PortfolioEntry[] = [
   {
     id: "xfactory",
+    image: "/images/products/xfactory.svg",
+    imageAlt: "Sample XFactory screen showing verified machine capability and a capacity match",
     name: "XFactory",
     maturity: "Lead product",
     summary: "Verified factory capability mapping and spare capacity matching.",
@@ -35,6 +39,8 @@ export const portfolio: PortfolioEntry[] = [
   },
   {
     id: "viveka",
+    image: "/images/products/viveka.svg",
+    imageAlt: "Sample Viveka screen showing a document explained out loud in English, Tamil and Hindi",
     name: "Viveka",
     maturity: "Live build",
     summary: "Voice-first document explainer in English, Tamil and Hindi.",
@@ -46,6 +52,8 @@ export const portfolio: PortfolioEntry[] = [
   },
   {
     id: "xploreit",
+    image: "/images/products/xploreit.svg",
+    imageAlt: "Sample XPloreit screen showing machines and a nameplate identified in a walkthrough frame",
     name: "XPloreit",
     maturity: "Live build",
     summary: "Computer vision walkthrough and machine identification tooling.",
@@ -57,6 +65,8 @@ export const portfolio: PortfolioEntry[] = [
   },
   {
     id: "vyuha",
+    image: "/images/products/vyuha.svg",
+    imageAlt: "Sample VYUHA screen showing a private 5G operating picture with site nodes",
     name: "VYUHA",
     maturity: "Concept",
     summary: "A tactical private 5G operations layer, at concept stage.",
@@ -68,6 +78,8 @@ export const portfolio: PortfolioEntry[] = [
   },
   {
     id: "aiman-knowledge-commons",
+    image: "/images/products/aiman-knowledge-commons.svg",
+    imageAlt: "Sample AIMan Knowledge Commons screen showing reviewed knowledge entries with verified ticks",
     name: "AIMan Knowledge Commons",
     maturity: "Prototype",
     summary: "Shared community knowledge, answered with its sources.",
@@ -79,6 +91,8 @@ export const portfolio: PortfolioEntry[] = [
   },
   {
     id: "ai-energy-demand-analytics",
+    image: "/images/products/ai-energy-demand-analytics.svg",
+    imageAlt: "Sample AI Energy Demand Analytics screen showing a demand curve and ranked savings",
     name: "AI Energy Demand Analytics",
     maturity: "Prototype",
     summary: "Demand forecasting, ranked savings and fault flags.",
@@ -90,6 +104,8 @@ export const portfolio: PortfolioEntry[] = [
   },
   {
     id: "government-services-ai",
+    image: "/images/products/government-services-ai.svg",
+    imageAlt: "Sample Government Services AI screen showing a citizen request moving from application to update",
     name: "Government Services AI",
     maturity: "Prototype",
     summary: "Citizen services people can actually follow.",
@@ -101,6 +117,8 @@ export const portfolio: PortfolioEntry[] = [
   },
   {
     id: "resilience-resource-optimizer",
+    image: "/images/products/resilience-resource-optimizer.svg",
+    imageAlt: "Sample Resilience Resource Optimizer screen showing a ward risk heatmap",
     name: "Resilience Resource Optimizer",
     maturity: "Prototype",
     summary: "Resilience resources planned against local risk.",
@@ -112,6 +130,8 @@ export const portfolio: PortfolioEntry[] = [
   },
   {
     id: "xenergy",
+    image: "/images/products/xenergy.svg",
+    imageAlt: "Sample XEnergy screen showing foundry energy use ranked from bill evidence",
     name: "XEnergy",
     maturity: "In validation",
     summary: "Energy intelligence for foundries, being tested before any build.",
