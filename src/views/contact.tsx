@@ -148,6 +148,21 @@ export default function Contact() {
                 <p className="text-[15px] text-muted-foreground text-prose mb-10">
                   {contactContent.followUpMessage}
                 </p>
+                <div className="bg-card border border-border rounded-xl card-pad-sm mb-8">
+                  <p className="text-xs font-mono tracking-widest text-primary uppercase mb-2">
+                    Named contact
+                  </p>
+                  <p className="text-lg font-bold text-foreground">{contactContent.namedContact.name}</p>
+                  <p className="text-[15px] text-muted-foreground mb-3">{contactContent.namedContact.role}</p>
+                  <a
+                    href={`mailto:${contactContent.namedContact.email}`}
+                    className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4 mb-3"
+                  >
+                    <Mail size={15} aria-hidden />
+                    {contactContent.namedContact.email}
+                  </a>
+                  <p className="text-[15px] text-muted-foreground">{contactContent.namedContact.note}</p>
+                </div>
                 <div className="space-y-5">
                   {contactInfo.map((item) => {
                     const Icon = item.icon;

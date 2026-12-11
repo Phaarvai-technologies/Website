@@ -18,11 +18,43 @@ export const homeContent = {
     label: "Phaarvai · India · United States · AI for good",
     headline: "AI for good, built for the real world",
     subheadline:
-      "We build AI products for the infrastructure, industry and communities large systems overlook: idle factory capacity, wasted energy, documents people cannot read.",
-    ctaPrimary: { label: "See what we do", href: "/capabilities" },
-    ctaSecondary: { label: "About Phaarvai", href: "/about" },
-    note: "Products that work in the field, not just in a deck.",
+      "We map what small factories can actually make, verify it on the ground, and match spare capacity to buyers who need it, in the languages people work in. The same approach runs through our work on energy, infrastructure and documents people cannot read.",
+    ctaPrimary: { label: "Explore XFactory", href: "/products/xfactory" },
+    ctaSecondary: { label: "Fund the Tamil Nadu pilot", href: "/programmes" },
+    note: "XFactory is at pilot stage in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside.",
   },
+  verifiedStrip: {
+    title: "Verified, not self-declared",
+    body: "Capability is checked on the ground, by people, before it is shown to the world. If we have not verified it, we mark it as in check or we do not show it.",
+  },
+  doors: {
+    label: "Who we are for",
+    title: "Three doors, one organisation",
+    items: [
+      {
+        title: "Factory owners",
+        body: "Put your factory on the map: a verified record of what your machines can do, shared only as you agree, so buyers can find your spare capacity.",
+        link: { label: "Put your factory on the map", href: "/contact" },
+      },
+      {
+        title: "Funders and partners",
+        body: "Back a named programme for economic inclusion, with a place, a pilot and measures you can check: verified capacity across Tamil Nadu, starting in Coimbatore and Tiruppur.",
+        link: { label: "Fund the Tamil Nadu pilot", href: "/programmes" },
+      },
+      {
+        title: "Buyers",
+        body: "Qualify a supplier on a checked capability record rather than a self-declared listing, and match requirements to verified spare capacity.",
+        link: { label: "See how XFactory works", href: "/products/xfactory" },
+      },
+    ],
+  },
+  proofBar: [
+    { value: "$40M+", label: "Programme portfolio our team members have led" },
+    { value: "~100", label: "Facilities running building analytics our team has delivered" },
+    { value: "DPIIT", label: "Recognised startup, Startup India, DIPP288684" },
+    { value: "NVIDIA Inception", label: "Programme member" },
+    { value: "AWS Activate", label: "Programme support, including cloud credits" },
+  ],
   visionMission: {
     vision: {
       title: "Our vision",
@@ -48,6 +80,9 @@ export const homeContent = {
   capabilities: {
     label: "What we do",
     title: "Six areas, one thread: AI that serves the overlooked",
+    homeTitle: "Three areas lead: industry, language, infrastructure",
+    homeIntro:
+      "Industrial AI and voice and language access carry our products today, on the smart infrastructure discipline behind them. The full capability story, all six areas, is on its own page.",
     intro:
       "Each area below grows out of programmes our founder has led and products Phaarvai is now building. The basis is stated on every card, so nothing here rests on a claim we cannot show.",
     items: [
@@ -228,10 +263,10 @@ export const homeContent = {
     ],
   },
   finalCta: {
-    title: "Build this with us",
+    title: "Two ways to start",
     description:
-      "If you run infrastructure, a factory, a city programme or a portfolio that backs work like this, we would like to hear from you.",
-    primary: { label: "Start a conversation", href: "/contact" },
-    secondary: { label: "Explore XFactory", href: "/products/xfactory" },
+      "Support the pilot that verifies spare factory capacity in Tamil Nadu and opens small manufacturers to buyers, or put your own factory on the map and be found by buyers who need what your machines can do.",
+    primary: { label: "Fund the Tamil Nadu pilot", href: "/programmes" },
+    secondary: { label: "Put your factory on the map", href: "/contact" },
   },
 };

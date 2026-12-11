@@ -11,7 +11,7 @@ import { motion, AnimatePresence } from "framer-motion";
 const links = [
   { href: "/capabilities", label: "What we do" },
   { href: "/projects", label: "Projects" },
-  { href: "/services", label: "Services" },
+  { href: "/programmes", label: "Programmes" },
   { href: "/about", label: "About" },
   { href: "/team", label: "Team" },
 ];

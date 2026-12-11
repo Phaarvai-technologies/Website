@@ -69,6 +69,35 @@ export default function XFactoryProduct() {
         </div>
       </section>
 
+      {/* Tamil hero: the proposition in the language factory teams work in */}
+      <section className="border-b border-border bg-card" aria-label="XFactory in Tamil" lang="ta">
+        <div className="container mx-auto px-6 md:px-12 py-12 md:py-14">
+          <div className="max-w-3xl">
+            <span className="label-mono mb-4 block">தமிழில் · In Tamil</span>
+            <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-foreground mb-4 leading-snug">
+              உங்கள் தொழிற்சாலையின் திறனை உலகம் அறியட்டும்
+            </h2>
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
+              XFactory உங்கள் இயந்திரங்கள் என்ன செய்ய முடியும் என்பதைப் பதிவு செய்து,
+              நேரில் சரிபார்த்து, உங்கள் மீதமுள்ள உற்பத்தித் திறனை அது தேவைப்படும்
+              வாங்குபவர்களுடன் இணைக்கிறது. நீங்கள் ஒப்புக்கொள்வதை மட்டுமே நாங்கள்
+              வெளியிடுகிறோம். தமிழ்நாட்டில் தொடங்குகிறோம்: கோயம்புத்தூர் மற்றும் திருப்பூர்.
+            </p>
+            <p className="text-[15px] text-muted-foreground mb-6" lang="en">
+              In English: XFactory records what your machines can do, verifies it in
+              person, and matches your spare capacity to buyers who need it. We publish
+              only what you agree to share. Starting in Tamil Nadu: Coimbatore and Tiruppur.
+            </p>
+            <Link href="/contact">
+              <Button size="lg" className="h-12 px-8 font-semibold gap-2">
+                உங்கள் தொழிற்சாலையை வரைபடத்தில் சேர்க்கவும்
+                <ArrowRight size={16} aria-hidden />
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <FlowDivider color="#2563EB" />
 
       {/* Problem: editorial rows, not cards */}

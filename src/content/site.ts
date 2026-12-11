@@ -113,8 +113,8 @@ export const siteContent = {
         { label: "About", href: "/about" },
         { label: "Team", href: "/team" },
         { label: "Projects", href: "/projects" },
+        { label: "Programmes", href: "/programmes" },
         { label: "VYUHA sandbox", href: "/projects/vyuha" },
-        { label: "Services", href: "/services" },
       ],
       connect: [
         { label: "Start a pilot", href: "/contact" },
