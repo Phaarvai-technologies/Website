@@ -12,7 +12,8 @@ const productLinks = [
   { label: "VYUHA", href: "/products/vyuha" },
   { label: "AIMan Knowledge Commons", href: "/products/aiman-knowledge-commons" },
   { label: "Our work", href: "/projects" },
-  { label: "Services", href: "/services" },
+  { label: "Work with us", href: "/services" },
+  { label: "Programmes", href: "/programmes" },
   { label: "Partner with us", href: "/partner" },
 ];
 

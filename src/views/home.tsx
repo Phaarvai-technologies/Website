@@ -24,9 +24,11 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, visionMission, trackRecord, capabilities, marquee, gallery, problem, work, howWeWork, techBand, finalCta } = homeContent;
+  const { hero, verifiedStrip, doors, proofBar, visionMission, trackRecord, capabilities, marquee, gallery, problem, work, howWeWork, techBand, finalCta } = homeContent;
   const [leadProject, ...restProjects] = portfolio;
-  const supportingProjects = restProjects.slice(0, 5);
+  const liveProjects = restProjects.filter((project) => project.id === "viveka");
+  const labProjects = restProjects.filter((project) => project.id !== "viveka");
+  const homeCapabilities = [capabilities.items[2], capabilities.items[4], capabilities.items[0]];
   const { partners } = credibility;
 
   return (
@@ -63,7 +65,7 @@ export default function Home() {
           </div>
 
           <ul className="flex flex-wrap gap-2 mt-8 mb-8" aria-label="Our capability areas">
-            {capabilities.items.map((item) => (
+            {homeCapabilities.map((item) => (
               <li
                 key={item.title}
                 className="inline-flex items-center gap-2 bg-white/80 border border-border rounded-full pl-3 pr-3.5 py-1.5 text-[13px] font-semibold text-foreground shadow-sm"
@@ -83,6 +85,18 @@ export default function Home() {
               <TwinScene />
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      {/* Verified strip: the trust line, directly under the hero */}
+      <section className="border-b border-border bg-card" aria-label="Verified, not self-declared">
+        <div className="container mx-auto px-6 md:px-12 py-6">
+          <p className="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-4 max-w-4xl">
+            <span className="text-lg font-extrabold tracking-tight text-foreground shrink-0">
+              {verifiedStrip.title}.
+            </span>
+            <span className="text-[15px] text-muted-foreground leading-relaxed">{verifiedStrip.body}</span>
+          </p>
         </div>
       </section>
 
@@ -125,6 +139,31 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Who we are for: three doors into one organisation */}
+      <section className="py-14 md:py-16 border-b border-border" aria-label="Who we are for">
+        <div className="container mx-auto px-6 md:px-12">
+          <SectionLabel>{doors.label}</SectionLabel>
+          <h2 className="heading-section mb-8">{doors.title}</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            {doors.items.map((door) => (
+              <article key={door.title} className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col">
+                <h3 className="text-lg font-bold text-foreground mb-2">{door.title}</h3>
+                <p className="text-[15px] text-muted-foreground mb-5">{door.body}</p>
+                <p className="mt-auto">
+                  <Link
+                    href={door.link.href}
+                    className="inline-flex items-center gap-1.5 min-h-11 text-[15px] font-semibold text-primary hover:underline underline-offset-4"
+                  >
+                    {door.link.label}
+                    <ArrowRight size={15} aria-hidden />
+                  </Link>
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Track record: the founder's numbers, framed as founder experience */}
       <section className="py-16 md:py-20 border-b border-border" aria-label="The experience behind Phaarvai">
         <div className="container mx-auto px-6 md:px-12">
@@ -143,6 +182,14 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <dl className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-x-8 gap-y-6 border-y border-border py-7 mb-9 max-w-5xl">
+            {proofBar.map((item) => (
+              <div key={item.value}>
+                <dt className="text-xl md:text-2xl font-extrabold tracking-tight text-foreground">{item.value}</dt>
+                <dd className="text-[13px] text-muted-foreground leading-snug mt-1">{item.label}</dd>
+              </div>
+            ))}
+          </dl>
           <div className="flex flex-wrap items-center gap-4">
             <span className="flex -space-x-3" aria-hidden>
               {teamContent.members.map((member) =>
@@ -170,11 +217,11 @@ export default function Home() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="section-header max-w-2xl">
             <SectionLabel>{capabilities.label}</SectionLabel>
-            <h2 className="heading-section mb-4">{capabilities.title}</h2>
-            <p className="text-lead">{capabilities.intro}</p>
+            <h2 className="heading-section mb-4">{capabilities.homeTitle}</h2>
+            <p className="text-lead">{capabilities.homeIntro}</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-7 max-w-5xl">
-            {capabilities.items.map((item) => (
+            {homeCapabilities.map((item) => (
               <div key={item.title} className="border-t-2 pt-4" style={{ borderTopColor: item.accent }}>
                 <h3 className="font-bold text-foreground mb-1.5">{item.title}</h3>
                 <p className="text-[15px] text-muted-foreground">{item.line}</p>
@@ -186,7 +233,7 @@ export default function Home() {
               href="/capabilities"
               className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline"
             >
-              Explore what we do
+              Explore all six capability areas
               <ArrowRight size={15} aria-hidden />
             </Link>
           </p>
@@ -264,7 +311,7 @@ export default function Home() {
           </article>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {supportingProjects.map((project) => (
+            {liveProjects.map((project) => (
               <article
                 key={project.id}
                 id={project.id === "viveka" ? "viveka" : undefined}
@@ -302,6 +349,26 @@ export default function Home() {
                 </div>
               </article>
             ))}
+          </div>
+          <div className="mt-10 border-t border-border pt-7">
+            <h3 className="text-base font-bold text-foreground mb-2">In the lab</h3>
+            <p className="text-[15px] text-muted-foreground max-w-2xl mb-5">
+              Evidence we ship, at earlier stages: tooling, prototypes and one
+              concept, each labelled honestly and most with a sample-data sandbox.
+            </p>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-3 max-w-4xl">
+              {labProjects.map((project) => (
+                <li key={project.id} className="flex items-baseline justify-between gap-4 border-b border-border/70 pb-3">
+                  <span className="flex items-baseline gap-3 min-w-0">
+                    <Link href={project.href} className="font-semibold text-foreground hover:text-primary hover:underline underline-offset-4">
+                      {project.name}
+                    </Link>
+                    <span className="text-[13px] text-muted-foreground truncate">{project.summary}</span>
+                  </span>
+                  <MaturityBadge label={project.maturity} />
+                </li>
+              ))}
+            </ul>
           </div>
           <p className="mt-8">
             <Link href="/projects" className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4">
