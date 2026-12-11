@@ -7,6 +7,13 @@ import type { ExtraProduct } from "@/content/products-extra";
 function ModuleVisual({ product }: { product: ExtraProduct }) {
   return (
     <figure className="w-full">
+      <img
+        src={`/images/products/${product.slug}.svg`}
+        alt={`Sample ${product.sandbox.name} screen on sample data`}
+        width={1200}
+        height={760}
+        className="w-full aspect-[16/10] object-cover rounded-2xl border border-border shadow-sm mb-5"
+      />
       <div className="bg-white/85 border border-border rounded-2xl p-5 sm:p-7 shadow-sm">
         <div className="flex items-center justify-between gap-4 mb-5">
           <span className="text-[11px] font-mono font-medium tracking-[0.12em] uppercase text-primary bg-primary/[0.08] border border-primary/20 px-2.5 py-1 rounded-full">
@@ -44,7 +51,7 @@ function ModuleVisual({ product }: { product: ExtraProduct }) {
         </Link>
       </div>
       <figcaption className="text-[13px] text-muted-foreground mt-3 max-w-2xl">
-        The modules at a glance. The sandbox shows each one working on sample data.
+        Sample screen. The sandbox shows each module working on sample data.
       </figcaption>
     </figure>
   );

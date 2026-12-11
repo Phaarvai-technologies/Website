@@ -14,30 +14,30 @@ export const credibility = {
     label: "Credibility",
     title: "Built on experience",
     intro:
-      "Phaarvai is a young company. The judgement behind it is not new. Our founder, Praveen Ashok Kumar, brings 14+ years in technology and programme delivery, a master's degree from New York University, PMP certification, and co-authored peer-reviewed research. The experience that carries into Phaarvai is a way of working:",
+      "Founder Praveen Ashok Kumar brings 14+ years in technology and programme delivery, a master's from New York University, PMP certification and co-authored peer-reviewed research. What carries into Phaarvai:",
     areas: [
       {
         title: "Requirements and delivery planning",
         description:
-          "Defining what a system must do, in what order, with acceptance criteria set before the building starts, and a plan the whole team can see.",
+          "What a system must do, in what order, agreed before building starts.",
       },
       {
         title: "Partner and stakeholder coordination",
         description:
-          "Aligning multiple organisations, funders and delivery teams around one plan, one set of measures, and one line of truth.",
+          "Many organisations, one plan, one set of measures.",
       },
       {
         title: "Data quality and evaluation",
         description:
-          "Defining the measures before the build, checking the quality of the data underneath them, and evaluating honestly whether a system works in operation.",
+          "Measures defined first, data checked underneath, results judged honestly.",
       },
       {
         title: "Readiness for operational use",
         description:
-          "Taking systems from prototype to something operators can rely on, and knowing what that transition demands of the technology and the team.",
+          "Prototype to something operators can rely on, every day.",
       },
     ],
-    note: "How we scope, build, evaluate and run systems that have to work in the real world: that discipline is what this experience built, and it runs through everything Phaarvai ships.",
+    note: "That discipline runs through everything Phaarvai ships.",
   },
   partners: {
     label: "Partners & supporters",

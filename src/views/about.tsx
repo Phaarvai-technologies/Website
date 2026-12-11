@@ -35,7 +35,7 @@ export default function About() {
         <PageHeader label={header.label} title={header.mission} description={header.intro} />
 
         {/* Vision and mission */}
-        <section aria-label="Vision and mission" className="mb-16 md:mb-20">
+        <section aria-label="Vision and mission" className="mb-12 md:mb-14">
           <SectionLabel>{visionMission.label}</SectionLabel>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-7">
             {[visionMission.vision, visionMission.mission].map((item) => (
@@ -51,7 +51,7 @@ export default function About() {
         </section>
 
         {/* Who we are */}
-        <section aria-label="Who we are" className="mb-16 md:mb-20 max-w-3xl">
+        <section aria-label="Who we are" className="mb-12 md:mb-14 max-w-3xl">
           <SectionLabel>{whoWeAre.label}</SectionLabel>
           <h2 className="heading-section mb-6">{whoWeAre.title}</h2>
           {whoWeAre.paragraphs.map((paragraph) => (
@@ -62,7 +62,7 @@ export default function About() {
         </section>
 
         {/* The problem */}
-        <section aria-label="Why we exist" className="mb-16 md:mb-20 max-w-3xl">
+        <section aria-label="Why we exist" className="mb-12 md:mb-14 max-w-3xl">
           <SectionLabel>{problem.label}</SectionLabel>
           <h2 className="heading-section mb-6">{problem.title}</h2>
           {problem.paragraphs.map((paragraph) => (
@@ -73,7 +73,7 @@ export default function About() {
         </section>
 
         {/* What we build */}
-        <section aria-label="What we build" className="mb-16 md:mb-20">
+        <section aria-label="What we build" className="mb-12 md:mb-14">
           <div className="max-w-3xl mb-10">
             <SectionLabel>{build.label}</SectionLabel>
             <h2 className="heading-section mb-4">{build.title}</h2>
@@ -108,7 +108,7 @@ export default function About() {
         </section>
 
         {/* Capabilities and domains */}
-        <section aria-label="Capabilities and domains" className="mb-16 md:mb-20">
+        <section aria-label="Capabilities and domains" className="mb-12 md:mb-14">
           <div className="max-w-3xl mb-10">
             <SectionLabel>{capabilities.label}</SectionLabel>
             <h2 className="heading-section mb-4">{capabilities.title}</h2>
@@ -125,7 +125,7 @@ export default function About() {
         </section>
 
         {/* Our approach: verified, not self-declared */}
-        <section aria-label="Our approach" className="mb-16 md:mb-20">
+        <section aria-label="Our approach" className="mb-12 md:mb-14">
           <div className="max-w-3xl mb-10">
             <SectionLabel>{approach.label}</SectionLabel>
             <h2 className="heading-section mb-4">{approach.title}</h2>
@@ -151,7 +151,7 @@ export default function About() {
         </section>
 
         {/* Values */}
-        <section aria-label="Our values" className="mb-16 md:mb-20">
+        <section aria-label="Our values" className="mb-12 md:mb-14">
           <SectionLabel>{values.label}</SectionLabel>
           <h2 className="heading-section mb-8">{values.title}</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -165,7 +165,7 @@ export default function About() {
         </section>
 
         {/* Team preview */}
-        <section aria-label="Our team" className="mb-16 md:mb-20">
+        <section aria-label="Our team" className="mb-12 md:mb-14">
           <div className="max-w-3xl mb-8">
             <SectionLabel>{team.label}</SectionLabel>
             <h2 className="heading-section mb-4">{team.title}</h2>
@@ -175,13 +175,13 @@ export default function About() {
             {teamContent.members.map((member) => (
               <li key={member.id}>
                 <Link href="/team" className="group block">
-                  <span className="block overflow-hidden rounded-xl border border-border bg-muted h-36 sm:h-40 mb-3">
+                  <span className="block overflow-hidden rounded-xl border border-border bg-muted/60 aspect-[3/4] mb-3">
                     {member.photo ? (
                       <img
                         src={member.photo}
                         alt={member.name}
                         loading="lazy"
-                        className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
+                        className="w-full h-full object-contain"
                       />
                     ) : (
                       <span className="flex h-full items-center justify-center text-3xl font-bold text-primary/40">
@@ -209,13 +209,13 @@ export default function About() {
         </section>
 
         {/* Founder and team credibility: built on experience */}
-        <section aria-label="Built on experience" className="mb-16 md:mb-20">
+        <section aria-label="Built on experience" className="mb-12 md:mb-14">
           <div className="max-w-2xl mb-10">
             <SectionLabel>{experience.label}</SectionLabel>
             <h2 className="heading-section mb-4">{experience.title}</h2>
             <p className="text-lead">{experience.intro}</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-9 mb-9">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 mb-6">
             {experience.areas.map((area) => (
               <article key={area.title} className="border-t-2 border-primary/60 pt-5">
                 <h3 className="text-base font-bold text-foreground mb-1.5">{area.title}</h3>
@@ -227,7 +227,7 @@ export default function About() {
         </section>
 
         {/* Where we are: honest stage, pilot ground as plan */}
-        <section aria-label="Where we are" className="mb-16 md:mb-20 max-w-3xl">
+        <section aria-label="Where we are" className="mb-12 md:mb-14 max-w-3xl">
           <SectionLabel>{whereWeAre.label}</SectionLabel>
           <h2 className="heading-section mb-6">{whereWeAre.title}</h2>
           {whereWeAre.paragraphs.map((paragraph) => (
@@ -238,7 +238,7 @@ export default function About() {
         </section>
 
         {/* Governance and identity */}
-        <section aria-label="Governance and identity" className="mb-16 md:mb-20">
+        <section aria-label="Governance and identity" className="mb-12 md:mb-14">
           <SectionLabel>{governance.label}</SectionLabel>
           <h2 className="heading-section mb-8">{governance.title}</h2>
           <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-7 max-w-4xl">
@@ -254,7 +254,7 @@ export default function About() {
         </section>
 
         {/* Partners and supporters: last, no CTA in this strip */}
-        <section aria-label="Partners and supporters" className="mb-16 md:mb-20">
+        <section aria-label="Partners and supporters" className="mb-12 md:mb-14">
           <div className="border-t border-border pt-10 max-w-3xl">
             <SectionLabel>{partners.label}</SectionLabel>
             <h2 className="heading-section mb-4">{partners.title}</h2>

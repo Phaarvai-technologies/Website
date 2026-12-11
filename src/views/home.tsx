@@ -152,7 +152,7 @@ export default function Home() {
                     src={member.photo}
                     alt=""
                     loading="lazy"
-                    className="h-11 w-11 rounded-full border-2 border-white object-cover object-top bg-muted"
+                    className="h-11 w-11 rounded-full border-2 border-white object-cover object-[center_20%] bg-muted"
                   />
                 ) : null
               )}
@@ -236,6 +236,14 @@ export default function Home() {
           </div>
 
           <article className="bg-card border-2 border-primary/50 rounded-xl card-pad mb-6">
+            <img
+              src={leadProject.image}
+              alt={leadProject.imageAlt}
+              loading="lazy"
+              width={1200}
+              height={760}
+              className="w-full aspect-[16/7] object-cover object-[center_20%] rounded-lg border border-border mb-6"
+            />
             <div className="grid grid-cols-1 lg:grid-cols-[1.4fr_1fr] gap-6 items-start">
               <div>
                 <MaturityBadge label={leadProject.maturity} />
@@ -262,6 +270,14 @@ export default function Home() {
                 id={project.id === "viveka" ? "viveka" : undefined}
                 className="bg-card border border-border rounded-xl card-pad-sm card-hover scroll-mt-28"
               >
+                <img
+                  src={project.image}
+                  alt={project.imageAlt}
+                  loading="lazy"
+                  width={1200}
+                  height={760}
+                  className="w-full aspect-[16/10] object-cover rounded-lg border border-border mb-4"
+                />
                 <MaturityBadge label={project.maturity} />
                 <h3 className="text-lg font-bold text-foreground mt-3.5 mb-1.5">{project.name}</h3>
                 <p className="font-medium text-foreground mb-2">{project.summary}</p>
