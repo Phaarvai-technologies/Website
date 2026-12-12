@@ -43,9 +43,9 @@ export const programmesContent = {
       "The pilot runs in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside. Our current target is the first 10 manufacturers onboarded and verified by 15 December 2026, each with a complete capability record they have agreed to share. From that base the programme grows cluster by cluster across Tamil Nadu.",
     points: [
       {
-        title: "Factories mapped and verified",
+        title: "Records checked, shops confirm",
         description:
-          "Every participating factory is walked through on the ground: machines identified, nameplates read, capability checked in person by our team before anything is published.",
+          "Participating shops choose what to share about their equipment and what they can make. We check the evidence available for each record, using nameplate or other evidence where available to identify a machine, and ask the shop to confirm what it can do. If something is not confirmed, it is not presented as verified. Factory owners approve what is shared.",
       },
       {
         title: "Records kept current, in Tamil first",
@@ -53,34 +53,33 @@ export const programmesContent = {
           "Factory teams capture and update their record by phone, in Tamil or English, with Viveka as the voice and language layer. A record that goes stale is marked as in check.",
       },
       {
-        title: "Matching switched on",
+        title: "Introductions checked first",
         description:
-          "Buyer requirements are matched to verified spare capacity across the cluster, including work split across nearby units where that is how it gets done.",
+          "When a buyer has a specific job, we check whether a shop can review the request and is available for it before making an introduction. An introduction, a quote and an order are three different things, and we keep them distinct.",
       },
       {
         title: "Privacy held throughout",
         description:
-          "Only verified capability and availability are published, each factory agreeing what is recorded and shared. No personal data, no production data, no proprietary designs.",
+          "Only checked capability is shared, each factory agreeing and approving what is recorded and shared. No personal data, no production data, no proprietary designs.",
       },
     ],
   },
   measures: {
     label: "How we will measure it",
-    title: "Numbers a funder can check",
+    title: "Pilot measures a funder can check",
     intro:
-      "We report the pilot on measurable economic outcomes that come from the work itself, not from estimates: livelihoods supported through orders won, MSME competitiveness improved, and owner time returned. Each measure can be traced to a factory record, an enquiry or a contract.",
+      "These are pilot measures, not results. They show whether checked records help buyers and shops find each other, and where the matching goes wrong. An introduction, a quote and an order are kept distinct throughout.",
     items: [
-      { title: "Factories verified", description: "Complete, checked capability records published with each factory's agreement." },
-      { title: "Buyer enquiries matched", description: "Requirements matched to verified spare capacity in the cluster." },
-      { title: "Contracts resulting", description: "Work placed with participating factories through a match." },
-      { title: "Owner time saved", description: "Hours factory owners no longer spend proving capability buyer by buyer." },
+      { title: "Complete records checked", description: "Complete records checked and approved by the shop for sharing." },
+      { title: "Time to a shop that can quote", description: "Time to find a shop that confirms it can review and quote a specific request." },
+      { title: "Matches that were wrong", description: "Requests where the initial match turned out to be wrong, and why." },
     ],
   },
   whyUs: {
     label: "Why Phaarvai",
     title: "Delivery discipline, applied to factories",
     intro:
-      "Phaarvai is a young company with an experienced team behind it: 50+ years of combined experience, a $40M+ programme portfolio our team members have led, and building analytics delivered across roughly 100 facilities. We are a DPIIT recognised startup (DIPP288684), a member of NVIDIA Inception, and supported through AWS Activate. That discipline, requirements agreed first, data checked underneath, measures defined before building, is what we are bringing to factory capability.",
+      "Phaarvai is a young company with an experienced team behind it, bringing experience in programme delivery, data platforms, and building analytics: a $40M+ programme portfolio our team members have led, and building analytics delivered across roughly 100 facilities. We are a DPIIT recognised startup (DIPP288684), a member of NVIDIA Inception, and supported through AWS Activate. That discipline, requirements agreed first, data checked underneath, measures defined before building, is what we are bringing to factory capability.",
   },
   scope: {
     label: "What funding covers",
@@ -98,12 +97,12 @@ export const programmesContent = {
   ask: {
     label: "The ask",
     title: "Fund the Tamil Nadu pilot",
-    body: "We are opening conversations with funders and partners who want to back the pilot scope: verified factory capacity across Tamil Nadu, starting in Coimbatore and Tiruppur, measured on factories verified, enquiries matched and contracts resulting. Tell us the shape of support you can offer and we will bring a scoped plan with costs against it.",
+    body: "We are opening conversations with funders and partners who want to back the pilot scope: verified factory capacity across Tamil Nadu, starting in Coimbatore and Tiruppur, measured on complete records checked and approved for sharing, time to find a shop that confirms it can quote, and matches that turned out wrong. Tell us the shape of support you can offer and we will bring a scoped plan with costs against it.",
     contact: {
       name: "Praveen Ashok",
       role: "Founder and Technical Director",
       email: "praveen@phaarvai.com",
     },
-    secondary: { label: "Put your factory on the map", href: "/contact" },
+    secondary: { label: "Join the manufacturer pilot", href: "/contact" },
   },
 };

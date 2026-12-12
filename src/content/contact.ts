@@ -18,9 +18,9 @@ export const contactContent = {
     "We could not complete your submission. Please try again or email partnerships@phaarvai.com directly.",
 
   interestAreas: [
-    { id: "xfactory-pilot", label: "XFactory pilot: put my factory on the map" },
+    { id: "xfactory-pilot", label: "Join the manufacturer pilot" },
     { id: "fund-pilot", label: "Fund the Tamil Nadu pilot" },
-    { id: "buy-capacity", label: "Buy verified factory capacity" },
+    { id: "buy-capacity", label: "Tell us what you need made" },
     { id: "ai-systems", label: "AI Systems & Applications" },
     { id: "data-infrastructure", label: "Data & Operational Platforms" },
     { id: "infrastructure-modernization", label: "Infrastructure Modernization" },

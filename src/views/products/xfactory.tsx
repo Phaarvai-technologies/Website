@@ -11,7 +11,7 @@ function SectionLabel({ children }: { children: string }) {
 }
 
 export default function XFactoryProduct() {
-  const { hero, problem, howItWorks, verification, verificationScope, whoItIsFor, pilot, faq, finalCta } =
+  const { hero, problem, howItWorks, verification, verificationScope, whoItIsFor, invite, pilot, faq, finalCta } =
     xfactoryContent;
 
   return (
@@ -46,14 +46,9 @@ export default function XFactoryProduct() {
                 <CheckCircle2 size={18} className="text-primary shrink-0 mt-0.5" aria-hidden />
                 <span>{hero.note}</span>
               </p>
-              <p>
-                <Link
-                  href={hero.appLink.href}
-                  className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline"
-                >
-                  {hero.appLink.label}
-                  <ArrowRight size={15} aria-hidden />
-                </Link>
+              <p className="text-[15px] text-muted-foreground">
+                The app is where manufacturers build their record and buyers place
+                requests. Use the big button above to open it.
               </p>
             </div>
 
@@ -248,6 +243,39 @@ export default function XFactoryProduct() {
                 </ul>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Invite: join the pilot, on this page */} 
+      <section className="section-y border-y border-border" aria-label="Join the XFactory pilot">
+        <div className="container mx-auto px-6 md:px-12">
+          <div className="section-header max-w-3xl">
+            <SectionLabel>{invite.label}</SectionLabel>
+            <h2 className="heading-section mb-4">{invite.title}</h2>
+            <p className="text-lead">{invite.intro}</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            {invite.paths.map((path) => (
+              <article key={path.title} className="bg-card border border-border rounded-xl p-6 md:p-8">
+                <h3 className="text-xl font-bold text-foreground mb-3">{path.title}</h3>
+                <p className="text-muted-foreground mb-6">{path.description}</p>
+                <Link href={path.link.href}>
+                  <Button size="lg" className="h-12 px-8 font-semibold gap-2">
+                    {path.link.label}
+                    <ArrowRight size={16} aria-hidden />
+                  </Button>
+                </Link>
+              </article>
+            ))}
+          </div>
+          <div className="text-center">
+            <Link href={invite.appCta.href}>
+              <Button size="lg" className="h-14 px-10 text-lg font-bold gap-2">
+                {invite.appCta.label}
+                <ArrowRight size={20} aria-hidden />
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
