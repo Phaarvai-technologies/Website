@@ -24,7 +24,7 @@ export const xploreitContent = {
       {
         title: "Surveys do not scale",
         description:
-          "Sending engineers to catalogue every machine in every unit of a cluster is slow and costly, and the record is stale the moment the floor changes.",
+          "Sending engineers to catalogue machines unit by unit is slow and costly, and the record is stale the moment the floor changes.",
       },
       {
         title: "Self-declared data does not convince",

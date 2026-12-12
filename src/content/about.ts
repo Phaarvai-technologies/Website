@@ -28,7 +28,7 @@ export const aboutContent = {
     title: "Applied AI, built for deployment",
     paragraphs: [
       "We design and build AI systems, data platforms and operational technology where the work is physical: the factory floor, the plant room, the service counter.",
-      "Our roots are systems engineering and programme delivery, with 50+ years of combined team experience. That discipline now goes into products of our own.",
+      "Our roots are systems engineering and programme delivery. Our team brings experience in programme delivery, data platforms, and building analytics, and that discipline now goes into products of our own.",
     ],
   },
 

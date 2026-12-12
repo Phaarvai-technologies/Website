@@ -13,8 +13,8 @@ export const xfactoryContent = {
     headline: "Factory capacity, verified and matched",
     subheadline:
       "XFactory maps what factories can actually make, checks it on the ground, and matches new work to spare machine capacity that is invisible today.",
-    ctaPrimary: { label: "Start a pilot conversation", href: "/contact" },
-    ctaSecondary: { label: "See how verification works", href: "#verification" },
+    ctaPrimary: { label: "Open the XFactory app", href: "/projects/xfactory" },
+    ctaSecondary: { label: "Join the manufacturer pilot", href: "/contact" },
     appLink: { label: "Open the XFactory app", href: "/projects/xfactory" },
     note: "Every capability we publish is checked by our team first. Nothing is self-declared.",
     graphCaption:
@@ -47,22 +47,22 @@ export const xfactoryContent = {
     label: "The product",
     title: "XFactory: the verified capability record",
     intro:
-      "XFactory builds a verified record of every machine in a factory: what it is, what it can make, and when it has spare capacity. Buyers search the record, not a directory of claims.",
+      "XFactory builds a checked record of what a participating shop can make: machines identified from nameplate or other evidence where available, capability confirmed by the shop, and availability checked for each specific request. Buyers search the record, not a directory of claims.",
     points: [
       {
         title: "Mapped",
         description:
-          "Every machine in a participating factory is recorded, with the work it can actually do, gathered on a guided walkthrough of the shop floor.",
+          "A participating shop chooses what to share about its equipment and what it can make, gathered on a guided walkthrough of the shop floor. Factory owners approve what is shared.",
       },
       {
         title: "Verified",
         description:
-          "Computer vision reads machines and nameplates from the walkthrough, and our team checks the record against the footage and with the factory before anything is published.",
+          "Computer vision reads machines and nameplates from the walkthrough where available, and our team checks the evidence for each record and asks the shop to confirm what it can do. If something is not confirmed, it is not presented as verified.",
       },
       {
         title: "Matched",
         description:
-          "A new requirement is matched against verified capability and availability, including work split across nearby units in the same estate or cluster.",
+          "When a buyer has a specific job, we check whether a shop can review the request and is available for it before making an introduction.",
       },
       {
         title: "Dated and reconfirmed",
@@ -134,7 +134,7 @@ export const xfactoryContent = {
           "You design products, run a brand, or place work with factories, and you cannot see who nearby can take it. XFactory lets you search verified capability and real availability across an estate or cluster, and match a requirement to the factories that can fulfil it, including work split across nearby units.",
         points: [
           "Search a verified record, not self-declared listings",
-          "See spare capacity as it stands now, not last year's brochure",
+          "Availability checked for your specific request, not last year's brochure",
           "Match whole jobs, or split them across nearby units",
         ],
       },
@@ -144,12 +144,12 @@ export const xfactoryContent = {
     label: "Work with us",
     title: "Pilots: one estate, one cluster, done properly",
     intro:
-      "A pilot runs in one industrial estate or cluster, done properly: every participating factory mapped and verified, capability records published, and live matching switched on for the requirements that come in.",
+      "A pilot runs in one industrial estate or cluster, done properly: participating shops choose what to share, records are checked and approved for sharing, and buyer requests are checked against shops that confirm they can review them.",
     points: [
       {
         title: "What a pilot covers",
         description:
-          "One industrial estate or cluster. We map and verify the machines of participating factories, publish their agreed capability records, and run live matching for requirements that come in during the pilot.",
+          "One industrial estate or cluster. We document what participating shops can make, check the evidence available, publish only the records each shop approves, and check availability per request before introductions.",
       },
       {
         title: "What we need from you",
@@ -159,7 +159,7 @@ export const xfactoryContent = {
       {
         title: "What you get",
         description:
-          "A verified capability record for every participating factory, a view of the estate's combined capacity, and matched introductions where verified capability fits a requirement.",
+          "A checked capability record for each participating shop, a view of the estate's combined capacity, and introductions where a shop confirms it can review the request and is available.",
       },
       {
         title: "How a pilot proves itself",
@@ -186,12 +186,12 @@ export const xfactoryContent = {
       {
         question: "What information about a factory becomes public?",
         answer:
-          "Verified capability and availability only: machine types, the work they can take, and spare capacity. Personal data, production data, customer details and proprietary designs are never published.",
+          "Checked capability only, as approved by the factory: machine types and the work they can take. Availability is checked per specific request. Personal data, production data, customer details and proprietary designs are never published.",
       },
       {
         question: "How does matching work?",
         answer:
-          "A requirement is compared with the verified capability graph for an estate or cluster. Where one factory cannot cover the whole job, the match can be split across nearby units. Every match is against verified records, not listings.",
+          "A requirement is compared with checked capability records. We then check whether a shop can review the request and is available for it before making an introduction. An introduction, a quote and an order are kept distinct.",
       },
       {
         question: "What is Viveka?",
@@ -210,11 +210,32 @@ export const xfactoryContent = {
       },
     ],
   },
+  invite: {
+    label: "Join the pilot",
+    title: "Manufacturers: join the pilot. Buyers: tell us what you need made.",
+    intro:
+      "XFactory is in pilot stage in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside. Joining is opt-in. There is no separate invitation page to find: start here, or open the app.",
+    paths: [
+      {
+        title: "Join the manufacturer pilot",
+        description:
+          "You choose what to share about your equipment and what your shop can make. We check the evidence available for your record, you confirm what you can do, and you approve what is published. Nothing goes live without your agreement, and you can ask for changes or removal.",
+        link: { label: "Join the manufacturer pilot", href: "/contact" },
+      },
+      {
+        title: "Tell us what you need made",
+        description:
+          "Share the job you need done. We check whether a shop can review your request and is available for it before making an introduction. An introduction, a quote and an order are kept distinct.",
+        link: { label: "Tell us what you need made", href: "/contact" },
+      },
+    ],
+    appCta: { label: "Open the XFactory app", href: "/projects/xfactory" },
+  },
   finalCta: {
     title: "Have capacity to offer, or work to place?",
     description:
       "If you run a factory with machines standing idle, or you place work with factories and cannot see who can take it, we should talk.",
-    primary: { label: "Start a pilot conversation", href: "/contact" },
-    secondary: { label: "About Phaarvai", href: "/about" },
+    primary: { label: "Open the XFactory app", href: "/projects/xfactory" },
+    secondary: { label: "Join the manufacturer pilot", href: "/contact" },
   },
 };

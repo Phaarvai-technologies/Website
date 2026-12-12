@@ -33,7 +33,7 @@ export const portfolio: PortfolioEntry[] = [
     maturity: "Lead product",
     summary: "Verified factory capability mapping and spare capacity matching.",
     description:
-      "Our lead product. XFactory maps every machine in a factory, verifies what it can do on the ground, and matches new requirements to verified spare capacity across an estate or cluster.",
+      "Our lead product, in pilot stage. XFactory helps manufacturers document what their shops can make and helps buyers find shops that can review a specific request.",
     href: "/products/xfactory",
     linkLabel: "Explore XFactory",
   },

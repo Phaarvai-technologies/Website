@@ -21,7 +21,7 @@ export const homeContent = {
       "We map what small factories can actually make, verify it on the ground, and match spare capacity to buyers who need it, in the languages people work in. The same approach runs through our work on energy, infrastructure and documents people cannot read.",
     ctaPrimary: { label: "Explore XFactory", href: "/products/xfactory" },
     ctaSecondary: { label: "Fund the Tamil Nadu pilot", href: "/programmes" },
-    note: "XFactory is at pilot stage in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside.",
+    note: "XFactory is in pilot stage in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside. Manufacturers join by choice and approve what is shared.",
   },
   verifiedStrip: {
     title: "Verified, not self-declared",
@@ -33,8 +33,8 @@ export const homeContent = {
     items: [
       {
         title: "Factory owners",
-        body: "Put your factory on the map: a verified record of what your machines can do, shared only as you agree, so buyers can find your spare capacity.",
-        link: { label: "Put your factory on the map", href: "/contact" },
+        body: "Join the opt-in pilot: a checked record of what your shop can make, shared only as you agree and approve, so buyers can find you for a specific job.",
+        link: { label: "Join the manufacturer pilot", href: "/contact" },
       },
       {
         title: "Funders and partners",
@@ -43,8 +43,8 @@ export const homeContent = {
       },
       {
         title: "Buyers",
-        body: "Qualify a supplier on a checked capability record rather than a self-declared listing, and match requirements to verified spare capacity.",
-        link: { label: "See how XFactory works", href: "/products/xfactory" },
+        body: "Tell us what you need made. We check whether a shop can review your request and is available for it before making an introduction.",
+        link: { label: "Tell us what you need made", href: "/contact" },
       },
     ],
   },
@@ -70,9 +70,8 @@ export const homeContent = {
     label: "The experience behind Phaarvai",
     title: "Experience that shows up in the work",
     intro:
-      "Phaarvai is a young company with an experienced team behind it. Between our engineers, architects and leadership, we bring 50+ years of combined experience delivering technology programmes: defining requirements, coordinating partners, checking data quality, and getting systems ready for operational use. That discipline shapes how we scope, build and support everything we ship.",
+      "Phaarvai is a young company with an experienced team behind it. Our team brings experience in programme delivery, data platforms, and building analytics: defining requirements, coordinating partners, checking data quality, and getting systems ready for operational use. That discipline shapes how we scope, build and support everything we ship.",
     stats: [
-      { value: "50+", label: "Years of combined experience across the team" },
       { value: "$40M+", label: "Programme portfolio our team members have led" },
       { value: "~100", label: "Facilities running building analytics our team has delivered" },
     ],
@@ -267,6 +266,6 @@ export const homeContent = {
     description:
       "Support the pilot that verifies spare factory capacity in Tamil Nadu and opens small manufacturers to buyers, or put your own factory on the map and be found by buyers who need what your machines can do.",
     primary: { label: "Fund the Tamil Nadu pilot", href: "/programmes" },
-    secondary: { label: "Put your factory on the map", href: "/contact" },
+    secondary: { label: "Join the manufacturer pilot", href: "/contact" },
   },
 };
