@@ -131,13 +131,13 @@ export const portfolio: PortfolioEntry[] = [
   {
     id: "xenergy",
     image: "/images/products/xenergy.svg",
-    imageAlt: "Sample XEnergy screen showing foundry energy use ranked from bill evidence",
+    imageAlt: "Sample XEnergy screen showing collective power planning for a zone",
     name: "XEnergy",
-    maturity: "In validation",
-    summary: "Energy intelligence for foundries, being tested before any build.",
+    maturity: "Live build",
+    summary: "Collective power planning for SEZs, campuses and industrial estates.",
     description:
-      "A concept in validation: whether foundries will share energy bill evidence, and what intelligence on top of the verified machine registry would actually help them. No product claims yet, and no build until the evidence says it earns one.",
-    href: "/projects",
-    linkLabel: "See the project list",
+      "Shared peak management, demand shifting by agreement, solar and storage coordination, outage playbooks and an evidence ledger across independent occupants.",
+    href: "/products/xenergy",
+    linkLabel: "Explore XEnergy",
   },
 ];

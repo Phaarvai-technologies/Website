@@ -44,7 +44,7 @@ export const aboutContent = {
   build: {
     label: "What we build",
     title: "Products, not listings",
-    intro: "Three products carry the work today, with earlier projects behind them.",
+    intro: "Three products lead today, with the full catalogue in one place.",
     items: [
       {
         title: "XFactory",
@@ -61,16 +61,16 @@ export const aboutContent = {
         linkLabel: "Explore Viveka",
       },
       {
-        title: "VYUHA",
+        title: "XEnergy",
         description:
-          "Concept operations layer for tactical private 5G: planning, commissioning, one operating picture, proof log.",
-        href: "/products/vyuha",
-        linkLabel: "Explore VYUHA",
+          "Collective power planning for SEZs, campuses and industrial estates, with agreement and evidence across occupants.",
+        href: "/products/xenergy",
+        linkLabel: "Explore XEnergy",
       },
     ],
     portfolio:
-      "Also on the site, each at its honest stage: XPloreit, XEnergy, AIMan Knowledge Commons, AI Energy Demand Analytics, Government Services AI and the Resilience Resource Optimizer, most with a sample-data sandbox.",
-    portfolioLink: { label: "See all products and projects", href: "/projects" },
+      "Also in the catalogue, each labelled by stage: XPloreit, VYUHA, AIMan Knowledge Commons, AI Energy Demand Analytics, Government Services AI and the Resilience Resource Optimizer.",
+    portfolioLink: { label: "Explore all products", href: "/products" },
   },
 
   capabilities: {
@@ -106,7 +106,7 @@ export const aboutContent = {
       { title: "Verified, not self-declared", description: "Small and verified beats large and claimed." },
       { title: "Privacy by design", description: "People agree what is recorded and shared, first." },
       { title: "Built with its users", description: "If it fails on a shop floor, it does not ship." },
-      { title: "Honest stages", description: "Every project carries its real stage, plainly." },
+      { title: "Honest stages", description: "Every product carries its real stage, plainly." },
     ],
   },
 
