@@ -7,19 +7,17 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 
 const links = [
+  { href: "/", label: "Home" },
   { href: "/capabilities", label: "What we do" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
   { href: "/team", label: "Team" },
 ];
 const productLinks = [
-  { href: "/products", label: "All products", note: "One catalogue, organised by product family" },
-  { href: "/products/xfactory", label: "XFactory", note: "Verified factory capability and spare capacity matching" },
   { href: "/products/xenergy", label: "XEnergy", note: "Collective power planning for SEZs and campuses" },
+  { href: "/products/xfactory", label: "XFactory", note: "Verified factory capability and spare capacity matching" },
   { href: "/products/viveka", label: "Viveka", note: "Voice-first document explainer, in your language" },
-  { href: "/products/xploreit", label: "XPloreit", note: "Walkthrough capture and machine identification" },
-  { href: "/products/vyuha", label: "VYUHA", note: "Tactical private 5G operations layer" },
-  { href: "/products#verified-capacity", label: "Verified Capacity, Tamil Nadu", note: "Fund or join the manufacturer pilot" },
+  { href: "/products", label: "Explore more products", note: "One catalogue, organised by product family" },
 ];
 
 export function Navbar() {
