@@ -27,8 +27,8 @@ function MaturityBadge({ label }: { label: string }) {
 export default function Home() {
   const { hero, verifiedStrip, doors, proofBar, visionMission, trackRecord, capabilities, problem, work, howWeWork, techBand, finalCta } = homeContent;
   const [leadProject, ...restProjects] = portfolio;
-  const liveProjects = restProjects.filter((project) => project.id === "viveka");
-  const labProjects = restProjects.filter((project) => project.id !== "viveka");
+  const liveProjects = restProjects.filter((project) => ["viveka", "xenergy"].includes(project.id));
+  const labProjects = restProjects.filter((project) => !["viveka", "xenergy"].includes(project.id));
   const homeCapabilities = [capabilities.items[2], capabilities.items[4], capabilities.items[0]];
   const { partners } = credibility;
 
@@ -304,8 +304,7 @@ export default function Home() {
           <div className="mt-10 border-t border-border pt-7">
             <h3 className="text-base font-bold text-foreground mb-2">In the lab</h3>
             <p className="text-[15px] text-muted-foreground max-w-2xl mb-5">
-              Evidence we ship, at earlier stages: tooling, prototypes and one
-              concept, each labelled honestly and most with a sample-data sandbox.
+              Earlier-stage products, each labelled by stage, most with a sample-data sandbox.
             </p>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-3 max-w-4xl">
               {labProjects.map((project) => (
@@ -322,8 +321,8 @@ export default function Home() {
             </ul>
           </div>
           <p className="mt-8">
-            <Link href="/projects" className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4">
-              All products and projects, with demo sandboxes
+            <Link href="/products" className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4">
+              Explore all products
               <ArrowRight size={15} aria-hidden />
             </Link>
           </p>
@@ -380,10 +379,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Programmes and recognition: a bold badge band, each badge labelled precisely */}
-      <section className="py-16 md:py-20" aria-label="Programmes and recognition">
+      {/* Recognition and support: a bold badge band, each badge labelled precisely */}
+      <section className="py-16 md:py-20" aria-label="Recognition and support">
         <div className="container mx-auto px-6 md:px-12">
-          <SectionLabel>Programmes and recognition</SectionLabel>
+          <SectionLabel>Recognition and support</SectionLabel>
           <div className="flex flex-wrap items-stretch gap-4 mb-5">
             {partners.items.map((partner) => (
               <div

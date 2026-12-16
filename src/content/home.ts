@@ -16,12 +16,12 @@
 export const homeContent = {
   hero: {
     label: "Phaarvai · India · United States · AI for good",
-    headline: "AI for good, in the language of the people who run the real world",
+    headline: "AI for good, built for industry and communities",
     subheadline:
-      "We map what small factories can actually make, verify it on the ground, and match spare capacity to buyers who need it, in the languages people work in. The same approach runs through our work on energy, infrastructure and documents people cannot read.",
+      "Phaarvai builds practical AI products for manufacturing, energy and language access. XFactory makes verified factory capability discoverable, XEnergy helps campuses and industrial zones plan power together, and Viveka explains documents in the language people work in.",
     ctaPrimary: { label: "Explore products", href: "/products" },
     ctaSecondary: { label: "Talk to us", href: "/contact" },
-    note: "XFactory is in pilot stage in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside. Manufacturers join by choice and approve what is shared.",
+    note: "Start with XFactory, XEnergy or Viveka, or explore the full product catalogue.",
   },
   verifiedStrip: {
     title: "Verified, not self-declared",
@@ -29,7 +29,7 @@ export const homeContent = {
   },
   doors: {
     label: "Who we are for",
-    title: "Three doors, one organisation",
+    title: "Built for manufacturers, buyers and partners",
     items: [
       {
         title: "Factory owners",
@@ -38,8 +38,8 @@ export const homeContent = {
       },
       {
         title: "Funders and partners",
-        body: "Back a named programme for economic inclusion, with a place, a pilot and measures you can check: verified capacity across Tamil Nadu, starting in Coimbatore and Tiruppur.",
-        link: { label: "Fund the Tamil Nadu pilot", href: "/programmes" },
+        body: "Support verified capacity across Tamil Nadu, starting in Coimbatore and Tiruppur, with a pilot and measures you can check.",
+        link: { label: "See Verified Capacity", href: "/products#verified-capacity" },
       },
       {
         title: "Buyers",
@@ -49,8 +49,6 @@ export const homeContent = {
     ],
   },
   proofBar: [
-    { value: "$40M+", label: "Programme portfolio our team members have led" },
-    { value: "~100", label: "Facilities running building analytics our team has delivered" },
     { value: "DPIIT", label: "Recognised startup, Startup India, DIPP288684" },
     { value: "NVIDIA Inception", label: "Programme member" },
     { value: "AWS Activate", label: "Programme support, including cloud credits" },
@@ -130,9 +128,9 @@ export const homeContent = {
       "Large systems are designed for large organisations: big factories with IT teams, and citizens who read official English with ease. The people below are neither, and the systems pass them by.",
     points: [
       {
-        title: "Machines idle while work goes elsewhere",
+        title: "Capability buyers cannot discover",
         description:
-          "A small factory is set up for one product cycle. Between orders its machines stand still, even when they could take other work. The owner watches capacity sit idle while buyers place that work far away, or do not place it at all.",
+          "A small factory is set up for one product cycle, but its machines can often serve other sectors. That capability is invisible outside the gate, so buyers cannot find it or trust it.",
       },
       {
         title: "Buildings waste energy nobody measures",
@@ -262,10 +260,10 @@ export const homeContent = {
     ],
   },
   finalCta: {
-    title: "Two ways to start",
+    title: "Start with a product",
     description:
-      "Support the pilot that verifies spare factory capacity in Tamil Nadu and opens small manufacturers to buyers, or put your own factory on the map and be found by buyers who need what your machines can do.",
-    primary: { label: "Fund the Tamil Nadu pilot", href: "/programmes" },
+      "Explore the product catalogue, join the manufacturer pilot, or talk to us about collective power planning for your campus or industrial zone.",
+    primary: { label: "Explore products", href: "/products" },
     secondary: { label: "Join the manufacturer pilot", href: "/contact" },
   },
 };
