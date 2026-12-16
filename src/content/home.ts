@@ -16,11 +16,11 @@
 export const homeContent = {
   hero: {
     label: "Phaarvai · India · United States · AI for good",
-    headline: "AI for good, built for the real world",
+    headline: "AI for good, in the language of the people who run the real world",
     subheadline:
       "We map what small factories can actually make, verify it on the ground, and match spare capacity to buyers who need it, in the languages people work in. The same approach runs through our work on energy, infrastructure and documents people cannot read.",
-    ctaPrimary: { label: "Explore XFactory", href: "/products/xfactory" },
-    ctaSecondary: { label: "Fund the Tamil Nadu pilot", href: "/programmes" },
+    ctaPrimary: { label: "Explore products", href: "/products" },
+    ctaSecondary: { label: "Talk to us", href: "/contact" },
     note: "XFactory is in pilot stage in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside. Manufacturers join by choice and approve what is shared.",
   },
   verifiedStrip: {
