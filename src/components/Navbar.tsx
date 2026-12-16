@@ -18,6 +18,7 @@ const links = [
 
 const productLinks = [
   { href: "/products/xfactory", label: "XFactory", note: "Verified factory capability and spare capacity matching" },
+  { href: "/products/xenergy", label: "XEnergy", note: "Collective power planning for SEZs and campuses, live dashboard" },
   { href: "/products/viveka", label: "Viveka", note: "Voice-first document explainer, in your language" },
   { href: "/products/xploreit", label: "XPloreit", note: "Walkthrough capture and machine identification" },
   { href: "/products/vyuha", label: "VYUHA", note: "Tactical private 5G operations layer, concept stage" },
