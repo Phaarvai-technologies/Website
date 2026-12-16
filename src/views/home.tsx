@@ -25,7 +25,7 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, verifiedStrip, doors, proofBar, visionMission, trackRecord, capabilities, marquee, gallery, problem, work, howWeWork, techBand, finalCta } = homeContent;
+  const { hero, verifiedStrip, doors, proofBar, visionMission, trackRecord, capabilities, problem, work, howWeWork, techBand, finalCta } = homeContent;
   const [leadProject, ...restProjects] = portfolio;
   const liveProjects = restProjects.filter((project) => project.id === "viveka");
   const labProjects = restProjects.filter((project) => project.id !== "viveka");
@@ -101,24 +101,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Marquee proof strip: what the work covers, pauseable on hover */}
-      <div className="fx-marquee border-b border-border py-4 bg-white/60" aria-hidden>
-        <div className="fx-marquee-track">
-          {[0, 1].map((copy) => (
-            <div key={copy} className="flex shrink-0">
-              {marquee.map((item) => (
-                <span
-                  key={`${copy}-${item}`}
-                  className="inline-flex items-center gap-3 px-6 text-sm font-semibold tracking-wide text-muted-foreground whitespace-nowrap"
-                >
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary" />
-                  {item}
-                </span>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
 
       {/* Vision and mission, compact */}
       <section className="border-b border-border py-10 md:py-12" aria-label="Vision and mission">
@@ -241,38 +223,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* From the field: real photography, credited, in a mosaic */}
-      <section className="py-16 md:py-20 border-b border-border" aria-label="From the field">
-        <div className="container mx-auto px-6 md:px-12">
-          <div className="section-header max-w-2xl">
-            <SectionLabel>{gallery.label}</SectionLabel>
-            <h2 className="heading-section mb-4">{gallery.title}</h2>
-            <p className="text-lead">{gallery.intro}</p>
-          </div>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-            {gallery.items.map((item, idx) => (
-              <Reveal key={item.src} delay={idx * 70} className={item.span}>
-                <figure className="group relative overflow-hidden rounded-xl border border-border h-56 lg:h-64">
-                  <img
-                    src={item.src}
-                    alt={item.alt}
-                    loading="lazy"
-                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent p-5 pt-14">
-                    <figcaption className="text-white font-semibold text-[15px] leading-snug">
-                      {item.caption}
-                    </figcaption>
-                    <p className="text-white/70 text-xs mt-1">{item.credit}</p>
-                  </div>
-                </figure>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <FlowDivider color="#0E7C86" />
 
       {/* Our products: one section of the company, not the whole story */}
       <section id="products" className="section-y border-b border-border scroll-mt-20" aria-label="Our products">
