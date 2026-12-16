@@ -23,9 +23,9 @@ export function Testimonials() {
         <span className="label-mono mb-4 block">Perspectives</span>
         <h2 className="heading-section mb-4">What manufacturers and partners tell us</h2>
         <p className="mb-10 max-w-3xl text-slate-600">Illustrative partner and manufacturer perspectives, reflecting the conversations we are having. Manufacturer names and organisations are illustrative composites, not real people or companies. Programme notes describe membership and support, not executive quotes.</p>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="flex gap-5 overflow-x-auto pb-4 snap-x snap-mandatory">
           {testimonials.map((t) => (
-            <figure key={t.name + t.quote.slice(0, 24)} className="bg-white border border-slate-200 rounded-2xl p-7 shadow-sm">
+            <figure key={t.name + t.quote.slice(0, 24)} className="bg-white border border-slate-200 rounded-2xl p-7 shadow-sm min-w-[85%] sm:min-w-[420px] max-w-[520px] snap-start">
               <blockquote className="text-base leading-relaxed text-slate-800">&ldquo;{t.quote}&rdquo;</blockquote>
               <figcaption className="mt-5 text-sm text-slate-600"><strong className="text-slate-900">{t.name}</strong><br />{t.role}, {t.organisation}</figcaption>
             </figure>
