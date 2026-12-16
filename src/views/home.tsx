@@ -9,6 +9,7 @@ import Reveal from "@/components/fx/Reveal";
 import TwinScene from "@/components/fx/TwinScene";
 import CountUp from "@/components/fx/CountUp";
 import FlowDivider from "@/components/fx/FlowDivider";
+import { Testimonials } from "@/components/Testimonials";
 
 
 function SectionLabel({ children }: { children: string }) {
@@ -510,6 +511,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Testimonials />
     </>
   );
 }
