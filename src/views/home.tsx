@@ -30,11 +30,12 @@ export default function Home() {
     <>
       {/* Hero: company first, three featured products once. Specifics live on product pages. */}
       <section
-        className="hero-vivid relative overflow-hidden pt-[calc(var(--site-nav-height)+1.5rem)] pb-12 md:pb-16"
+        className="hero-vivid relative overflow-hidden pt-[calc(var(--site-nav-height)+1rem)] pb-10 md:pb-12"
         aria-label="Phaarvai: AI for good"
       >
         <div className="container mx-auto px-6 md:px-12">
-          <div className="max-w-3xl">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.02fr_0.98fr] gap-8 lg:gap-12 items-center">
+          <div>
             <span className="label-mono mb-3 block">{hero.label}</span>
             <h1 className="heading-hero text-4xl sm:text-5xl lg:text-6xl mb-4">{hero.headline}</h1>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-6 max-w-2xl">
@@ -54,7 +55,22 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-10" aria-label="Featured products">
+          <div className="relative" aria-label="Product preview">
+            <div className="bg-white/90 border border-border rounded-3xl p-3 shadow-lg">
+              <Link href={featured[0].href} className="block">
+                <img src={featured[0].image} alt={featured[0].imageAlt} width={1200} height={760} className="w-full aspect-[16/10] object-cover rounded-2xl border border-border" />
+              </Link>
+              <div className="grid grid-cols-2 gap-3 mt-3">
+                {featured.slice(1).map(p=>(
+                  <Link key={p.id} href={p.href} className="block group">
+                    <img src={p.image} alt={p.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/9] object-cover rounded-xl border border-border" />
+                    <span className="mt-1.5 flex items-center justify-between text-sm font-bold">{p.name}<ArrowRight size={14} aria-hidden /></span>
+                  </Link>))}
+              </div>
+            </div>
+          </div>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8" aria-label="Featured products">
             {featured.map(p=>(
               <article key={p.id} className="bg-white/90 border border-border rounded-2xl p-5 shadow-sm card-hover">
                 <img src={p.image} alt={p.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/8] object-cover rounded-xl border border-border mb-4" />
