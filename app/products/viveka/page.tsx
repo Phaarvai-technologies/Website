@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import VivekaProductPage from "@/views/products/viveka";
 
 export const metadata: Metadata = {
-  title: "Viveka — Documents explained, in your language | Phaarvai",
+  title: "Viveka — Documents explained, in your language",
   description:
     "Viveka explains documents out loud in plain English, Tamil and Hindi: what it says, what it asks of you, and what happens next.",
   alternates: {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ContactPage from "@/views/contact";
 
 export const metadata: Metadata = {
-  title: "Contact Phaarvai — AI Systems & Infrastructure",
+  title: "Contact — AI Systems & Infrastructure",
   description:
     "Connect with Phaarvai's engineering team about AI systems, digital infrastructure, and institutional technology deployments.",
   openGraph: {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import XFactoryProductPage from "@/views/products/xfactory";
 
 export const metadata: Metadata = {
-  title: "XFactory — Factory capacity, verified and matched | Phaarvai",
+  title: "XFactory — Factory capacity, verified and matched",
   description:
     "XFactory maps what factories can actually make, verifies it on the ground, and matches new work to spare machine capacity. Nothing is self-declared.",
   alternates: {

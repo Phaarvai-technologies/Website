@@ -3,7 +3,7 @@ import ExtraProductPage from "@/views/products/ExtraProduct";
 import { getExtraProduct } from "@/content/products-extra";
 
 export const metadata: Metadata = {
-  title: "AI Energy Demand Analytics | Phaarvai",
+  title: "AI Energy Demand Analytics",
   description: "Software that forecasts energy demand, ranks savings opportunities and flags faults from meter and bill data.",
   alternates: { canonical: "https://www.phaarvai.com/products/ai-energy-demand-analytics" },
   openGraph: {

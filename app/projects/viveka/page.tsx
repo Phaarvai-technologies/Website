@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import VivekaDemoPage from "@/views/products/viveka-demo";
 
 export const metadata: Metadata = {
-  title: "Viveka Sandbox | Phaarvai",
+  title: "Viveka Sandbox",
   description:
     "Try Viveka on sample documents: an electricity bill, a land record and a factory notice, explained in English, Tamil and Hindi.",
 };

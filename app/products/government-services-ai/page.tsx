@@ -3,7 +3,7 @@ import ExtraProductPage from "@/views/products/ExtraProduct";
 import { getExtraProduct } from "@/content/products-extra";
 
 export const metadata: Metadata = {
-  title: "Government Services AI | Phaarvai",
+  title: "Government Services AI",
   description: "Software for citizen services: plain-language intake, officer review with AI assistance, and visible request status.",
   alternates: { canonical: "https://www.phaarvai.com/products/government-services-ai" },
   openGraph: {

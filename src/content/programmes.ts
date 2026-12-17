@@ -8,12 +8,12 @@
  */
 export const programmesContent = {
   hero: {
-    label: "XFactory pilot · India",
+    label: "XFactory pilot",
     title: "Verified Capacity pilot",
     intro:
-      "Small factories across India hold machines that can do more than their current order book asks of them. Between orders that capacity sits idle, invisible outside the factory gate, while buyers who need it cannot find it or qualify it. This programme maps what factories can actually make, verifies it on the ground, and matches spare capacity to the work that needs it. Verified capability records are shared infrastructure for economic inclusion: no small manufacturer can build that trust layer alone, and every factory on it becomes easier to find, qualify and buy from.",
+      "Small factories hold machines that can do more than their current order book asks of them. Between orders that capacity sits idle, invisible outside the factory gate, while buyers who need it cannot find it or qualify it. This programme maps what factories can actually make, verifies it on the ground, and matches spare capacity to the work that needs it. Verified capability records are shared infrastructure for economic inclusion: no small manufacturer can build that trust layer alone, and every factory on it becomes easier to find, qualify and buy from.",
     committeeLine:
-      "Phaarvai is verifying the spare capacity of small manufacturers across India, so buyers can qualify a supplier on a checked record rather than a self-declared listing.",
+      "Phaarvai is verifying the spare capacity of small manufacturers, so buyers can qualify a supplier on a checked record rather than a self-declared listing.",
   },
   problem: {
     label: "The problem",
@@ -38,9 +38,9 @@ export const programmesContent = {
   },
   whatMoneyBuys: {
     label: "What funding buys",
-    title: "A pilot in one state, done properly",
+    title: "A pilot done properly, cluster by cluster",
     intro:
-      "We’re inviting small manufacturers across India to join the XFactory pilot, each with a complete capability record they have agreed to share. From that base the programme grows cluster by cluster.",
+      "We’re inviting small manufacturers to join the XFactory pilot, each with a complete capability record they have agreed to share. From that base the programme grows cluster by cluster.",
     points: [
       {
         title: "Records checked, shops confirm",
@@ -48,9 +48,9 @@ export const programmesContent = {
           "Participating shops choose what to share about their equipment and what they can make. We check the evidence available for each record, using nameplate or other evidence where available to identify a machine, and ask the shop to confirm what it can do. If something is not confirmed, it is not presented as verified. Factory owners approve what is shared.",
       },
       {
-        title: "Records kept current, in Tamil first",
+        title: "Records kept current, in their language first",
         description:
-          "Factory teams capture and update their record by phone, in Tamil or English, with Viveka as the voice and language layer. A record that goes stale is marked as in check.",
+          "Factory teams capture and update their record by phone, in the language they work in, with Viveka as the voice and language layer. A record that goes stale is marked as in check.",
       },
       {
         title: "Introductions checked first",

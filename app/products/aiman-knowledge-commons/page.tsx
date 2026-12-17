@@ -3,7 +3,7 @@ import ExtraProductPage from "@/views/products/ExtraProduct";
 import { getExtraProduct } from "@/content/products-extra";
 
 export const metadata: Metadata = {
-  title: "AIMan Knowledge Commons | Phaarvai",
+  title: "AIMan Knowledge Commons",
   description: "A knowledge commons where communities contribute and review practical know-how, and questions are answered with cited sources.",
   alternates: { canonical: "https://www.phaarvai.com/products/aiman-knowledge-commons" },
   openGraph: {

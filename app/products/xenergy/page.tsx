@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import XEnergyProductPage from "@/views/products/xenergy";
 
 export const metadata: Metadata = {
-  title: "XEnergy — Collective power planning for SEZs and campuses | Phaarvai",
+  title: "XEnergy — Collective power planning for SEZs and campuses",
   description:
     "XEnergy helps SEZs, industrial estates and campuses plan power together: shared peaks, demand shifting by agreement, solar and storage coordination, and a trusted evidence record. Open the example dashboard.",
   alternates: {

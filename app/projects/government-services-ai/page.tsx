@@ -3,7 +3,7 @@ import SampleSandbox from "@/views/products/SampleSandbox";
 import { getExtraProduct } from "@/content/products-extra";
 
 export const metadata: Metadata = {
-  title: "Government Services AI Sandbox | Phaarvai",
+  title: "Government Services AI Sandbox",
   description: "Explore Government Services AI on sample data in the Phaarvai demo sandbox. Nothing is stored.",
 };
 

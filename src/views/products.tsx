@@ -3,7 +3,6 @@ import { ArrowRight, ArrowUpRight, CheckCircle2, Factory, Leaf, Mic2, Network } 
 import { portfolio } from "@/content/portfolio";
 import { programmesContent } from "@/content/programmes";
 import { PageSEO } from "@/components/PageSEO";
-import { Testimonials } from "@/components/Testimonials";
 import { VideoSection } from "@/components/VideoSection";
 
 const families = [
@@ -52,7 +51,7 @@ export default function Products() {
           <p className="text-lead max-w-3xl mt-6">A tech-forward catalogue organised by product family: industrial software, energy, voice and language, and connected operations. Every product is built for access, opportunity, transparency, employment and responsible policy.</p>
           <nav aria-label="Product families" className="flex flex-wrap gap-2.5 mt-9">
             {families.map((f) => <a key={f.id} href={`#${f.id}`} className="px-4 py-2.5 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-700 hover:border-teal-600 hover:text-[#0b4f4a] shadow-sm">{f.title}</a>)}
-            <a href="#verified-capacity" className="px-4 py-2.5 rounded-full bg-[#0b4f4a] text-sm font-bold text-white shadow-sm">Verified Capacity pilot</a>
+            <a href="#verified-capacity" className="px-4 py-2.5 rounded-full bg-[#0b4f4a] text-sm font-bold text-white shadow-sm">XFactory pilot</a>
           </nav>
         </div>
       </section>
@@ -70,14 +69,13 @@ export default function Products() {
       ))}
 
       <VideoSection />
-      <Testimonials />
 
       <section id="verified-capacity" aria-label="Verified Capacity pilot" className="py-16 md:py-24 bg-[#0b2e35] text-white">
         <div className="container mx-auto px-6 md:px-12 grid lg:grid-cols-[1.15fr_.85fr] gap-12">
           <div>
-            <span className="text-[11px] font-mono font-bold tracking-[.14em] uppercase text-teal-300">XFactory pilot · India</span>
+            <span className="text-[11px] font-mono font-bold tracking-[.14em] uppercase text-teal-300">XFactory pilot</span>
             <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mt-4">{hero.title}</h2>
-            <p className="text-white/75 text-lg leading-relaxed mt-5">We’re inviting small manufacturers across India to join the XFactory pilot. {hero.intro}</p>
+            <p className="text-white/75 text-lg leading-relaxed mt-5">We’re inviting small manufacturers to join the XFactory pilot. {hero.intro}</p>
             <blockquote className="border-l-4 border-orange-400 bg-white/5 rounded-r-xl px-6 py-5 mt-8 text-lg font-medium leading-relaxed">{hero.committeeLine}</blockquote>
             <div className="flex flex-col sm:flex-row gap-3 mt-9">
               <a href={`mailto:${ask.contact.email}`} className="inline-flex justify-center items-center gap-2 h-12 px-7 rounded-xl bg-orange-500 hover:bg-orange-600 font-bold shadow-lg">Fund the XFactory pilot<ArrowRight size={17} aria-hidden /></a>
