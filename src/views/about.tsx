@@ -22,7 +22,6 @@ export default function About() {
     values,
     team,
     whereWeAre,
-    governance,
     partners,
     cta,
   } = aboutContent;
@@ -237,21 +236,6 @@ export default function About() {
           ))}
         </section>
 
-        {/* Governance and identity */}
-        <section aria-label="Governance and identity" className="mb-12 md:mb-14">
-          <SectionLabel>{governance.label}</SectionLabel>
-          <h2 className="heading-section mb-8">{governance.title}</h2>
-          <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-7 max-w-4xl">
-            {governance.facts.map((fact) => (
-              <div key={fact.label} className="border-t border-border pt-4">
-                <dt className="text-[13px] font-medium uppercase tracking-wide text-muted-foreground mb-1">
-                  {fact.label}
-                </dt>
-                <dd className="text-[15px] font-medium text-foreground">{fact.value}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
 
         {/* Partners and supporters: last, no CTA in this strip */}
         <section aria-label="Partners and supporters" className="mb-12 md:mb-14">
