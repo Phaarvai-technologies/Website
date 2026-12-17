@@ -1,13 +1,10 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { homeContent } from "@/content/home";
 import { portfolio } from "@/content/portfolio";
 import { credibility } from "@/content/credibility";
 import { teamContent } from "@/content/team";
-import Reveal from "@/components/fx/Reveal";
-import TwinScene from "@/components/fx/TwinScene";
-import CountUp from "@/components/fx/CountUp";
 import FlowDivider from "@/components/fx/FlowDivider";
 import { Testimonials } from "@/components/Testimonials";
 import { VideoSection } from "@/components/VideoSection";
@@ -26,7 +23,8 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, verifiedStrip, doors, proofBar, visionMission, trackRecord, capabilities, problem, work, howWeWork, techBand, finalCta } = homeContent;
+  const { hero, verifiedStrip, proofBar, visionMission, trackRecord, capabilities, problem, work, howWeWork, techBand, finalCta } = homeContent;
+  const featured = ["xfactory","xenergy","viveka"].map(id=>portfolio.find(p=>p.id===id)!);
   const [leadProject, ...restProjects] = portfolio;
   const liveProjects = restProjects.filter((project) => ["viveka", "xenergy"].includes(project.id));
   const labProjects = restProjects.filter((project) => !["viveka", "xenergy"].includes(project.id));
@@ -60,33 +58,17 @@ export default function Home() {
                 </Button>
               </Link>
             </div>
-            <p className="flex items-start gap-2 text-[15px] text-muted-foreground">
-              <CheckCircle2 size={18} className="text-primary shrink-0 mt-0.5" aria-hidden />
-              <span>{hero.note}</span>
-            </p>
           </div>
-
-          <ul className="flex flex-wrap gap-2 mt-8 mb-8" aria-label="Our capability areas">
-            {homeCapabilities.map((item) => (
-              <li
-                key={item.title}
-                className="inline-flex items-center gap-2 bg-white/80 border border-border rounded-full pl-3 pr-3.5 py-1.5 text-[13px] font-semibold text-foreground shadow-sm"
-              >
-                <span
-                  className="w-2.5 h-2.5 rounded-full shrink-0"
-                  style={{ backgroundColor: item.accent }}
-                  aria-hidden
-                />
-                {item.title}
-              </li>
-            ))}
-          </ul>
-
-          <Reveal>
-            <div className="max-w-4xl">
-              <TwinScene />
-            </div>
-          </Reveal>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-10" aria-label="Featured products">
+            {featured.map(p=>(
+              <article key={p.id} className="bg-white/90 border border-border rounded-2xl p-5 shadow-sm card-hover">
+                <img src={p.image} alt={p.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/8] object-cover rounded-xl border border-border mb-4" />
+                <MaturityBadge label={p.id==="xenergy"?"Live build":p.maturity} />
+                <h2 className="text-xl font-extrabold mt-3 mb-1.5">{p.name}</h2>
+                <p className="text-[15px] text-muted-foreground mb-4">{p.summary}</p>
+                <Link href={p.href} className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline underline-offset-4">{p.linkLabel}<ArrowRight size={15} aria-hidden /></Link>
+              </article>))}
+          </div>
         </div>
       </section>
 
@@ -123,31 +105,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Who we are for: three doors into one organisation */}
-      <section className="py-14 md:py-16 border-b border-border" aria-label="Who we are for">
-        <div className="container mx-auto px-6 md:px-12">
-          <SectionLabel>{doors.label}</SectionLabel>
-          <h2 className="heading-section mb-8">{doors.title}</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {doors.items.map((door) => (
-              <article key={door.title} className="bg-card border border-border rounded-xl card-pad-sm card-hover flex flex-col">
-                <h3 className="text-lg font-bold text-foreground mb-2">{door.title}</h3>
-                <p className="text-[15px] text-muted-foreground mb-5">{door.body}</p>
-                <p className="mt-auto">
-                  <Link
-                    href={door.link.href}
-                    className="inline-flex items-center gap-1.5 min-h-11 text-[15px] font-semibold text-primary hover:underline underline-offset-4"
-                  >
-                    {door.link.label}
-                    <ArrowRight size={15} aria-hidden />
-                  </Link>
-                </p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Track record: the founder's numbers, framed as founder experience */}
       <section className="py-16 md:py-20 border-b border-border" aria-label="The experience behind Phaarvai">
         <div className="container mx-auto px-6 md:px-12">
@@ -155,16 +112,6 @@ export default function Home() {
             <SectionLabel>{trackRecord.label}</SectionLabel>
             <h2 className="heading-section mb-4">{trackRecord.title}</h2>
             <p className="text-lead">{trackRecord.intro}</p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-x-8 gap-y-9 mb-9 max-w-4xl">
-            {trackRecord.stats.map((stat) => (
-              <div key={stat.label}>
-                <p className="text-4xl md:text-[2.6rem] font-extrabold tracking-tight text-primary stat-number mb-1.5">
-                  <CountUp value={stat.value} />
-                </p>
-                <p className="text-sm text-muted-foreground leading-snug">{stat.label}</p>
-              </div>
-            ))}
           </div>
           <dl className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-x-8 gap-y-6 border-y border-border py-7 mb-9 max-w-5xl">
             {proofBar.map((item) => (

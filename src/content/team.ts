@@ -37,8 +37,6 @@ export const teamContent = {
   },
 
   credibilityMetrics: [
-    { label: "Programme portfolio our team members have led", value: "$40M+" },
-    { label: "Facilities running building analytics our team has delivered", value: "~100" },
     { label: "Home bases, building for India, the US and beyond", value: "Chennai · United States" },
   ],
 

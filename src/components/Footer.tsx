@@ -9,7 +9,7 @@ const productLinks = [
   { label: "Viveka", href: "/products/viveka" },
   { label: "XPloreit", href: "/products/xploreit" },
   { label: "VYUHA", href: "/products/vyuha" },
-  { label: "Verified Capacity, Tamil Nadu", href: "/products#verified-capacity" },
+  { label: "XFactory pilot", href: "/products#verified-capacity" },
 ];
 const companyLinks = [
   { label: "What we do", href: "/capabilities" },
@@ -17,7 +17,7 @@ const companyLinks = [
   { label: "About", href: "/about" },
   { label: "Team", href: "/team" },
   { label: "Partner with us", href: "/partner" },
-  { label: "Start a pilot", href: "/contact" },
+  { label: "Start a pilot", href: "/contact?intent=manufacturer" },
 ];
 export function Footer() {
   const { footer } = siteContent;

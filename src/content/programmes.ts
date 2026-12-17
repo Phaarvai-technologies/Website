@@ -8,12 +8,12 @@
  */
 export const programmesContent = {
   hero: {
-    label: "Programmes · Tamil Nadu",
-    title: "Verified Capacity, Tamil Nadu",
+    label: "XFactory pilot · India",
+    title: "Verified Capacity pilot",
     intro:
-      "Small factories across Tamil Nadu hold machines that can do more than their current order book asks of them. Between orders that capacity sits idle, invisible outside the factory gate, while buyers who need it cannot find it or qualify it. This programme maps what factories can actually make, verifies it on the ground, and matches spare capacity to the work that needs it. Verified capability records are shared infrastructure for economic inclusion: no small manufacturer can build that trust layer alone, and every factory on it becomes easier to find, qualify and buy from.",
+      "Small factories across India hold machines that can do more than their current order book asks of them. Between orders that capacity sits idle, invisible outside the factory gate, while buyers who need it cannot find it or qualify it. This programme maps what factories can actually make, verifies it on the ground, and matches spare capacity to the work that needs it. Verified capability records are shared infrastructure for economic inclusion: no small manufacturer can build that trust layer alone, and every factory on it becomes easier to find, qualify and buy from.",
     committeeLine:
-      "Phaarvai is verifying the spare capacity of small manufacturers in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster with Tiruppur alongside, so buyers can qualify a supplier on a checked record rather than a self-declared listing.",
+      "Phaarvai is verifying the spare capacity of small manufacturers across India, so buyers can qualify a supplier on a checked record rather than a self-declared listing.",
   },
   problem: {
     label: "The problem",
@@ -40,7 +40,7 @@ export const programmesContent = {
     label: "What funding buys",
     title: "A pilot in one state, done properly",
     intro:
-      "The pilot runs in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside. Our current target is the first 10 manufacturers onboarded and verified by 15 December 2026, each with a complete capability record they have agreed to share. From that base the programme grows cluster by cluster across Tamil Nadu.",
+      "We’re inviting small manufacturers across India to join the XFactory pilot, each with a complete capability record they have agreed to share. From that base the programme grows cluster by cluster.",
     points: [
       {
         title: "Records checked, shops confirm",
@@ -79,7 +79,7 @@ export const programmesContent = {
     label: "Why Phaarvai",
     title: "Delivery discipline, applied to factories",
     intro:
-      "Phaarvai is a young company with an experienced team behind it, bringing experience in programme delivery, data platforms, and building analytics: a $40M+ programme portfolio our team members have led, and building analytics delivered across roughly 100 facilities. We are a DPIIT recognised startup (DIPP288684), a member of NVIDIA Inception, and supported through AWS Activate. That discipline, requirements agreed first, data checked underneath, measures defined before building, is what we are bringing to factory capability.",
+      "Phaarvai is a DPIIT recognised startup (DIPP288684), a member of NVIDIA Inception, and supported through AWS Activate. That discipline, requirements agreed first, data checked underneath, measures defined before building, is what we are bringing to factory capability.",
   },
   scope: {
     label: "What funding covers",
@@ -90,19 +90,19 @@ export const programmesContent = {
       "Onboarding the factories buyers cannot yet find, whose verified record is what makes matching possible.",
     ],
     doesNotCover: [
-      "General company overhead. Funding is scoped to the pilot: verification, capture, record upkeep and matching in Tamil Nadu.",
+      "General company overhead. Funding is scoped to the pilot: verification, capture, record upkeep and matching across India.",
       "Anything a factory has not agreed to share. The privacy line does not move for a funder, a buyer or us.",
     ],
   },
   ask: {
     label: "The ask",
-    title: "Fund the Tamil Nadu pilot",
-    body: "We are opening conversations with funders and partners who want to back the pilot scope: verified factory capacity across Tamil Nadu, starting in Coimbatore and Tiruppur, measured on complete records checked and approved for sharing, time to find a shop that confirms it can quote, and matches that turned out wrong. Tell us the shape of support you can offer and we will bring a scoped plan with costs against it.",
+    title: "Fund the XFactory pilot",
+    body: "We are opening conversations with funders and partners who want to back the pilot scope: verified factory capacity across India, measured on complete records checked and approved for sharing, time to find a shop that confirms it can quote, and matches that turned out wrong. Tell us the shape of support you can offer and we will bring a scoped plan with costs against it.",
     contact: {
       name: "Praveen Ashok",
       role: "Founder and Technical Director",
       email: "praveen@phaarvai.com",
     },
-    secondary: { label: "Join the manufacturer pilot", href: "/contact" },
+    secondary: { label: "Join the manufacturer pilot", href: "/contact?intent=manufacturer" },
   },
 };

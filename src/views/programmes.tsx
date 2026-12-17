@@ -14,15 +14,15 @@ export default function Programmes() {
   return (
     <>
       <PageSEO
-        title="Verified Capacity, Tamil Nadu | Phaarvai Programmes"
-        description="Phaarvai is verifying the spare capacity of small manufacturers in Tamil Nadu, starting in Coimbatore with Tiruppur alongside, so buyers can qualify a supplier on a checked record."
+        title="Verified Capacity pilot | Phaarvai Programmes"
+        description="Phaarvai is verifying the spare capacity of small manufacturers across India, so buyers can qualify a supplier on a checked record."
         path="/programmes"
       />
 
       {/* Hero: the named initiative */}
       <section
         className="hero-vivid relative overflow-hidden pt-[calc(var(--site-nav-height)+2.5rem)] pb-16 md:pb-20"
-        aria-label="Verified Capacity, Tamil Nadu"
+        aria-label="Verified Capacity pilot"
       >
         <div className="container mx-auto px-6 md:px-12">
           <div className="max-w-3xl">
@@ -32,7 +32,7 @@ export default function Programmes() {
             <div className="flex flex-col sm:flex-row gap-3">
               <a href={`mailto:${ask.contact.email}`} className="sm:shrink-0">
                 <Button size="lg" className="hero-cta-primary h-12 w-full sm:w-auto gap-2">
-                  Fund the Tamil Nadu pilot
+                  Fund the XFactory pilot
                   <ArrowRight size={18} aria-hidden />
                 </Button>
               </a>
@@ -162,7 +162,7 @@ export default function Programmes() {
       </section>
 
       {/* The ask */}
-      <section className="py-16 md:py-20 section-cta border-t border-border" aria-label="Fund the Tamil Nadu pilot">
+      <section className="py-16 md:py-20 section-cta border-t border-border" aria-label="Fund the XFactory pilot">
         <div className="container mx-auto px-6 md:px-12">
           <div className="max-w-3xl mx-auto text-center">
             <SectionLabel>{ask.label}</SectionLabel>
@@ -182,7 +182,7 @@ export default function Programmes() {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href={`mailto:${ask.contact.email}`}>
                 <Button size="lg" className="h-12 px-8 font-semibold gap-2">
-                  Fund the Tamil Nadu pilot
+                  Fund the XFactory pilot
                   <ArrowRight size={16} aria-hidden />
                 </Button>
               </a>

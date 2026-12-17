@@ -50,11 +50,11 @@ export default function XEnergyProduct() {
                 className="sm:shrink-0"
               >
                 <Button size="lg" className="hero-cta-primary w-full sm:w-auto gap-2">
-                  Open the live dashboard
+                  Open the example dashboard
                   <ExternalLink size={18} aria-hidden />
                 </Button>
               </a>
-              <Link href="/contact" className="sm:shrink-0">
+              <Link href="/contact?intent=xenergy-pilot" className="sm:shrink-0">
                 <Button size="lg" variant="outline" className="hero-cta-secondary w-full sm:w-auto">
                   Talk to us about a pilot
                 </Button>
@@ -63,7 +63,7 @@ export default function XEnergyProduct() {
             <p className="flex items-start gap-2 text-[15px] text-muted-foreground">
               <CheckCircle2 size={18} className="text-primary shrink-0 mt-0.5" aria-hidden />
               <span>
-                The live dashboard shows zone overview, forecasts, scenarios
+                The example dashboard shows zone overview, forecasts, scenarios
                 and occupant views for a worked example estate.
               </span>
             </p>
@@ -87,7 +87,7 @@ export default function XEnergyProduct() {
           <div className="text-center mt-12">
             <a href={XENERGY_DASHBOARD_URL} target="_blank" rel="noopener noreferrer">
               <Button size="lg" className="h-14 px-10 text-lg font-bold gap-2">
-                See XEnergy live
+                Open the example dashboard
                 <ArrowRight size={20} aria-hidden />
               </Button>
             </a>
