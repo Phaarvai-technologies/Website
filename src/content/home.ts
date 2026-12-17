@@ -34,11 +34,11 @@ export const homeContent = {
   visionMission: {
     vision: {
       title: "Our vision",
-      body: "Small factories, public systems and everyday citizens as visible and well served by technology as the largest organisations.",
+      body: "A tech-forward future where small factories, public systems and everyday citizens are as visible, capable and well served by AI as the largest organisations.",
     },
     mission: {
       title: "Our mission",
-      body: "Applied AI that works in the field: verified factory capacity, documents in people's own language, intelligent infrastructure designed with its operators.",
+      body: "Build AI for good that widens access and opportunity: verified factory capacity, collective power planning, and documents in people's own language, with transparency, employment and policy built in from the start.",
     },
     link: { label: "Vision, mission and team", href: "/about" },
   },
