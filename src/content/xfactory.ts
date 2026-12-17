@@ -14,7 +14,7 @@ export const xfactoryContent = {
     subheadline:
       "XFactory maps what factories can actually make, checks it on the ground, and matches new work to spare machine capacity that is invisible today.",
     ctaPrimary: { label: "Open the XFactory app", href: "/projects/xfactory" },
-    ctaSecondary: { label: "Join the manufacturer pilot", href: "/contact" },
+    ctaSecondary: { label: "Join the manufacturer pilot", href: "/contact?intent=manufacturer" },
     appLink: { label: "Open the XFactory app", href: "/projects/xfactory" },
     note: "Every capability we publish is checked by our team first. Nothing is self-declared.",
     graphCaption:
@@ -167,7 +167,7 @@ export const xfactoryContent = {
           "Matching depends on real requirements arriving, and we report honestly on what the pilot finds, in numbers the estate can check.",
       },
     ],
-    cta: { label: "Talk to us about a pilot", href: "/contact" },
+    cta: { label: "Talk to us about a pilot", href: "/contact?intent=manufacturer" },
   },
   faq: {
     label: "Questions",
@@ -214,19 +214,19 @@ export const xfactoryContent = {
     label: "Join the pilot",
     title: "Manufacturers: join the pilot. Buyers: tell us what you need made.",
     intro:
-      "XFactory is in pilot stage in Tamil Nadu, starting in the Coimbatore foundry and engineering cluster, with Tiruppur alongside. Joining is opt-in. There is no separate invitation page to find: start here, or open the app.",
+      "We’re inviting small manufacturers across India to join the XFactory pilot. Joining is opt-in. There is no separate invitation page to find: start here, or open the app.",
     paths: [
       {
         title: "Join the manufacturer pilot",
         description:
           "You choose what to share about your equipment and what your shop can make. We check the evidence available for your record, you confirm what you can do, and you approve what is published. Nothing goes live without your agreement, and you can ask for changes or removal.",
-        link: { label: "Join the manufacturer pilot", href: "/contact" },
+        link: { label: "Join the manufacturer pilot", href: "/contact?intent=manufacturer" },
       },
       {
         title: "Tell us what you need made",
         description:
           "Share the job you need done. We check whether a shop can review your request and is available for it before making an introduction. An introduction, a quote and an order are kept distinct.",
-        link: { label: "Tell us what you need made", href: "/contact" },
+        link: { label: "Tell us what you need made", href: "/contact?intent=buyer" },
       },
     ],
     appCta: { label: "Open the XFactory app", href: "/projects/xfactory" },
@@ -236,6 +236,6 @@ export const xfactoryContent = {
     description:
       "If you run a factory with machines standing idle, or you place work with factories and cannot see who can take it, we should talk.",
     primary: { label: "Open the XFactory app", href: "/projects/xfactory" },
-    secondary: { label: "Join the manufacturer pilot", href: "/contact" },
+    secondary: { label: "Join the manufacturer pilot", href: "/contact?intent=manufacturer" },
   },
 };

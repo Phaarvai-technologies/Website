@@ -15,38 +15,16 @@
  */
 export const homeContent = {
   hero: {
-    label: "Phaarvai · India · United States · AI for good",
+    label: "Phaarvai · AI for good",
     headline: "AI for good, built for industry and communities",
     subheadline:
       "Phaarvai builds practical AI products for manufacturing, energy and language access. XFactory makes verified factory capability discoverable, XEnergy helps campuses and industrial zones plan power together, and Viveka explains documents in the language people work in.",
     ctaPrimary: { label: "Explore products", href: "/products" },
     ctaSecondary: { label: "Talk to us", href: "/contact" },
-    note: "Start with XFactory, XEnergy or Viveka, or explore the full product catalogue.",
   },
   verifiedStrip: {
     title: "Verified, not self-declared",
     body: "Capability is checked on the ground, by people, before it is shown to the world. If we have not verified it, we mark it as in check or we do not show it.",
-  },
-  doors: {
-    label: "Who we are for",
-    title: "Built for manufacturers, buyers and partners",
-    items: [
-      {
-        title: "Factory owners",
-        body: "Join the opt-in pilot: a checked record of what your shop can make, shared only as you agree and approve, so buyers can find you for a specific job.",
-        link: { label: "Join the manufacturer pilot", href: "/contact" },
-      },
-      {
-        title: "Funders and partners",
-        body: "Support verified capacity across Tamil Nadu, starting in Coimbatore and Tiruppur, with a pilot and measures you can check.",
-        link: { label: "See Verified Capacity", href: "/products#verified-capacity" },
-      },
-      {
-        title: "Buyers",
-        body: "Tell us what you need made. We check whether a shop can review your request and is available for it before making an introduction.",
-        link: { label: "Tell us what you need made", href: "/contact" },
-      },
-    ],
   },
   proofBar: [
     { value: "DPIIT", label: "Recognised startup, Startup India, DIPP288684" },
@@ -69,10 +47,6 @@ export const homeContent = {
     title: "Experience that shows up in the work",
     intro:
       "Phaarvai is a young company with an experienced team behind it. Our team brings experience in programme delivery, data platforms, and building analytics: defining requirements, coordinating partners, checking data quality, and getting systems ready for operational use. That discipline shapes how we scope, build and support everything we ship.",
-    stats: [
-      { value: "$40M+", label: "Programme portfolio our team members have led" },
-      { value: "~100", label: "Facilities running building analytics our team has delivered" },
-    ],
   },
   capabilities: {
     label: "What we do",
@@ -224,7 +198,7 @@ export const homeContent = {
     label: "Our products",
     title: "What we are building now",
     intro:
-      "The products that carry this work today, each labelled with its honest stage: what is a live build, what is being validated, and what is still a concept.",
+      "The products that carry this work today, organised by product family, like a modern product catalogue.",
   },
   howWeWork: {
     label: "How we work",
@@ -264,6 +238,6 @@ export const homeContent = {
     description:
       "Explore the product catalogue, join the manufacturer pilot, or talk to us about collective power planning for your campus or industrial zone.",
     primary: { label: "Explore products", href: "/products" },
-    secondary: { label: "Join the manufacturer pilot", href: "/contact" },
+    secondary: { label: "Join the manufacturer pilot", href: "/contact?intent=manufacturer" },
   },
 };

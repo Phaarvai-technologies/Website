@@ -4,7 +4,7 @@
  * as a light wireframe, with its live twin above it, data flowing
  * between the real assets and the twin, a scan line sweeping the
  * tower, and floating data chips. Pure SVG + CSS animation, static
- * under prefers-reduced-motion. Values on chips are illustrative.
+ * under prefers-reduced-motion. 
  */
 export default function TwinScene() {
   return (
@@ -14,7 +14,7 @@ export default function TwinScene() {
           viewBox="0 0 960 430"
           className="w-full h-auto block"
           role="img"
-          aria-label="Illustrative digital twin scene: a factory, an office tower, solar panels and battery storage on the ground, with a live wireframe twin of the tower above them and data flowing between the real assets and their twin."
+          aria-label="Digital twin scene: a factory, an office tower, solar panels and battery storage on the ground, with a live wireframe twin of the tower above them and data flowing between the real assets and their twin."
         >
           <defs>
             <linearGradient id="twinFade" x1="0" y1="0" x2="0" y2="1">
@@ -47,7 +47,7 @@ export default function TwinScene() {
             <circle cx="467" cy="71" r="4" fill="#D95D0B" className="fx-node" />
             <circle cx="506" cy="131" r="4" fill="#1F9D66" className="fx-node" />
             <text x="467" y="16" textAnchor="middle" fontSize="11" fontWeight="700" fill="#0E7C86" letterSpacing="2">
-              DIGITAL TWIN · LIVE
+              PRODUCT EXAMPLE
             </text>
           </g>
 
@@ -149,8 +149,8 @@ export default function TwinScene() {
         </svg>
       </div>
       <figcaption className="text-[13px] text-muted-foreground mt-3 max-w-2xl">
-        A concept view of the operating picture Phaarvai is building: a factory, buildings and
-        energy systems mirrored in a digital twin that watches, flags and ranks. Illustrative view.
+        A view of the operating picture Phaarvai is building: a factory, buildings and
+        energy systems mirrored in a digital twin that watches, flags and ranks. 
       </figcaption>
     </figure>
   );

@@ -49,7 +49,7 @@ export const aboutContent = {
       {
         title: "XFactory",
         description:
-          "Our lead product. Every machine mapped, capability verified on the ground, spare capacity matched to work that needs it.",
+          "Our lead product. Capability verified on the ground, spare capacity matched to work that needs it.",
         href: "/products/xfactory",
         linkLabel: "Explore XFactory",
       },

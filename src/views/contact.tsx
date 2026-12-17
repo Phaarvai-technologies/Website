@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -58,6 +58,17 @@ export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formStatus, setFormStatus] = useState<"idle" | "success" | "error">("idle");
   const honeypotRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    const intent = new URLSearchParams(window.location.search).get("intent");
+    const map: Record<string, {orgType:string; areaOfInterest:string}> = {
+      manufacturer: { orgType: "manufacturer", areaOfInterest: "xfactory-pilot" },
+      buyer: { orgType: "buyer", areaOfInterest: "buy-capacity" },
+      funder: { orgType: "funder", areaOfInterest: "fund-pilot" },
+      "xenergy-pilot": { orgType: "infrastructure", areaOfInterest: "strategic-partnership" },
+    };
+    if (intent && map[intent]) form.reset({ ...form.getValues(), ...map[intent] });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const form = useForm<FormValues>({
     resolver: zodResolver(formSchema),

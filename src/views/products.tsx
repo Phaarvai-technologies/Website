@@ -15,7 +15,7 @@ const families = [
 
 function entryFor(id: string) {
   const e = portfolio.find((p) => p.id === id)!;
-  if (id === "xenergy") return { ...e, maturity: "Live build" as const, summary: "Collective power planning for SEZs, campuses and industrial estates.", description: "Shared peak management, demand shifting by agreement, solar and storage coordination, outage playbooks and an evidence ledger across independent occupants.", href: "/products/xenergy", linkLabel: "Explore XEnergy" };
+  if (id === "xenergy") return { ...e, maturity: "Energy" as const, summary: "Collective power planning for SEZs, campuses and industrial estates.", description: "Shared peak management, demand shifting by agreement, solar and storage coordination, outage playbooks and an evidence ledger across independent occupants.", href: "/products/xenergy", linkLabel: "Explore XEnergy" };
   return e;
 }
 
@@ -33,7 +33,7 @@ function ProductCard({ id }: { id: string }) {
         <p className="text-[15px] leading-relaxed text-slate-600 mt-3 grow">{e.description}</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 mt-5 pt-5 border-t border-slate-100">
           <Link href={e.href} className="inline-flex items-center gap-1.5 text-[15px] font-bold text-primary hover:underline underline-offset-4">{e.linkLabel}<ArrowRight size={15} aria-hidden /></Link>
-          {e.sandboxHref && <Link href={e.sandboxHref} className="inline-flex items-center gap-1 text-[15px] font-semibold text-slate-500 hover:text-primary">Demo sandbox<ArrowUpRight size={14} aria-hidden /></Link>}
+          {e.sandboxHref && <Link href={e.sandboxHref} className="inline-flex items-center gap-1 text-[15px] font-semibold text-slate-500 hover:text-primary">Product tour<ArrowUpRight size={14} aria-hidden /></Link>}
         </div>
       </div>
     </article>
@@ -49,10 +49,10 @@ export default function Products() {
         <div className="container mx-auto px-6 md:px-12">
           <span className="label-mono mb-4 block">Products</span>
           <h1 className="heading-hero max-w-4xl">Software for industry, energy and communities.</h1>
-          <p className="text-lead max-w-3xl mt-6">One catalogue, organised by product family. Every product is labelled with its honest stage, from lead product and live builds to prototypes and concepts in the lab.</p>
+          <p className="text-lead max-w-3xl mt-6">One catalogue, organised by product family: industrial software, energy, voice and language, and connected operations.</p>
           <nav aria-label="Product families" className="flex flex-wrap gap-2.5 mt-9">
             {families.map((f) => <a key={f.id} href={`#${f.id}`} className="px-4 py-2.5 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-700 hover:border-teal-600 hover:text-[#0b4f4a] shadow-sm">{f.title}</a>)}
-            <a href="#verified-capacity" className="px-4 py-2.5 rounded-full bg-[#0b4f4a] text-sm font-bold text-white shadow-sm">Verified Capacity, Tamil Nadu</a>
+            <a href="#verified-capacity" className="px-4 py-2.5 rounded-full bg-[#0b4f4a] text-sm font-bold text-white shadow-sm">Verified Capacity pilot</a>
           </nav>
         </div>
       </section>
@@ -72,15 +72,15 @@ export default function Products() {
       <VideoSection />
       <Testimonials />
 
-      <section id="verified-capacity" aria-label="Verified Capacity, Tamil Nadu" className="py-16 md:py-24 bg-[#0b2e35] text-white">
+      <section id="verified-capacity" aria-label="Verified Capacity pilot" className="py-16 md:py-24 bg-[#0b2e35] text-white">
         <div className="container mx-auto px-6 md:px-12 grid lg:grid-cols-[1.15fr_.85fr] gap-12">
           <div>
-            <span className="text-[11px] font-mono font-bold tracking-[.14em] uppercase text-teal-300">Deployment · Tamil Nadu</span>
+            <span className="text-[11px] font-mono font-bold tracking-[.14em] uppercase text-teal-300">XFactory pilot · India</span>
             <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mt-4">{hero.title}</h2>
-            <p className="text-white/75 text-lg leading-relaxed mt-5">{hero.intro}</p>
+            <p className="text-white/75 text-lg leading-relaxed mt-5">We’re inviting small manufacturers across India to join the XFactory pilot. {hero.intro}</p>
             <blockquote className="border-l-4 border-orange-400 bg-white/5 rounded-r-xl px-6 py-5 mt-8 text-lg font-medium leading-relaxed">{hero.committeeLine}</blockquote>
             <div className="flex flex-col sm:flex-row gap-3 mt-9">
-              <a href={`mailto:${ask.contact.email}`} className="inline-flex justify-center items-center gap-2 h-12 px-7 rounded-xl bg-orange-500 hover:bg-orange-600 font-bold shadow-lg">Fund the Tamil Nadu pilot<ArrowRight size={17} aria-hidden /></a>
+              <a href={`mailto:${ask.contact.email}`} className="inline-flex justify-center items-center gap-2 h-12 px-7 rounded-xl bg-orange-500 hover:bg-orange-600 font-bold shadow-lg">Fund the XFactory pilot<ArrowRight size={17} aria-hidden /></a>
               <Link href="/products/xfactory" className="inline-flex justify-center items-center h-12 px-7 rounded-xl border border-white/30 hover:bg-white/10 font-bold">Explore XFactory</Link>
             </div>
           </div>
