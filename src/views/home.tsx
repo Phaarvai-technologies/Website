@@ -22,7 +22,7 @@ function MaturityBadge({ label }: { label: string }) {
 }
 
 export default function Home() {
-  const { hero, visionMission, problem, howWeWork, techBand, finalCta } = homeContent;
+  const { hero, visionMission, problem, howWeWork, finalCta } = homeContent;
   const featured = ["xfactory","xenergy","viveka"].map(id=>portfolio.find(p=>p.id===id)!);
 
   return (
@@ -61,7 +61,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8" aria-label="Featured products">
             {featured.map(p=>(
               <article key={p.id} className="bg-white/90 border border-border rounded-2xl p-5 shadow-sm card-hover">
-                <img src={p.image} alt={p.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/8] object-cover rounded-xl border border-border mb-4" />
+                <img src={p.image} alt={p.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/10] object-cover object-top rounded-xl border border-border mb-4" />
                 <MaturityBadge label={p.id==="xenergy"?"Energy":p.maturity} />
                 <h2 className="text-xl font-extrabold mt-3 mb-1.5">{p.name}</h2>
                 <p className="text-[15px] text-muted-foreground mb-4">{p.summary}</p>
@@ -166,22 +166,6 @@ export default function Home() {
                 StartupTN
               </span>
               <span className="text-[13px] font-medium text-muted-foreground mt-0.5">Registered startup</span>
-            </div>
-          </div>
-          <p className="text-[13px] font-medium text-muted-foreground">
-            Phaarvai Technologies Private Limited, Chennai, Tamil Nadu, India · DPIIT recognition DIPP288684
-          </p>
-          <div className="mt-10 border-t border-border pt-7">
-            <SectionLabel>{techBand.label}</SectionLabel>
-            <div className="flex flex-wrap items-center gap-x-10 gap-y-5">
-              {techBand.items.map((item) => (
-                <span key={item.name} className="flex items-center gap-2.5 text-foreground/70">
-                  {"logo" in item && item.logo && (
-                    <img src={item.logo} alt="" className="h-6 w-6 object-contain" loading="lazy" />
-                  )}
-                  <span className="text-[15px] font-bold tracking-tight">{item.name}</span>
-                </span>
-              ))}
             </div>
           </div>
         </div>
