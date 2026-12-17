@@ -4,6 +4,7 @@ import { portfolio } from "@/content/portfolio";
 import { programmesContent } from "@/content/programmes";
 import { PageSEO } from "@/components/PageSEO";
 import { Testimonials } from "@/components/Testimonials";
+import { VideoSection } from "@/components/VideoSection";
 
 const families = [
   { id: "industry", title: "Industrial software", note: "Verified capability, capture and matching for manufacturing ecosystems.", icon: Factory, ids: ["xfactory", "xploreit"] },
@@ -68,6 +69,7 @@ export default function Products() {
         </section>
       ))}
 
+      <VideoSection />
       <Testimonials />
 
       <section id="verified-capacity" aria-label="Verified Capacity, Tamil Nadu" className="py-16 md:py-24 bg-[#0b2e35] text-white">
