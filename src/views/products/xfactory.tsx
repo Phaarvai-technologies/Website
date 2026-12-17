@@ -82,7 +82,7 @@ export default function XFactoryProduct() {
               ))}
             </div>
 
-            {/* Sample capability record: illustrative product UI */}
+            {/* Sample capability record: sample product UI */}
             <figure className="bg-card border border-border rounded-xl overflow-hidden lg:sticky lg:top-28">
               <div className="flex items-center justify-between px-6 py-4 border-b border-border bg-muted/60">
                 <span className="text-sm font-semibold text-foreground">Capability record</span>
@@ -110,7 +110,7 @@ export default function XFactoryProduct() {
                 </div>
               </dl>
               <figcaption className="px-6 py-3.5 border-t border-border text-[13px] text-muted-foreground">
-                Illustrative record. A real one names the factory, with its agreement, and carries the check date.
+                Sample record. A real one names the factory, with its agreement, and carries the check date.
               </figcaption>
             </figure>
           </div>

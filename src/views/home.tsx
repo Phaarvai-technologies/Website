@@ -63,7 +63,7 @@ export default function Home() {
             {featured.map(p=>(
               <article key={p.id} className="bg-white/90 border border-border rounded-2xl p-5 shadow-sm card-hover">
                 <img src={p.image} alt={p.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/8] object-cover rounded-xl border border-border mb-4" />
-                <MaturityBadge label={p.id==="xenergy"?"Live build":p.maturity} />
+                <MaturityBadge label={p.id==="xenergy"?"Energy":p.maturity} />
                 <h2 className="text-xl font-extrabold mt-3 mb-1.5">{p.name}</h2>
                 <p className="text-[15px] text-muted-foreground mb-4">{p.summary}</p>
                 <Link href={p.href} className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline underline-offset-4">{p.linkLabel}<ArrowRight size={15} aria-hidden /></Link>
@@ -241,7 +241,7 @@ export default function Home() {
                       href={project.sandboxHref}
                       className="inline-flex items-center gap-1.5 min-h-11 text-[15px] font-semibold text-muted-foreground hover:text-primary hover:underline underline-offset-4"
                     >
-                      Demo sandbox
+                      Product tour
                       <ArrowRight size={15} aria-hidden />
                     </Link>
                   )}
@@ -250,9 +250,9 @@ export default function Home() {
             ))}
           </div>
           <div className="mt-10 border-t border-border pt-7">
-            <h3 className="text-base font-bold text-foreground mb-2">In the lab</h3>
+            <h3 className="text-base font-bold text-foreground mb-2">More from Phaarvai</h3>
             <p className="text-[15px] text-muted-foreground max-w-2xl mb-5">
-              Earlier-stage products, each labelled by stage, most with a sample-data sandbox.
+              More products across energy, knowledge and connected operations.
             </p>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-3 max-w-4xl">
               {labProjects.map((project) => (

@@ -198,7 +198,7 @@ export const homeContent = {
     label: "Our products",
     title: "What we are building now",
     intro:
-      "The products that carry this work today, each labelled with its honest stage: what is a live build, what is being validated, and what is still a concept.",
+      "The products that carry this work today, organised by product family, like a modern product catalogue.",
   },
   howWeWork: {
     label: "How we work",

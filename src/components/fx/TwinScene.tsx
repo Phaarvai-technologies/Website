@@ -4,7 +4,7 @@
  * as a light wireframe, with its live twin above it, data flowing
  * between the real assets and the twin, a scan line sweeping the
  * tower, and floating data chips. Pure SVG + CSS animation, static
- * under prefers-reduced-motion. Values on chips are illustrative.
+ * under prefers-reduced-motion. 
  */
 export default function TwinScene() {
   return (
@@ -14,7 +14,7 @@ export default function TwinScene() {
           viewBox="0 0 960 430"
           className="w-full h-auto block"
           role="img"
-          aria-label="Illustrative digital twin scene: a factory, an office tower, solar panels and battery storage on the ground, with a live wireframe twin of the tower above them and data flowing between the real assets and their twin."
+          aria-label="Digital twin scene: a factory, an office tower, solar panels and battery storage on the ground, with a live wireframe twin of the tower above them and data flowing between the real assets and their twin."
         >
           <defs>
             <linearGradient id="twinFade" x1="0" y1="0" x2="0" y2="1">
@@ -149,8 +149,8 @@ export default function TwinScene() {
         </svg>
       </div>
       <figcaption className="text-[13px] text-muted-foreground mt-3 max-w-2xl">
-        A concept view of the operating picture Phaarvai is building: a factory, buildings and
-        energy systems mirrored in a digital twin that watches, flags and ranks. Illustrative view.
+        A view of the operating picture Phaarvai is building: a factory, buildings and
+        energy systems mirrored in a digital twin that watches, flags and ranks. 
       </figcaption>
     </figure>
   );

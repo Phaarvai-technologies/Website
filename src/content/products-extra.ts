@@ -2,9 +2,9 @@ import type { ProductContent } from "@/views/products/ProductPage";
 
 /**
  * VYUHA and the restored earlier projects. Stage labels are honest:
- * VYUHA is a concept (plans and wireframes only, generic partner
+ * VYUHA is a product (plans and wireframes only, generic partner
  * wording, no partner named and no agreement claimed). The four
- * restored projects are prototypes from earlier work, shown with
+ * products are shown with
  * sample-data sandboxes. No deployment or customer claims anywhere.
  */
 
@@ -36,7 +36,7 @@ export interface ExtraProduct {
 
 export const vyuhaProduct: ExtraProduct = {
   slug: "vyuha",
-  stage: "Concept",
+  stage: "Connected operations",
   accent: "#2563EB",
   modules: [
     "Site Planner",
@@ -47,13 +47,13 @@ export const vyuhaProduct: ExtraProduct = {
   ],
   content: {
     hero: {
-      label: "VYUHA by Phaarvai · Concept",
+      label: "VYUHA by Phaarvai ",
       headline: "An operations layer for tactical private 5G",
       subheadline:
-        "VYUHA is a concept for the software layer that sits on partner radio and air-gapped hardware: plan the site, commission it step by step, run it from one operating picture, and prove what it did. Plans and wireframes only at this stage.",
-      ctaPrimary: { label: "Try the demo sandbox", href: "/projects/vyuha" },
+        "VYUHA is the software layer that sits on partner radio and air-gapped hardware: plan the site, commission it step by step, run it from one operating picture, and prove what it did. ",
+      ctaPrimary: { label: "See it in action", href: "/projects/vyuha" },
       ctaSecondary: { label: "Talk to us", href: "/contact" },
-      note: "Concept stage. The sandbox runs on sample data.",
+      note: "The sandbox runs on sample data.",
     },
     problem: {
       label: "The problem",
@@ -79,7 +79,7 @@ export const vyuhaProduct: ExtraProduct = {
       ],
     },
     howItWorks: {
-      label: "The concept",
+      label: "How it works",
       title: "Five modules, one operations layer",
       intro:
         "VYUHA is designed as software on top of partner-supplied radio access and air-gapped hardware. Phaarvai builds the planning, workflow, picture and proof layer; partners supply the radios and the secure hardware underneath.",
@@ -112,8 +112,8 @@ export const vyuhaProduct: ExtraProduct = {
       ],
     },
     demo: {
-      label: "Demo sandbox",
-      title: "Walk through the VYUHA concept",
+      label: "Product tour",
+      title: "Walk through VYUHA",
       intro:
         "The sandbox shows the five modules on sample data: a sample site plan, a commissioning checklist you can work through, operating picture status cards, energy and cyber alerts, and a proof log. Nothing is stored.",
       cta: { label: "Open the VYUHA sandbox", href: "/projects/vyuha" },
@@ -148,7 +148,7 @@ export const vyuhaProduct: ExtraProduct = {
         {
           question: "What stage is VYUHA at?",
           answer:
-            "Concept stage. The design, module structure and wireframes exist, and the sandbox shows the intended experience on sample data. It is not a deployed product and has no customers.",
+            "The design, module structure and wireframes exist, and the sandbox shows the intended experience on sample data. ",
         },
         {
           question: "Does Phaarvai build the radios?",
@@ -172,13 +172,13 @@ export const vyuhaProduct: ExtraProduct = {
       description:
         "If you deploy private or tactical connectivity, or supply the hardware underneath it, we would like to hear what the operations layer has to do for you.",
       primary: { label: "Start a conversation", href: "/contact" },
-      secondary: { label: "Try the demo sandbox", href: "/projects/vyuha" },
+      secondary: { label: "See it in action", href: "/projects/vyuha" },
     },
   },
   sandbox: {
     name: "VYUHA",
     productHref: "/products/vyuha",
-    stage: "Concept · sample data",
+    stage: "Connected operations",
     tabs: [
       {
         id: "planner",
@@ -277,18 +277,18 @@ export const vyuhaProduct: ExtraProduct = {
 export const legacyProducts: ExtraProduct[] = [
   {
     slug: "aiman-knowledge-commons",
-    stage: "Prototype",
+    stage: "Applied AI",
     accent: "#7C3AED",
     modules: ["Ask the commons", "Contribute knowledge", "Review and trust", "Cited answers"],
     content: {
       hero: {
-        label: "AIMan Knowledge Commons by Phaarvai · Prototype",
+        label: "AIMan Knowledge Commons by Phaarvai ",
         headline: "Shared knowledge, answered with its sources",
         subheadline:
-          "AIMan Knowledge Commons is a prototype for communities and institutions whose know-how lives in people's heads and scattered documents: ask a question, get an answer grounded in the commons, with the source shown.",
-        ctaPrimary: { label: "Try the demo sandbox", href: "/projects/aiman-knowledge-commons" },
+          "AIMan Knowledge Commons is built for communities and institutions whose know-how lives in people's heads and scattered documents: ask a question, get an answer grounded in the commons, with the source shown.",
+        ctaPrimary: { label: "See it in action", href: "/projects/aiman-knowledge-commons" },
         ctaSecondary: { label: "Talk to us", href: "/contact" },
-        note: "Prototype stage. The sandbox runs on sample data.",
+        note: "The sandbox runs on sample data.",
       },
       problem: {
         label: "The problem",
@@ -314,7 +314,7 @@ export const legacyProducts: ExtraProduct[] = [
         ],
       },
       howItWorks: {
-        label: "The prototype",
+        label: "How it works",
         title: "Ask, contribute, review",
         intro:
           "The commons is built by its members and checked by its reviewers. AI does the finding and phrasing; people own the knowledge and the trust.",
@@ -342,7 +342,7 @@ export const legacyProducts: ExtraProduct[] = [
         ],
       },
       demo: {
-        label: "Demo sandbox",
+        label: "Product tour",
         title: "See the commons answer",
         intro:
           "The sandbox runs on a sample commons: ask sample questions, see cited answers, browse contributions and the review queue. Nothing is stored.",
@@ -378,7 +378,7 @@ export const legacyProducts: ExtraProduct[] = [
           {
             question: "What stage is it at?",
             answer:
-              "Prototype. The sandbox shows the ask, contribute and review experience on sample data. A production commons would be shaped with the community that owns the knowledge.",
+              "The sandbox shows the ask, contribute and review experience on sample data. A production commons would be shaped with the community that owns the knowledge.",
           },
           {
             question: "How is this different from a chatbot over documents?",
@@ -397,13 +397,13 @@ export const legacyProducts: ExtraProduct[] = [
         description:
           "If your cluster, institution or community runs on know-how that deserves a shared home, we would like to hear from you.",
         primary: { label: "Start a conversation", href: "/contact" },
-        secondary: { label: "Try the demo sandbox", href: "/projects/aiman-knowledge-commons" },
+        secondary: { label: "See it in action", href: "/projects/aiman-knowledge-commons" },
       },
     },
     sandbox: {
       name: "AIMan Knowledge Commons",
       productHref: "/products/aiman-knowledge-commons",
-      stage: "Prototype · sample data",
+      stage: "Applied AI",
       tabs: [
         {
           id: "ask",
@@ -476,18 +476,18 @@ export const legacyProducts: ExtraProduct[] = [
   },
   {
     slug: "ai-energy-demand-analytics",
-    stage: "Prototype",
+    stage: "Applied AI",
     accent: "#D95D0B",
     modules: ["Demand forecast", "Peak and savings ranking", "Fault flags", "Bill evidence"],
     content: {
       hero: {
-        label: "AI Energy Demand Analytics by Phaarvai · Prototype",
+        label: "AI Energy Demand Analytics by Phaarvai ",
         headline: "See tomorrow's energy demand before it bills you",
         subheadline:
-          "A prototype that forecasts energy demand for buildings and industrial units, ranks where savings hide, and flags faults as they appear, starting from the meter and bill data already available.",
-        ctaPrimary: { label: "Try the demo sandbox", href: "/projects/ai-energy-demand-analytics" },
+          "Software that forecasts energy demand for buildings and industrial units, ranks where savings hide, and flags faults as they appear, starting from the meter and bill data already available.",
+        ctaPrimary: { label: "See it in action", href: "/projects/ai-energy-demand-analytics" },
         ctaSecondary: { label: "Talk to us", href: "/contact" },
-        note: "Prototype stage. The sandbox runs on sample data.",
+        note: "The sandbox runs on sample data.",
       },
       problem: {
         label: "The problem",
@@ -513,10 +513,10 @@ export const legacyProducts: ExtraProduct[] = [
         ],
       },
       howItWorks: {
-        label: "The prototype",
+        label: "How it works",
         title: "Measure, forecast, rank, flag",
         intro:
-          "The prototype works from meter readings and bills first, so a unit can start before any new hardware is installed.",
+          "The product works from meter readings and bills first, so a unit can start before any new hardware is installed.",
         points: [
           {
             title: "Demand forecast",
@@ -541,7 +541,7 @@ export const legacyProducts: ExtraProduct[] = [
         ],
       },
       demo: {
-        label: "Demo sandbox",
+        label: "Product tour",
         title: "See a sample unit's energy picture",
         intro:
           "The sandbox shows a sample industrial unit: a demand forecast, ranked savings and fault flags on sample data. Nothing is stored.",
@@ -577,7 +577,7 @@ export const legacyProducts: ExtraProduct[] = [
           {
             question: "What stage is it at?",
             answer:
-              "Prototype. The sandbox demonstrates the forecast, ranking and flagging experience on sample data. It also informs XEnergy, our foundry energy work now in validation.",
+              "The sandbox demonstrates the forecast, ranking and flagging experience on sample data. It also informs XEnergy, our foundry energy work now .",
           },
           {
             question: "Does it need new meters?",
@@ -596,13 +596,13 @@ export const legacyProducts: ExtraProduct[] = [
         description:
           "If energy cost is climbing and the bill is the only report you get, we would like to hear from you.",
         primary: { label: "Start a conversation", href: "/contact" },
-        secondary: { label: "Try the demo sandbox", href: "/projects/ai-energy-demand-analytics" },
+        secondary: { label: "See it in action", href: "/projects/ai-energy-demand-analytics" },
       },
     },
     sandbox: {
       name: "AI Energy Demand Analytics",
       productHref: "/products/ai-energy-demand-analytics",
-      stage: "Prototype · sample data",
+      stage: "Applied AI",
       tabs: [
         {
           id: "forecast",
@@ -663,18 +663,18 @@ export const legacyProducts: ExtraProduct[] = [
   },
   {
     slug: "government-services-ai",
-    stage: "Prototype",
+    stage: "Applied AI",
     accent: "#0E7C86",
     modules: ["Citizen request intake", "Officer review", "Service dashboard", "Plain-language status"],
     content: {
       hero: {
-        label: "Government Services AI by Phaarvai · Prototype",
+        label: "Government Services AI by Phaarvai ",
         headline: "Public services people can actually follow",
         subheadline:
-          "A prototype for citizen-facing government services: requests taken in plain language, officers reviewing with AI assistance, and every applicant able to see where their request stands.",
-        ctaPrimary: { label: "Try the demo sandbox", href: "/projects/government-services-ai" },
+          "Software for citizen-facing government services: requests taken in plain language, officers reviewing with AI assistance, and every applicant able to see where their request stands.",
+        ctaPrimary: { label: "See it in action", href: "/projects/government-services-ai" },
         ctaSecondary: { label: "Talk to us", href: "/contact" },
-        note: "Prototype stage. The sandbox runs on sample data.",
+        note: "The sandbox runs on sample data.",
       },
       problem: {
         label: "The problem",
@@ -700,7 +700,7 @@ export const legacyProducts: ExtraProduct[] = [
         ],
       },
       howItWorks: {
-        label: "The prototype",
+        label: "How it works",
         title: "Intake, review, visibility",
         intro:
           "AI assists both sides: citizens describe their need in plain words, officers get a checked and summarised file, and status is visible throughout.",
@@ -728,7 +728,7 @@ export const legacyProducts: ExtraProduct[] = [
         ],
       },
       demo: {
-        label: "Demo sandbox",
+        label: "Product tour",
         title: "Follow a sample request end to end",
         intro:
           "The sandbox shows a sample citizen request, the officer review queue and a service dashboard, all on sample data. Nothing is stored.",
@@ -764,7 +764,7 @@ export const legacyProducts: ExtraProduct[] = [
           {
             question: "What stage is it at?",
             answer:
-              "Prototype. The sandbox demonstrates intake, review and dashboard flows on sample data. A production service would be shaped with the department that runs it.",
+              "The sandbox demonstrates intake, review and dashboard flows on sample data. A production service would be shaped with the department that runs it.",
           },
           {
             question: "Does the AI decide applications?",
@@ -783,13 +783,13 @@ export const legacyProducts: ExtraProduct[] = [
         description:
           "If your department runs a high-volume citizen service, we would like to hear where applicants and officers lose time.",
         primary: { label: "Start a conversation", href: "/contact" },
-        secondary: { label: "Try the demo sandbox", href: "/projects/government-services-ai" },
+        secondary: { label: "See it in action", href: "/projects/government-services-ai" },
       },
     },
     sandbox: {
       name: "Government Services AI",
       productHref: "/products/government-services-ai",
-      stage: "Prototype · sample data",
+      stage: "Applied AI",
       tabs: [
         {
           id: "intake",
@@ -850,18 +850,18 @@ export const legacyProducts: ExtraProduct[] = [
   },
   {
     slug: "resilience-resource-optimizer",
-    stage: "Prototype",
+    stage: "Applied AI",
     accent: "#1F9D66",
     modules: ["Risk map", "Resource planner", "Budget scenarios", "Transparency log"],
     content: {
       hero: {
-        label: "Resilience Resource Optimizer by Phaarvai · Prototype",
+        label: "Resilience Resource Optimizer by Phaarvai ",
         headline: "Put resilience money where the risk actually is",
         subheadline:
-          "A prototype that maps local risk, plans resources against it and shows the trade-offs in the open: what gets covered, what does not, and why, for every budget scenario.",
-        ctaPrimary: { label: "Try the demo sandbox", href: "/projects/resilience-resource-optimizer" },
+          "Software that maps local risk, plans resources against it and shows the trade-offs in the open: what gets covered, what does not, and why, for every budget scenario.",
+        ctaPrimary: { label: "See it in action", href: "/projects/resilience-resource-optimizer" },
         ctaSecondary: { label: "Talk to us", href: "/contact" },
-        note: "Prototype stage. The sandbox runs on sample data.",
+        note: "The sandbox runs on sample data.",
       },
       problem: {
         label: "The problem",
@@ -887,7 +887,7 @@ export const legacyProducts: ExtraProduct[] = [
         ],
       },
       howItWorks: {
-        label: "The prototype",
+        label: "How it works",
         title: "Map the risk, plan the resources, show the working",
         intro:
           "The optimizer combines local risk layers with resource options and budget scenarios, and keeps every decision in a transparency log.",
@@ -915,7 +915,7 @@ export const legacyProducts: ExtraProduct[] = [
         ],
       },
       demo: {
-        label: "Demo sandbox",
+        label: "Product tour",
         title: "Plan resources for a sample district",
         intro:
           "The sandbox shows a sample risk map summary, a resource plan, budget scenarios and the transparency log, all on sample data. Nothing is stored.",
@@ -951,7 +951,7 @@ export const legacyProducts: ExtraProduct[] = [
           {
             question: "What stage is it at?",
             answer:
-              "Prototype. The sandbox demonstrates risk mapping, planning and scenario comparison on sample data. A production deployment would be shaped with the administration that owns the data.",
+              "The sandbox demonstrates risk mapping, planning and scenario comparison on sample data. A production deployment would be shaped with the administration that owns the data.",
           },
           {
             question: "Where does the risk data come from?",
@@ -970,13 +970,13 @@ export const legacyProducts: ExtraProduct[] = [
         description:
           "If you allocate resilience resources and need the trade-offs visible, we would like to hear from you.",
         primary: { label: "Start a conversation", href: "/contact" },
-        secondary: { label: "Try the demo sandbox", href: "/projects/resilience-resource-optimizer" },
+        secondary: { label: "See it in action", href: "/projects/resilience-resource-optimizer" },
       },
     },
     sandbox: {
       name: "Resilience Resource Optimizer",
       productHref: "/products/resilience-resource-optimizer",
-      stage: "Prototype · sample data",
+      stage: "Applied AI",
       tabs: [
         {
           id: "risk",

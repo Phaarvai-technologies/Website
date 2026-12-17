@@ -34,7 +34,7 @@ export const credibility = {
       {
         title: "Readiness for operational use",
         description:
-          "Prototype to something operators can rely on, every day.",
+          "From first deployment to something operators can rely on, every day.",
       },
     ],
     note: "That discipline runs through everything Phaarvai ships.",

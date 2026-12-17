@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     url: "https://www.phaarvai.com/about",
     title: "About | Phaarvai",
     description:
-      "AI for good, built for the real world: XFactory, Viveka, VYUHA and a portfolio of earlier prototypes, each labelled with its honest stage.",
+      "AI for good, built for the real world: XFactory, Viveka, VYUHA and a portfolio of a wider portfolio of applied AI products.",
   },
 };
 

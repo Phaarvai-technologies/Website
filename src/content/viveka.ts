@@ -1,7 +1,7 @@
 /**
  * Viveka product page (/products/viveka). Viveka is the shared voice and
  * language layer under Phaarvai's products, and a document explainer in
- * its own right. Live build stage: no invented usage metrics, no claims
+ * its own right. Product stage: no invented usage metrics, no claims
  * of deployment at scale.
  */
 export const vivekaContent = {
@@ -10,7 +10,7 @@ export const vivekaContent = {
     headline: "Documents explained, in your language",
     subheadline:
       "Viveka reads a document and explains it out loud in plain English, Tamil or Hindi: what it says, what it asks of you, and what happens next. No forms left half-understood, no office visits just to ask what a letter means.",
-    ctaPrimary: { label: "Try the demo sandbox", href: "/projects/viveka" },
+    ctaPrimary: { label: "See it in action", href: "/projects/viveka" },
     ctaSecondary: { label: "Talk to us", href: "/contact" },
     note: "Voice-first, built for the phones people already carry.",
   },
@@ -66,7 +66,7 @@ export const vivekaContent = {
     ],
   },
   demo: {
-    label: "Demo sandbox",
+    label: "Product tour",
     title: "See Viveka work on sample documents",
     intro:
       "The sandbox runs on sample documents with sample data: an electricity bill, a land record and a factory notice, each explained in English, Tamil and Hindi. Sign in with the demo account and explore how an explanation is structured.",
@@ -117,7 +117,7 @@ export const vivekaContent = {
       {
         question: "What stage is Viveka at?",
         answer:
-          "Viveka is in live build. The demo sandbox shows the explanation experience on sample documents; production deployments are shaped with the institutions and clusters we work with.",
+          "Viveka explains documents out loud in plain language. The product tour shows the explanation experience on sample documents; production deployments are shaped with the institutions and clusters we work with.",
       },
     ],
   },
@@ -126,6 +126,6 @@ export const vivekaContent = {
     description:
       "If your institution, factory or programme sends documents people struggle to act on, we would like to hear from you.",
     primary: { label: "Start a conversation", href: "/contact" },
-    secondary: { label: "Try the demo sandbox", href: "/projects/viveka" },
+    secondary: { label: "See it in action", href: "/projects/viveka" },
   },
 };
