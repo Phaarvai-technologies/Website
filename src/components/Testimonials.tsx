@@ -28,9 +28,6 @@ export function Testimonials() {
             </figure>
           ))}
         </div>
-        <div className="mt-8 flex flex-wrap gap-3" aria-label="Programme recognition">
-          {["DPIIT recognised startup · DIPP288684","NVIDIA Inception member","AWS Activate supported"].map(x=><span key={x} className="bg-white border border-slate-200 rounded-full px-4 py-2 text-sm font-semibold text-slate-700">{x}</span>)}
-        </div>
       </div>
     </section>
   );

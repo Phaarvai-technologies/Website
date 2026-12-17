@@ -106,7 +106,7 @@ export const siteContent = {
   footer: {
     tagline: "AI for good, built for the real world",
     statement:
-      "Phaarvai is a product company building AI for infrastructure, industry and communities: XFactory, Viveka, XPloreit, VYUHA and a portfolio of a wider portfolio of applied AI products.",
+      "Phaarvai is a product company building AI for infrastructure, industry and communities: XFactory, XEnergy, Viveka, XPloreit and VYUHA.",
     email: "partnerships@phaarvai.com",
     links: {
       explore: [

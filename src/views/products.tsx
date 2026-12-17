@@ -24,8 +24,8 @@ function ProductCard({ id }: { id: string }) {
   return (
     <article className="group bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(15,23,42,.05)] hover:shadow-[0_18px_45px_-18px_rgba(15,23,42,.28)] hover:-translate-y-1 transition-all duration-300 flex flex-col">
       <Link href={e.href} className="block relative overflow-hidden bg-slate-100" aria-label={e.name}>
-        <img src={e.image} alt={e.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/10] object-cover group-hover:scale-[1.03] transition-transform duration-500" />
-        <span className="absolute left-4 top-4 text-[11px] font-bold tracking-[.12em] uppercase bg-white/95 text-[#0b4f4a] border border-teal-100 px-3 py-1.5 rounded-full shadow-sm">{e.maturity}</span>
+        <img src={e.image} alt={e.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/10] object-cover object-top group-hover:scale-[1.03] transition-transform duration-500" />
+        <span className="absolute left-4 bottom-4 text-[11px] font-bold tracking-[.12em] uppercase bg-white/95 text-[#0b4f4a] border border-teal-100 px-3 py-1.5 rounded-full shadow-sm">{e.maturity}</span>
       </Link>
       <div className="p-6 md:p-7 flex flex-col grow">
         <h3 className="text-xl font-extrabold tracking-tight text-slate-950">{e.name}</h3>
