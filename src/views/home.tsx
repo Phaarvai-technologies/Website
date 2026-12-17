@@ -88,6 +88,11 @@ export default function Home() {
               </article>
             ))}
           </div>
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mt-6 max-w-5xl" aria-label="AI for good principles">
+            {[["Access","Technology people can actually use, in their language"],["Opportunity","Verified capability matched to real work"],["Transparency","Checked records, consent and evidence"],["Employment","Tools that help small firms win business and sustain jobs"],["Policy","Responsible AI, aligned with public good"]].map(([a,b])=>(
+              <div key={a} className="bg-[#f2f7f7] border border-border rounded-xl px-4 py-3"><h3 className="text-sm font-extrabold text-[#0b4f4a]">{a}</h3><p className="text-[13px] text-muted-foreground mt-1 leading-snug">{b}</p></div>))}
+          </div>
+          <p className="mt-5 max-w-3xl text-[15px] text-muted-foreground">For philanthropists, foundations and public partners: Phaarvai is a product company, not a charity and not seeking donations. We build measurable AI for good, and welcome partners who want access, opportunity and transparency delivered through working products.</p>
           <p className="mt-5">
             <Link href={visionMission.link.href} className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4">
               {visionMission.link.label}

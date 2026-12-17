@@ -49,7 +49,7 @@ export default function Products() {
         <div className="container mx-auto px-6 md:px-12">
           <span className="label-mono mb-4 block">Products</span>
           <h1 className="heading-hero max-w-4xl">Software for industry, energy and communities.</h1>
-          <p className="text-lead max-w-3xl mt-6">One catalogue, organised by product family: industrial software, energy, voice and language, and connected operations.</p>
+          <p className="text-lead max-w-3xl mt-6">A tech-forward catalogue organised by product family: industrial software, energy, voice and language, and connected operations. Every product is built for access, opportunity, transparency, employment and responsible policy.</p>
           <nav aria-label="Product families" className="flex flex-wrap gap-2.5 mt-9">
             {families.map((f) => <a key={f.id} href={`#${f.id}`} className="px-4 py-2.5 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-700 hover:border-teal-600 hover:text-[#0b4f4a] shadow-sm">{f.title}</a>)}
             <a href="#verified-capacity" className="px-4 py-2.5 rounded-full bg-[#0b4f4a] text-sm font-bold text-white shadow-sm">Verified Capacity pilot</a>
