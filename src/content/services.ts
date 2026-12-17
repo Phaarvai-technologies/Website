@@ -1,9 +1,9 @@
 export const servicesContent = {
   header: {
     label: "Services",
-    title: "Services for institutions, kept separate from our products",
+    title: "Services",
     description:
-      "Phaarvai is a product company: XFactory and Viveka are our products. Alongside them, we take on a small number of services engagements for governments, enterprises and research institutions. This page describes that services work, so it is never confused with the products.",
+      "Digital-forward transformation expertise: applied AI, intelligent infrastructure and data systems that modernise operations, unlock capability and deliver measurable outcomes.",
   },
   areas: [
     {
@@ -45,9 +45,9 @@ export const servicesContent = {
     ],
   },
   note: {
-    title: "Products and services, kept separate",
+    title: "Transformation, delivered end to end",
     description:
-      "If you are here for the products, start from the homepage. If you need a system built or deployed for your institution, talk to us here.",
+      "From strategy and architecture to build, deployment and scale, we bring product-grade engineering and programme discipline to every engagement.",
   },
   cta: {
     title: "Have a system to build or deploy?",
