@@ -3,10 +3,10 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { homeContent } from "@/content/home";
 import { portfolio } from "@/content/portfolio";
-import { credibility } from "@/content/credibility";
 import FlowDivider from "@/components/fx/FlowDivider";
 import { Testimonials } from "@/components/Testimonials";
 import { VideoSection } from "@/components/VideoSection";
+import TwinScene from "@/components/fx/TwinScene";
 
 
 function SectionLabel({ children }: { children: string }) {
@@ -24,7 +24,6 @@ function MaturityBadge({ label }: { label: string }) {
 export default function Home() {
   const { hero, visionMission, problem, howWeWork, techBand, finalCta } = homeContent;
   const featured = ["xfactory","xenergy","viveka"].map(id=>portfolio.find(p=>p.id===id)!);
-  const { partners } = credibility;
 
   return (
     <>
@@ -55,19 +54,8 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="relative" aria-label="Product preview">
-            <div className="bg-white/90 border border-border rounded-3xl p-3 shadow-lg">
-              <Link href={featured[0].href} className="block">
-                <img src={featured[0].image} alt={featured[0].imageAlt} width={1200} height={760} className="w-full aspect-[16/10] object-cover rounded-2xl border border-border" />
-              </Link>
-              <div className="grid grid-cols-2 gap-3 mt-3">
-                {featured.slice(1).map(p=>(
-                  <Link key={p.id} href={p.href} className="block group">
-                    <img src={p.image} alt={p.imageAlt} loading="lazy" width={1200} height={760} className="w-full aspect-[16/9] object-cover rounded-xl border border-border" />
-                    <span className="mt-1.5 flex items-center justify-between text-sm font-bold">{p.name}<ArrowRight size={14} aria-hidden /></span>
-                  </Link>))}
-              </div>
-            </div>
+          <div className="relative" aria-label="Digital twin graphic">
+            <TwinScene />
           </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8" aria-label="Featured products">
@@ -167,22 +155,6 @@ export default function Home() {
         <div className="container mx-auto px-6 md:px-12">
           <SectionLabel>Recognition and support</SectionLabel>
           <div className="flex flex-wrap items-stretch gap-4 mb-5">
-            {partners.items.map((partner) => (
-              <div
-                key={partner.name}
-                className="flex flex-col justify-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm"
-              >
-                <span className="flex items-center gap-3 text-lg md:text-xl font-extrabold tracking-tight text-foreground">
-                  {"logo" in partner && partner.logo && (
-                    <img src={partner.logo} alt="" className="h-7 w-7 object-contain" loading="lazy" />
-                  )}
-                  {partner.name}
-                </span>
-                <span className="text-[13px] font-medium text-muted-foreground mt-0.5">
-                  {partner.name === "NVIDIA Inception" ? "Programme member" : "Programme support, including cloud credits"}
-                </span>
-              </div>
-            ))}
             <div className="flex flex-col justify-center bg-card border border-border rounded-xl px-6 py-4 shadow-sm">
               <span className="text-lg md:text-xl font-extrabold tracking-tight text-foreground">
                 DPIIT · Startup India
