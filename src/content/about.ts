@@ -15,11 +15,11 @@ export const aboutContent = {
     label: "Vision and mission",
     vision: {
       title: "Our vision",
-      body: "Small factories, public systems and everyday citizens as visible and well served by technology as the largest organisations.",
+      body: "A world where capability is visible, opportunity is fair, advanced technology is accessible, and AI serves industry, communities and society for good.",
     },
     mission: {
       title: "Our mission",
-      body: "Build applied AI that works in the field: verified factory capacity, documents in people's own language, and intelligent infrastructure designed with the people who run it.",
+      body: "Build tech-forward AI that expands access, opportunity and transparency, helping people and small businesses understand, participate and grow in their language, with trust and measurable outcomes.",
     },
   },
 
