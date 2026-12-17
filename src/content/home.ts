@@ -15,7 +15,7 @@
  */
 export const homeContent = {
   hero: {
-    label: "Phaarvai · India · United States · AI for good",
+    label: "Phaarvai · AI for good",
     headline: "AI for good, built for industry and communities",
     subheadline:
       "Phaarvai builds practical AI products for manufacturing, energy and language access. XFactory makes verified factory capability discoverable, XEnergy helps campuses and industrial zones plan power together, and Viveka explains documents in the language people work in.",
