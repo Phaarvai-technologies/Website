@@ -73,7 +73,7 @@ export const teamContent = {
     },
     {
       id: "prathipa-ashok-kumar",
-      name: "Prathipa Ashok Kumar",
+      name: "Pratipa Kaushik",
       role: "Business & Strategy Lead",
       specialization: "Institutional partnerships and programme strategy",
       bio: "Leads business and strategy at Phaarvai: partnerships, positioning and the path from product to institution. Translates complex engineering work into clear offers that partners and customers can act on.",
