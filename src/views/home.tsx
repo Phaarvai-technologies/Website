@@ -10,6 +10,7 @@ import TwinScene from "@/components/fx/TwinScene";
 import CountUp from "@/components/fx/CountUp";
 import FlowDivider from "@/components/fx/FlowDivider";
 import { Testimonials } from "@/components/Testimonials";
+import { VideoSection } from "@/components/VideoSection";
 
 
 function SectionLabel({ children }: { children: string }) {
@@ -460,6 +461,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <VideoSection />
       <Testimonials />
     </>
   );
