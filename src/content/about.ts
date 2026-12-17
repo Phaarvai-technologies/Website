@@ -1,7 +1,7 @@
 /**
  * About page, kept short: vision and mission, who we are, what we
  * build, capabilities, approach, values, team, experience, where we
- * are, governance, partners last. No funder framing, no asks.
+ * are, partners last. No funder framing, no asks.
  */
 export const aboutContent = {
   header: {
@@ -126,22 +126,6 @@ export const aboutContent = {
     ],
   },
 
-  governance: {
-    label: "Governance and identity",
-    title: "The company, on record",
-    facts: [
-      { label: "Legal name", value: "Phaarvai Technologies Private Limited" },
-      { label: "Incorporated", value: "11 March 2026, Registrar of Companies, Chennai" },
-      {
-        label: "Recognition",
-        value: "DPIIT recognised startup (Startup India), recognition DIPP288684. Registered with StartupTN",
-      },
-      {
-        label: "Registered office",
-        value: "116, Bhuvaneswari Nagar, Velachery, Chennai, Tamil Nadu 600042, India",
-      },
-    ],
-  },
 
   partners: {
     label: "Partners and supporters",
