@@ -3,7 +3,7 @@ import SampleSandbox from "@/views/products/SampleSandbox";
 import { getExtraProduct } from "@/content/products-extra";
 
 export const metadata: Metadata = {
-  title: "Resilience Resource Optimizer Sandbox | Phaarvai",
+  title: "Resilience Resource Optimizer Sandbox",
   description: "Explore Resilience Resource Optimizer on sample data in the Phaarvai demo sandbox. Nothing is stored.",
 };
 

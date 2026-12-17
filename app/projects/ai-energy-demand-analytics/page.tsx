@@ -3,7 +3,7 @@ import SampleSandbox from "@/views/products/SampleSandbox";
 import { getExtraProduct } from "@/content/products-extra";
 
 export const metadata: Metadata = {
-  title: "AI Energy Demand Analytics Sandbox | Phaarvai",
+  title: "AI Energy Demand Analytics Sandbox",
   description: "Explore AI Energy Demand Analytics on sample data in the Phaarvai demo sandbox. Nothing is stored.",
 };
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import XPloreitProductPage from "@/views/products/xploreit";
 
 export const metadata: Metadata = {
-  title: "XPloreit — Walk the floor, we read the machines | Phaarvai",
+  title: "XPloreit — Walk the floor, we read the machines",
   description:
     "XPloreit turns a guided phone video walkthrough into a structured draft of what a factory can do: machines identified, nameplates read, capability drafted for verification.",
   alternates: {

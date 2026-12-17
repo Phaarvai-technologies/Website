@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
+import { ArrowRight, CheckCircle2, ExternalLink, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export const XENERGY_DASHBOARD_URL =
@@ -91,6 +91,33 @@ export default function XEnergyProduct() {
                 <ArrowRight size={20} aria-hidden />
               </Button>
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-y border-t border-border" aria-label="Watch XEnergy">
+        <div className="container mx-auto px-6 md:px-12">
+          <span className="label-mono mb-4 block">Watch</span>
+          <h2 className="heading-section mb-8">See XEnergy in action</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-4xl">
+            {[
+              { id: "h_nkfOXrSmk", lang: "English \u00b7 1:39", title: "Collective Power Planning for SEZs and Campuses", desc: "Planning power together across occupants for resilience and efficiency." },
+              { id: "t69brGzDEbg", lang: "Walkthrough \u00b7 4:21", title: "XEnergy Walkthrough: Collective Power Planning", desc: "A guided walkthrough of the XEnergy dashboard and planning workflow." },
+            ].map((v) => (
+              <a key={v.id} href={`https://youtu.be/${v.id}`} target="_blank" rel="noreferrer" className="group bg-card border border-border rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-0.5 transition-all" aria-label={`Watch on YouTube: ${v.title}`}>
+                <span className="relative block aspect-video overflow-hidden bg-slate-900">
+                  <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" width={480} height={360} className="h-full w-full object-cover group-hover:scale-[1.03] transition-transform duration-300" />
+                  <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 grid place-items-center h-14 w-14 rounded-full bg-red-600 text-white shadow-xl" aria-hidden><Play size={24} fill="currentColor" className="ml-0.5" /></span>
+                  <span className="absolute bottom-3 right-3 rounded-md bg-black/75 px-2 py-1 text-[11px] font-semibold text-white">{v.lang}</span>
+                </span>
+                <span className="block p-5">
+                  <span className="text-[11px] font-mono font-bold tracking-[0.14em] uppercase text-primary">XEnergy</span>
+                  <span className="block text-[17px] font-bold leading-snug text-foreground mt-2">{v.title}</span>
+                  <span className="block text-[14px] leading-relaxed text-muted-foreground mt-2">{v.desc}</span>
+                  <span className="block text-[14px] font-semibold text-primary mt-4">Watch on YouTube</span>
+                </span>
+              </a>
+            ))}
           </div>
         </div>
       </section>

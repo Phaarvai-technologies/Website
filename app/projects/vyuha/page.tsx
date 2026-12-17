@@ -3,7 +3,7 @@ import SampleSandbox from "@/views/products/SampleSandbox";
 import { getExtraProduct } from "@/content/products-extra";
 
 export const metadata: Metadata = {
-  title: "VYUHA Sandbox | Phaarvai",
+  title: "VYUHA Sandbox",
   description: "Explore VYUHA on sample data in the Phaarvai demo sandbox. Nothing is stored.",
 };
 

@@ -8,7 +8,7 @@ export const aboutContent = {
     label: "About Phaarvai",
     mission: "AI for good, built for the real world.",
     intro:
-      "A product company building from India, with leadership in the United States, for the infrastructure, industry and communities large systems overlook.",
+      "A tech-forward product company building for the infrastructure, industry and communities large systems overlook.",
   },
 
   visionMission: {
@@ -69,7 +69,7 @@ export const aboutContent = {
       },
     ],
     portfolio:
-      "Also in the catalogue, each labelled by stage: XPloreit, VYUHA, AIMan Knowledge Commons, AI Energy Demand Analytics, Government Services AI and the Resilience Resource Optimizer.",
+      "Also in the catalogue: XPloreit, VYUHA, AIMan Knowledge Commons, AI Energy Demand Analytics, Government Services AI and the Resilience Resource Optimizer.",
     portfolioLink: { label: "Explore all products", href: "/products" },
   },
 
@@ -106,7 +106,7 @@ export const aboutContent = {
       { title: "Verified, not self-declared", description: "Small and verified beats large and claimed." },
       { title: "Privacy by design", description: "People agree what is recorded and shared, first." },
       { title: "Built with its users", description: "If it fails on a shop floor, it does not ship." },
-      { title: "Honest stages", description: "Every product carries its real stage, plainly." },
+      { title: "Transparent by default", description: "Clear records, clear consent, clear evidence." },
     ],
   },
 
@@ -119,10 +119,10 @@ export const aboutContent = {
 
   whereWeAre: {
     label: "Where we are",
-    title: "India and the United States",
+    title: "Building for the long term",
     paragraphs: [
-      "Founder-funded, engineering in Chennai, leadership in the United States, building for the long term.",
-      "First pilots: the Coimbatore foundry cluster and Tiruppur jobwork units, approached through their associations.",
+      "Founder-funded and tech-forward, building products for access, opportunity, transparency and employment.",
+      "We are inviting small manufacturers to join the XFactory pilot, and campuses, estates and zones to plan power together with XEnergy.",
     ],
   },
 
